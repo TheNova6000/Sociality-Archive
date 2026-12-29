@@ -68,7 +68,7 @@ const getCalendar = async (req, res) => {
 
     const articles = await Article.find({
       published: {$gte: start.toISOString().slice(0, 19), $lt: end.toISOString().slice(0, 19)},
-    }).select('published')
+    }).select('published -_id') // only the time; without the long links it is much faster
 
     const days = {}
     articles.forEach(article => {

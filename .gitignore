@@ -10,6 +10,7 @@ Abstractions/results/
 
 # college reports with names and roll numbers
 Abstractions/report/
+documentation/2-backend/report/
 
 # screenshots of other websites
 documentation/4-website/shots/ref-*.png
@@ -23,3 +24,7 @@ search/bin/
 .ipynb_checkpoints/
 .~lock*
 ~$*
+
+# files of the Postman app
+.postman/
+postman/

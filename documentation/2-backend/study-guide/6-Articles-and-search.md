@@ -45,7 +45,7 @@ The filter then looks like this:
 
 | Code | What it does | Why |
 |---|---|---|
-| `.select('published')` | loads only the time | we only count, so the titles are not needed |
+| `.select('published -_id')` | loads only the time; the minus leaves out `_id` | `_id` is the long link. Without the links, December needs 1 second instead of 2 to 4 |
 | `+ 330 * 60 * 1000` | adds 330 minutes = 5 h 30 min | UTC to Indian time |
 | `.slice(0, 10)` | `2026-12-24T00:30:00` → `2026-12-24` | we need the day, not the hour |
 | 32 days, then `startsWith(month)` | takes a little too much, then keeps only this month | months have 28 to 31 days; so we need no special rule |

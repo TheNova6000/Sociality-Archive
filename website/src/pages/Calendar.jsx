@@ -32,7 +32,7 @@ export default function Calendar() {
           <button onClick={() => setParams({ month: shiftMonth(month, 1) })}>Later →</button>
         </div>
       </div>
-      {loading && <p className="state">Loading…</p>}
+      {loading && <p className="state">Counting the articles of this month…</p>}
       {error && <p className="state error">Couldn't load this month: {error}</p>}
       <div className="calendar" role="grid" aria-label={title}>
         {WEEK.map((w) => <div key={w} className="weekday" role="columnheader">{w}</div>)}
@@ -45,7 +45,7 @@ export default function Calendar() {
                   style={count ? { "--fill": 0.15 + 0.6 * (count / most) } : undefined}
                   aria-label={`${day}: ${count} article${count === 1 ? "" : "s"}`}>
               <span>{i + 1}</span>
-              <small>{count ? `${count} article${count === 1 ? "" : "s"}` : "–"}</small>
+              <small>{count ? `${count} article${count === 1 ? "" : "s"}` : loading ? "…" : "–"}</small>
             </Link>
           );
         })}
