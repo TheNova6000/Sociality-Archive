@@ -15,6 +15,7 @@
 | Code | What it does | Why | Without it |
 |---|---|---|---|
 | `require('dotenv').config(...)` | reads `.env` into `process.env` | secrets stay out of the code | no database address, no connection |
+| `dns.setServers(...)` | uses the DNS servers from `.env`, if there are any | on some laptops Node can't find the address of Atlas | on those laptops: `querySrv ECONNREFUSED`; on all others nothing changes |
 | `const app = express()` | makes the app | everything else is added to it | nothing to start |
 | `app.use(express.json())` | turns the JSON text into `req.body` | a request arrives as plain text | `req.body` is `undefined`, login fails |
 | `app.use('/api/auth', authRoutes)` | URLs that start so go to that file | one file for each topic | all routes in one long file |
@@ -54,6 +55,8 @@ router.get('/:id', getEventById)
 3. `http://localhost:3000/api/hello`: 404.
 
 ## Questions
+
+**What is DNS?** The phone book of the internet: it turns a name like `cluster.mongodb.net` into an address. The setting is optional; without `DNS_SERVERS` in `.env` this line does nothing.
 
 **What is middleware?** A function between the request and the answer. It either answers itself or calls `next()` to go on.
 

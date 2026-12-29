@@ -1,5 +1,6 @@
 const path = require('path')
 require('dotenv').config({path: path.join(__dirname, '../../.env'), quiet: true})
+const dns = require('dns')
 const express = require('express')
 const mongoose = require('mongoose')
 
@@ -7,6 +8,11 @@ const authRoutes = require('./routes/authRoutes')
 const userRoutes = require('./routes/userRoutes')
 const eventRoutes = require('./routes/eventRoutes')
 const articleRoutes = require('./routes/articleRoutes')
+
+// Only for laptops that can't find the Atlas address: use the DNS servers from .env
+if (process.env.DNS_SERVERS) {
+  dns.setServers(process.env.DNS_SERVERS.split(','))
+}
 
 const app = express()
 const PORT = process.env.PORT || 3000
