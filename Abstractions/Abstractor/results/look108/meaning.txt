@@ -1,0 +1,29 @@
+pseudowords: 3600 examples to choose, 3600 to test
+  choose: centre False b  0 | tau 3, 8, 20, none: 0.776 0.766 0.758 0.742
+  choose: centre False b  2 | tau 3, 8, 20, none: 0.772 0.768 0.755 0.740
+  choose: centre False b  5 | tau 3, 8, 20, none: 0.774 0.762 0.750 0.743
+  choose: centre False b 10 | tau 3, 8, 20, none: 0.759 0.754 0.743 0.736
+  choose: centre True b  0 | tau 3, 8, 20, none: 0.839 0.844 0.834 0.824
+  choose: centre True b  2 | tau 3, 8, 20, none: 0.848 0.846 0.841 0.832
+  choose: centre True b  5 | tau 3, 8, 20, none: 0.841 0.840 0.836 0.828
+  choose: centre True b 10 | tau 3, 8, 20, none: 0.817 0.810 0.811 0.802
+chosen: centre True, b 2, tau 3; best without centre: b 0, tau 3
+  choose: a 0.0 true word first 0.381 | nearer to the true than to the false 0.500
+  choose: a 0.1 true word first 0.808 | nearer to the true than to the false 0.848
+  choose: a 0.2 true word first 0.817 | nearer to the true than to the false 0.848
+  choose: a 0.3 true word first 0.819 | nearer to the true than to the false 0.848
+  choose: a 0.4 true word first 0.806 | nearer to the true than to the false 0.848
+  choose: a 0.5 true word first 0.757 | nearer to the true than to the false 0.848
+  choose: a 0.6 true word first 0.614 | nearer to the true than to the false 0.848
+  choose: a 0.7 true word first 0.362 | nearer to the true than to the false 0.848
+  choose: a 0.8 true word first 0.159 | nearer to the true than to the false 0.848
+  choose: a 0.9 true word first 0.057 | nearer to the true than to the false 0.848
+SETTINGS {'a': 0.3, 'b': 2, 'tau': 3, 'centre': True}
+TEST no attention                                   right 0.500 (0.500 to 0.500) | first 0.375 (0.323 to 0.426)
+TEST attention                                      right 0.847 (0.832 to 0.863) | first 0.791 (0.761 to 0.820)
+TEST attention, plain formula                       right 0.741 (0.719 to 0.763) | first 0.645 (0.612 to 0.678)
+TEST every word looked at alike (b 0, no nearness)  right 0.831 (0.815 to 0.847) | first 0.779 (0.747 to 0.808)
+TEST CONTROL: another article                       right 0.512 (0.496 to 0.527) | first 0.472 (0.450 to 0.495)
+REAL WORDS, same subject or not: 45 words of several meanings: AUC 0.583 (likeness 0.970 same, 0.967 other subject), above .5 for 41 | other article 0.508 | surroundings alone 0.627 | 517 other words: 0.559
+  crash 0.81, goal 0.71, court 0.69, hit 0.66, release 0.66, rally 0.66, match 0.65, stock 0.65, share 0.65, point 0.64, test 0.64, charge 0.63, strike 0.63, rate 0.63, track 0.62, race 0.61, score 0.61, stage 0.61, order 0.60, play 0.60, club 0.60, star 0.59, party 0.58, deal 0.58, house 0.57, capital 0.57, record 0.57, run 0.57, reserve 0.56, bank 0.55, screen 0.54, drive 0.54, raise 0.53, field 0.53, board 0.53, power 0.52, hold 0.52, key 0.51, stand 0.51, turn 0.51, draw 0.50, chip 0.47, launch 0.45, case 0.45, drop 0.44
+51 s

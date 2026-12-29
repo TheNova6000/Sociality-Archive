@@ -1,0 +1,7 @@
+EQUAL with one cut: P 0.688 R 0.727 F1 0.707
+the SAME tree, best branch chosen everywhere (with labels): P 0.932 R 0.802 F1 0.862
+events of 2 or more: 532 | exactly a branch of the tree 80% | nearly (80% the same) 84% | shown exactly by the one cut 64%
+true pairs 2761: alike enough before time 2140, after time 2015, in one group at the end 2008
+  alike enough by themselves but the grouping parts them: 162 | not alike enough but the grouping finds them: 155 | pushed under by time: 125 | never on the list: 37
+found by a voice alone (own best cut): {'letters': 1910, 'words': 2065, 'first sentences': 1880, 'text': 896} | by any voice 2349 | by EQUAL 2008
+  a single voice had it, EQUAL lost it: 343 | EQUAL has it, no voice alone: 2 | nobody: 410

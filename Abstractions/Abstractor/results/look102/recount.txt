@@ -1,0 +1,37 @@
+sets {'old': (555, 217), 'mid': (379, 159), 'fresh': (563, 277), 'learn1': (1989, 1425)} | every set judged by what was learned on the others
+  LEAD                     P 0.688 R 0.692 F1 0.690 | without the largest events 0.658 | against PAIRS +0.014 (90%: -0.030 to +0.055) better on 3 of 4 | old 0.757 mid 0.728 fresh 0.655 learn1 0.682
+  PAIRS (old sets only)    P 0.619 R 0.765 F1 0.684 | without the largest events 0.655 | against PAIRS +0.009 (90%: -0.001 to +0.020) better on 2 of 4 | old 0.754 mid 0.754 fresh 0.643 learn1 0.675
+  PAIRS+MAP                P 0.624 R 0.743 F1 0.678 | without the largest events 0.648 | against PAIRS +0.002 (90%: -0.026 to +0.026) better on 2 of 4 | old 0.758 mid 0.692 fresh 0.635 learn1 0.674
+  PAIRS                    P 0.627 R 0.733 F1 0.676 | without the largest events 0.645 | against PAIRS +0.000 (90%: +0.000 to +0.000) better on 0 of 4 | old 0.765 mid 0.656 fresh 0.613 learn1 0.675
+  RECIPE                   P 0.667 R 0.668 F1 0.668 | without the largest events 0.636 | against PAIRS -0.008 (90%: -0.054 to +0.040) better on 1 of 4 | old 0.696 mid 0.620 fresh 0.610 learn1 0.678
+  GROUPS (old sets only)   P 0.723 R 0.555 F1 0.628 | without the largest events 0.651 | against PAIRS -0.048 (90%: -0.127 to +0.035) better on 2 of 4 | old 0.721 mid 0.727 fresh 0.663 learn1 0.595
+  no bits                  P 0.730 R 0.541 F1 0.621 | without the largest events 0.640 | against PAIRS -0.054 (90%: -0.137 to +0.023) better on 1 of 4 | old 0.715 mid 0.659 fresh 0.597 learn1 0.608
+  no conflict              P 0.728 R 0.541 F1 0.621 | without the largest events 0.639 | against PAIRS -0.055 (90%: -0.134 to +0.024) better on 0 of 4 | old 0.744 mid 0.622 fresh 0.591 learn1 0.607
+  GROUPS+MAP               P 0.732 R 0.537 F1 0.619 | without the largest events 0.639 | against PAIRS -0.057 (90%: -0.138 to +0.025) better on 1 of 4 | old 0.734 mid 0.675 fresh 0.573 learn1 0.604
+  no core                  P 0.725 R 0.538 F1 0.618 | without the largest events 0.635 | against PAIRS -0.058 (90%: -0.139 to +0.024) better on 0 of 4 | old 0.746 mid 0.648 fresh 0.576 learn1 0.602
+  GROUPS                   P 0.721 R 0.533 F1 0.613 | without the largest events 0.629 | against PAIRS -0.063 (90%: -0.143 to +0.018) better on 0 of 4 | old 0.745 mid 0.618 fresh 0.593 learn1 0.595
+  no rival                 P 0.726 R 0.530 F1 0.613 | without the largest events 0.628 | against PAIRS -0.063 (90%: -0.146 to +0.013) better on 0 of 4 | old 0.717 mid 0.648 fresh 0.599 learn1 0.596
+  no group clues           P 0.730 R 0.520 F1 0.608 | without the largest events 0.626 | against PAIRS -0.068 (90%: -0.148 to +0.009) better on 0 of 4 | old 0.718 mid 0.642 fresh 0.535 learn1 0.599
+MAP is not used. DECIDING: GROUPS minus PAIRS -0.063, better on 0 of 4, above 0 in 12% of draws -> does not go on
+  other bars, GROUPS {'0.35': np.float64(0.656), '0.5': np.float64(0.613), '0.65': np.float64(0.59)}
+  other bars, GROUPS+MAP {'0.35': np.float64(0.64), '0.5': np.float64(0.619), '0.65': np.float64(0.588)}
+what the judge of groups looks at (weights, all sets as test):
+  mean chance      +0.36 +0.51 +0.16 -0.23
+  highest          -0.03 -0.03 +0.12 +0.28
+  lowest           -0.02 -0.04 +0.06 +0.07
+  share over half  -0.16 -0.28 -0.05 +0.25
+  text             +0.08 +0.13 +0.17 +0.17
+  text known       -0.11 -0.17 -0.16 -0.32
+  first sentences  +1.02 +0.85 +0.94 +0.69
+  shared names     -0.00 -0.10 -0.12 +0.35
+  shared numbers   +0.27 +0.26 +0.27 +0.31
+  shared words     +0.06 -0.13 +0.05 +0.20
+  names against    -0.16 -0.14 -0.15 -0.39
+  numbers against  -0.10 -0.09 -0.01 -0.34
+  words against    -0.23 -0.20 -0.26 -0.29
+  bits saved       +0.82 +1.15 +0.82 +0.13
+  smaller          +0.15 +0.21 +0.16 -0.35
+  larger           +0.24 +0.16 +0.17 -0.01
+  hours            +0.01 -0.18 -0.18 -0.46
+  one paper        -0.58 -0.66 -0.81 -0.73
+  rival            +0.22 +0.18 +0.16 +0.33

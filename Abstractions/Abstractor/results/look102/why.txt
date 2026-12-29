@@ -1,0 +1,16 @@
+EXPLORATORY, learning set 1 (first time any method ran on it)
+RECIPE all 0.666 0.691 0.678 | cut 0.24 | recall by size of the event: {'2-2': '0.88 of 109', '3-5': '0.80 of 320', '6-12': '0.63 of 534', '13-99': '0.65 of 462'}
+LEAD all 0.676 0.688 0.682 | cut 0.24 | recall by size of the event: {'2-2': '0.88 of 109', '3-5': '0.83 of 320', '6-12': '0.62 of 534', '13-99': '0.62 of 462'}
+PAIRS all 0.585 0.798 0.675 | cut 0.18 | recall by size of the event: {'2-2': '0.92 of 109', '3-5': '0.91 of 320', '6-12': '0.71 of 534', '13-99': '0.80 of 462'}
+GROUPS all 0.692 0.522 0.595 | cut None | recall by size of the event: {'2-2': '0.91 of 109', '3-5': '0.79 of 320', '6-12': '0.48 of 534', '13-99': '0.29 of 462'}
+LEAD: wrong pairs by group, the eight worst
+470 in 113 groups; [(59, 14, [8, 3, 2, 1]), (34, 10, [5, 2, 1, 1, 1]), (33, 11, [7, 2, 1, 1]), (27, 8, [2, 1, 1, 1, 1, 1, 1]), (22, 23, [22, 1]), (20, 9, [5, 4]), (20, 7, [2, 1, 1, 1, 1, 1]), (16, 8, [4, 4])]
+groups of two that are wrong: 65 | all groups of two: 158
+one cut for all four sets, seen with labels:
+  letters              cut 0.24 F1 0.668 | [np.float64(0.696), np.float64(0.62), np.float64(0.61), np.float64(0.678)]
+  words                cut 0.20 F1 0.681 | [np.float64(0.692), np.float64(0.69), np.float64(0.641), np.float64(0.686)]
+  first sentences      cut 0.26 F1 0.658 | [np.float64(0.741), np.float64(0.696), np.float64(0.584), np.float64(0.656)]
+  letters+first        cut 0.24 F1 0.711 | [np.float64(0.761), np.float64(0.69), np.float64(0.635), np.float64(0.719)]
+  letters+words+first  cut 0.22 F1 0.719 | [np.float64(0.74), np.float64(0.695), np.float64(0.648), np.float64(0.731)]
+  LEAD                 cut 0.22 F1 0.693 | [np.float64(0.757), np.float64(0.728), np.float64(0.655), np.float64(0.686)]
+  LEAD+words           cut 0.22 F1 0.708 | [np.float64(0.751), np.float64(0.747), np.float64(0.654), np.float64(0.707)]

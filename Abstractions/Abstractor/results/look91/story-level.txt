@@ -1,0 +1,6 @@
+steady stretch 1: 28 groups, agreement with stories 0.840, with events 0.044
+steady stretch 2: 58 groups, agreement with stories 0.719, with events 0.058
+steady stretch 3: 93 groups, agreement with stories 0.640, with events 0.071
+longest stretch: headlines in a group of their own story 94.0%; ten largest groups hold 94% of all headlines
+groups over the 36 heights [18, 20, 24, 28, 34, 39, 48, 58, 67, 86, 93, 106, 124, 143, 168, 204, 231, 279, 325, 380, 447, 511, 577, 649, 736, 843, 954, 1041, 1138, 1237, 1316, 1405, 1468, 1522, 1563, 1603]
+stories drawn again: 0.75 to 0.93

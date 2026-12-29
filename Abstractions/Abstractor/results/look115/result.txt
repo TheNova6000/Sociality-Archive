@@ -1,0 +1,29 @@
+two readers: same 96% of 252, kappa 0.91
+
+reader 1: 254 judged, told before 52%
+  ONE      balanced 70.9% (67% to 75%), told found 45%, new found 97%, plain 70%, order 0.777
+  ALL      balanced 69.7% (65% to 74%), told found 45%, new found 94%, plain 69%, order 0.798
+  NEAR     balanced 70.5% (66% to 75%), told found 44%, new found 98%, plain 70%, order 0.794
+  ATT      balanced 72.0% (68% to 77%), told found 47%, new found 97%, plain 71%, order 0.802
+  MEANING  balanced 71.3% (67% to 76%), told found 46%, new found 97%, plain 70%, order 0.790
+  S2 ATT against NEAR: +0.008 (-0.013 to +0.026) not shown
+  S2 ALL against ONE: +0.020 (-0.021 to +0.069) not shown
+  S2 ATT against ONE: +0.025 (-0.015 to +0.068) not shown
+  S2 MEANING against ATT: -0.012 (-0.038 to +0.018) not shown
+  changed: reader 2 system 2 both 0
+  ATT per event ['57%', '65%', '82%', '55%', '62%', '75%', '76%']
+
+reader 2: 253 judged, told before 51%
+  ONE      balanced 70.9% (67% to 75%), told found 45%, new found 97%, plain 70%, order 0.758
+  ALL      balanced 68.9% (64% to 73%), told found 44%, new found 94%, plain 68%, order 0.785
+  NEAR     balanced 70.5% (66% to 75%), told found 43%, new found 98%, plain 70%, order 0.776
+  ATT      balanced 71.2% (67% to 76%), told found 47%, new found 96%, plain 71%, order 0.788
+  MEANING  balanced 71.3% (66% to 76%), told found 46%, new found 97%, plain 71%, order 0.794
+  S2 ATT against NEAR: +0.012 (-0.008 to +0.035) not shown
+  S2 ALL against ONE: +0.027 (-0.014 to +0.076) not shown
+  S2 ATT against ONE: +0.030 (-0.007 to +0.075) not shown
+  S2 MEANING against ATT: +0.006 (-0.018 to +0.035) not shown
+  changed: reader 3 system 2 both 0
+  ATT per event ['56%', '65%', '84%', '55%', '58%', '70%', '79%']
+
+S1 PASSED ['72.0%', '71.2%']

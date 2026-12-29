@@ -1,0 +1,23 @@
+"""Does recount21.py refuse what it must refuse? Made-up records.   test21.py <empty folder>"""
+import copy, json, subprocess, sys, numpy as np, ex18, ex21
+D = sys.argv[1]; F = [(f, i) for f in (*ex18.SHAPES, *ex18.TAB, 'drops') for i in range(60)]; g = np.random.default_rng(0); v = g.random((960, 3)); np.savez(D + '/ex21m-0.npz', sets=np.array([f'T|{f}|{i}' for f, i in F]), rows=np.full(960, 3), names=np.array(['a', 'b', 'c'] * 960), ar=v.ravel())
+rec = lambda p, f, i, n, v, a, w: dict(part=p, name=f, i=i, k=[2], number=2, radii=2, hdb=0., best=float(max(v)), A=float(v[a]), W=float(v[w]), A_chosen=n[a], W_chosen=n[w], A_groups=2, W_groups=2)
+R = [rec('T', f, i, 'abc', q, 0, int(q.argmax())) for (f, i), q in zip(F, v)]; Z = np.load('results/ex/kaggle-ex15-table.npz'); at = np.r_[0, np.cumsum(Z['rows'])]; y, n = Z['ar'], Z['names']
+for i, s in enumerate(Z['sets']):
+    p, f, no = s.split('|')[:3]
+    if p != 'T': R.append(rec(p, f, int(no), n[at[i]:at[i + 1]].tolist(), y[at[i]:at[i + 1]], 0, 1))
+K = [dict(name=f) for f in (*ex18.SHAPES, *ex18.TAB, *ex18.worlds4.NEW)]; part = lambda W: {'+'.join(a) + ' ' + h: [0, sorted(r['name'] for r in ex18.practice(K, ex21.RULE[h], a))] for a in W for h in ('A', 'E2')}; base = dict(winner='E2', scale=1., trees=200, finished=True)
+J = [dict(base, records=[r for r in R if r['name'] in ex18.SHAPES and r['part'] == 'T'], used=part(ex18.PAIRS)), dict(base, records=[r for r in R if r['name'] not in ex18.SHAPES or r['part'] != 'T'], used=part([(f,) for f in ex18.TAB] + [('drops',), ()]))]
+def run(A): [json.dump(j, open(f'{D}/{i}.json', 'w')) for i, j in enumerate(A)]; q = subprocess.run([sys.executable, 'code/ex/recount21.py', D + '/0.json', D + '/1.json', D], capture_output=True, text=True); assert not q.returncode, q.stderr; return q.stdout.strip().split('\n')[-1]
+def spoil(k):
+    A = copy.deepcopy(J)
+    if k == 'wrong pick': A[0]['records'][0]['A'] += .1
+    if k == 'missing set': A[0]['records'].pop()
+    if k == 'missing development set': A[1]['records'] = [r for r in A[1]['records'] if r['part'] != 'B'][:]
+    if k == 'saw the kind': A[1]['used']['steps E2'][1].append('steps')
+    if k == 'not finished': A[1]['finished'] = False
+    if k == 'worse': [r.update(W=r['A'], W_chosen=r['A_chosen']) for j in A for r in j['records']]
+    return A
+print('good:', run(J)); assert run(J).endswith('PASS')
+for k in ('wrong pick', 'missing set', 'missing development set', 'saw the kind', 'not finished'): o = run(spoil(k)); assert 'NOT VALID' in o, (k, o); print(k, '|', o)
+o = run(spoil('worse')); assert o.endswith('FAIL'); print('no better:', o)

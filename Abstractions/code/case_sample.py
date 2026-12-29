@@ -1,0 +1,7 @@
+"""look120, card C88: a fixed sample of real stories for bundles by the owner's rule. Drawn by size with one seed, before any was looked at. 12 to improve, 12 locked."""
+import json, sys, numpy as np
+E = [e for e in json.load(open('data/events.json', encoding='utf8'))['events'] if e['pieces']]; seen = ('Trade Truce For 6', 'Dense fog', 'violating Christmas', 'Hasina', 'Eisenkot', 'Khelo', 'Pollard', 'Sabarimala', 'Lakshadweep', 'Akhilesh', 'Balaji', 'Chhattisgarh Assembly', 'King Box')
+E = [e for e in E if not any(s in a['title'] for a in e['articles'] for s in seen)]; g = np.random.default_rng(120); out = []
+for lo, hi, n in ((18, 99, 6), (10, 17, 8), (5, 9, 10)): S = sorted((e for e in E if lo <= len(e['articles']) <= hi), key=lambda e: e['id']); pick = g.choice(len(S), min(n, len(S)), False); out += [(S[i], k % 2) for k, i in enumerate(pick)]; print(lo, hi, len(S), 'stories,', len(pick), 'drawn')
+order = g.permutation(len(out)); C = [dict(id=out[i][0]['id'], locked=int(out[i][1]), titles=[a['title'] for a in out[i][0]['articles']]) for i in order]; json.dump(C, open('Abstractions/results/look120/cases.json', 'w', encoding='utf8'), ensure_ascii=False)
+open(sys.argv[1] + '/stories.txt', 'w', encoding='utf8').write('\n\n'.join(f'STORY {n + 1} ({len(c["titles"])} headlines)\n' + '\n'.join(f'{i + 1}. {" ".join(t.split())}' for i, t in enumerate(c['titles'])) for n, c in enumerate(C))); print(len(C), 'stories', sum(len(c['titles']) for c in C), 'headlines, locked', sum(c['locked'] for c in C))

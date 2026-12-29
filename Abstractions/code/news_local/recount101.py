@@ -1,0 +1,14 @@
+"""Reads look101 by the plan of card C63.   recount101.py [file]"""
+import json, sys, numpy as np
+J = json.load(open(sys.argv[1] if len(sys.argv) > 1 else 'results/look101/kaggle-look101.json')); S = J['sets']; Q = ('old', 'mid', 'fresh')
+if len(sys.argv) < 2 and (J['scale'] < 1 or [S[s]['true'] for s in Q] != [211, 158, 276]): raise SystemExit('NOT VALID, no score shown')
+c2 = lambda n: n * (n - 1) / 2; f = lambda c: 2 * c[0] / max(c[1] + c[2], 1e-9); Y = {s: np.array(S[s]['y']) for s in Q}
+def table(s, p): p = np.unique(p, return_inverse=True)[1]; y = Y[s]; m = np.zeros((y.max() + 1, p.max() + 1)); np.add.at(m, (y, p), 1); return c2(m).sum(1), np.triu(m @ m.T, 1), c2(np.bincount(y))
+def score(t, w): r = w @ t[0]; return np.array([r, r + w @ t[1] @ w, w @ t[2]])
+M = J['methods']; P = {(a, s): table(s, S[s][a]['groups']) for a in M for s in Q}; one = {s: np.ones(Y[s].max() + 1) for s in Q}; g = np.random.default_rng(101); draws = [{s: np.bincount(g.integers(0, len(one[s]), len(one[s])), minlength=len(one[s])).astype(float) for s in Q} for _ in range(3000)]; tot = lambda a, w: f(sum(score(P[a, s], w[s]) for s in Q)); V = {a: np.array([tot(a, w) for w in draws]) for a in M}; each = lambda a: [f(score(P[a, s], one[s])) for s in Q]
+print('EVENTS, three sets; 95% intervals against JUDGE')
+for a in sorted(M, key=lambda a: -tot(a, one)): c = sum(score(P[a, s], one[s]) for s in Q); print('  %-7s P %.3f R %.3f F1 %.3f | %+.3f (%+.3f to %+.3f) better on %d | error %.0f (%s) |' % (a, c[0] / c[1], c[0] / c[2], f(c), f(c) - tot('JUDGE', one), *np.quantile(V[a] - V['JUDGE'], [.025, .975]), sum(x > y for x, y in zip(each(a), each('JUDGE'))), sum(S[s][a]['error'] for s in Q), ' '.join('%.0f' % S[s][a]['error'] for s in Q)), ' '.join('%s %.3f (best %.3f%s)' % (s, x, S[s][a]['best'], ', strength %s' % S[s][a]['strength'] if 'strength' in S[s][a] else '') for s, x in zip(Q, each(a))))
+print('DECIDING: BOTH minus JUDGE', 'PASSED' if np.quantile(V['BOTH'] - V['JUDGE'], .025) > 0 and sum(x > y for x, y in zip(each('BOTH'), each('JUDGE'))) > 1 else 'NOT PASSED')
+for a, b in (('BOTH', 'FORCED'), ('BOTH', 'CURVE'), ('BOTH', 'LADDER'), ('KIND', 'BOTH'), ('DROP', 'LADDER')): print('  %s minus %s %+.3f (%+.3f to %+.3f), described' % (a, b, tot(a, one) - tot(b, one), *np.quantile(V[a] - V[b], [.025, .975])))
+C = [(f(sum(score(table(s, r[s]['groups']), one[s]) for s in Q)), sum(r[s]['error'] for s in Q)) for r in J['shuffled']]; b = sum(S[s]['BOTH']['error'] for s in Q); print('SHUFFLED hints (the curve stays), %d copies: F1 %.3f, error %.0f; copies as good as BOTH: F1 %.0f%%, error %.0f%%' % (len(C), *np.mean(C, 0), 100 * np.mean([x[0] >= tot('BOTH', one) for x in C]), 100 * np.mean([x[1] <= b for x in C])))
+print('kept by DROP:', {s: S[s]['DROP']['hints'] for s in Q}); print('log-lifts, lowest to highest class, learned for the test on fresh:'); [print('  %-12s' % h, v) for h, v in S['fresh']['BOTH']['lifts'].items()]

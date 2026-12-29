@@ -1,0 +1,6 @@
+real check on old: attention off against the old matching, largest gap 1.9e-07
+true pairs (2761): of the weight of an article, matched by the same name or number-word 0.150, the same other word 0.162, a like word 0.040 | likeness of the same common word after attention 0.987
+hard wrong pairs (1570): of the weight of an article, matched by the same name or number-word 0.144, the same other word 0.130, a like word 0.036 | likeness of the same common word after attention 0.985
+does the likeness of the same common word after attention tell true from hard wrong pairs? AUC 0.556
+wrong pairs joined by EQUAL: same subject 494, other subject 58, subject unknown 530, all 1082
+4 s

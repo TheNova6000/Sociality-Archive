@@ -1,0 +1,141 @@
+FRONT DEBUGGER, five used sets: gains are leads, not proof
+self-check passed; 6 planted faults all found, none in the sound article
+loaded, 85 s
+  old: largest gap between the saved numbers and mine letters 0.0020, words 0.0020, lead 0.0020, text 0.0145
+  old: 430 articles have text now, 1 of them had none when the numbers were saved
+  mid: largest gap between the saved numbers and mine letters 0.0020, words 0.0020, lead 0.0020, text 0.0111
+  mid: 317 articles have text now, 4 of them had none when the numbers were saved
+  fresh: largest gap between the saved numbers and mine letters 0.0020, words 0.0020, lead 0.0020, text 0.0106
+  fresh: 336 articles have text now, 2 of them had none when the numbers were saved
+  learn1: largest gap between the saved numbers and mine letters 0.0020, words 0.0020, lead 0.6879, text 0.0469
+  learn1: 1251 articles have text now, 246 of them had none when the numbers were saved
+  clean3: largest gap between the saved numbers and mine letters 0.0020, words 0.0020, lead 0.0020, text 0.0020
+  clean3: 754 articles have text now, 0 of them had none when the numbers were saved
+EQUAL again: together 0.700 | 0.716 0.747 0.654 0.698 0.704 | cuts [0.2, 0.22, 0.22, 0.2, 0.22]
+EQUAL with the text saved until today, not rounded: together 0.708. M1 to M3 describe this one.
+
+M1a faults of the input (a pair counts when one of its two articles has the fault)
+  fault                                                      articles  true pairs  missed  miss rate  wrong joins
+  (all articles)                                                 4809        2761     635      0.230         1119
+  first two sentences run past the saved 300 letters             2190        2042     421      0.206          717
+  no excerpt                                                     1909        1463     331      0.226          594
+  no article text saved                                          1721        1440     416      0.289          524
+  no excerpt, though article text is saved                       1089        1168     245      0.210          422
+  excerpt cut off in the middle                                   480         744     169      0.227          270
+  time over 24 h before first seen                                310         138      28      0.203           61
+  excerpt only repeats the headline                               250         438      89      0.203          150
+  first two sentences stop at an initial or short form            236         179      40      0.223           73
+  text begins like 3 or more other pages (menu text)               49          84      58      0.690          101
+  text under 400 letters                                           47          28      19      0.679           21
+  text holds under 20% of the headline words                       29          39      34      0.872           27
+  text holds under 20% of the headline words, not menu text        20          19      17      0.895            2
+  "live" or "updates" in the headline                              14          76      28      0.368           10
+  time is midnight UTC or midnight India                           11           0       0      0.000            1
+  markup or entity left in headline or excerpt                      4           0       0      0.000            5
+  same excerpt on 3 or more articles                                3           0       0      0.000            0
+  menu text by paper: {'telanganatoday': 7, 'livemint': 3, 'independent': 8, 'thehindu': 12, 'skysports': 3, 'france24': 16} | by set: {'mid': 5, 'fresh': 1, 'learn1': 27, 'clean3': 16} | events touched: 45
+
+M1b words thrown away (a pair counts when BOTH articles hold the same lost word)
+  fault                           articles  true pairs  missed  miss rate  wrong joins  odds for one event
+  news word on the stop list          1714         401      90      0.224           93               8.978
+  single digit                         629         230      35      0.152           18              24.195
+  number split at comma or point       599         116      17      0.147           12             730.131
+  word broken at an accent              21           3       0      0.000            0             175.609
+  dotted initials (U.S.)                56           0       0      0.000            1               0.000
+  word the frozen base never saw       621          45       4      0.089            2            2926.817
+
+M2a each voice alone (share of articles with a partner whose partner is nearest, in 3, in 10)
+  voice    order AP  AP without time  nearest   in 3  in 10  groups F1
+  letters     0.634            0.612    0.885  0.960  0.991      0.629
+  words       0.652            0.636    0.896  0.966  0.990      0.675
+  lead        0.594            0.585    0.897  0.967  0.991      0.630
+  text        0.282            0.278    0.536  0.579  0.591      0.448
+  names       0.300            0.262    0.646  0.774  0.857      0.422
+  numbers     0.062            0.050    0.204  0.267  0.288      0.215
+  map         0.463            0.475    0.806  0.919  0.973      0.510
+  glove       0.279            0.263    0.639  0.806  0.924      0.396
+  MEAN        0.714            0.699    0.919  0.981  0.996      0.708
+
+M2b is the answer inside? of 2761 true pairs
+  true pairs                                                     number
+  near in at least one voice (10 nearest)                          2581
+  near in the mean (10 nearest)                                    2411
+  near in a voice, not in the mean                                  171
+  near in the mean, list made as long as the union (24 nearest)    2694
+  near in a voice, not in that longer list                            6
+  near in no voice                                                  180
+
+M2c where the errors of the groups arise (levels let through as many strangers as the mean at .22: letters 0.24, words 0.23, lead 0.26, text 0.22)
+  pair                                               true pairs missed  wrong pairs joined
+  the mean is over the cut: lost by the tree                       123                 863
+  mean under the cut, a voice is over its own level                149                 119
+  no voice over its level                                          363                 137
+  all                                                              635                1119
+
+M2d joining by "any voice over its level" instead of the mean
+  rule                      right pairs  wrong pairs
+  mean over .22                    2040         1203
+  any voice over its level         2280         2888
+
+M2e ceiling with the labels (cheating on purpose: best voice for a true pair, worst for a wrong one)
+  order                                       AP
+  mean as it is                            0.714
+  true pairs only get their best voice     0.892
+  the best voice for everybody, no labels  0.645
+  mean on the common scale, no labels      0.611
+  best voice for true, worst for wrong     0.944
+
+M3a scales of the voices (text: only where both have it)
+  voice    strangers mean  strangers 99.9%  true 25%  true 50%  true 75%  true over .22  strangers over .22
+  letters           0.025            0.184     0.196     0.294     0.403          0.693                1576
+  words             0.004            0.163     0.192     0.288     0.408          0.681                1312
+  lead              0.006            0.169     0.212     0.322     0.439          0.725                1743
+  text              0.022            0.217     0.258     0.363     0.485          0.830                1215
+  MEAN              0.013            0.157     0.215     0.306     0.413          0.739                1203
+
+M3b one cut for unlike kinds of pairs (single pairs; missed and wrong are of the groups)
+  kind                         true pairs  true middle  strangers 99.9%  own best cut  F1 there  F1 at .22  missed  wrong
+  all pairs                          2761        0.306            0.157         0.230     0.681      0.680     635   1119
+  both have text                     1321        0.335            0.176         0.230     0.723      0.716     219    595
+  text missing                       1440        0.275            0.145         0.210     0.645      0.641     416    524
+  both have an excerpt               1298        0.301            0.176         0.220     0.677      0.677     304    525
+  one has an excerpt                 1161        0.304            0.138         0.210     0.724      0.717     266    349
+  none has an excerpt                 302        0.331            0.166         0.270     0.628      0.576      65    245
+  both short (under 10 words)         111        0.378            0.194         0.290     0.649      0.586      21     79
+  one short, one long                 432        0.308            0.136         0.250     0.761      0.756      92     91
+  both long (20 or more)              758        0.306            0.190         0.220     0.650      0.650     189    371
+
+M3c one change at a time
+  change                                   AP  AP both text  AP text missing  groups F1  against EQUAL  F1 with best cut per set
+  list cut .10 and rounding, as built   0.714         0.761            0.673      0.703         -0.005                     0.725
+  EQUAL (no list cut, no rounding)      0.714         0.761            0.674      0.708          0.000                     0.726
+  letters fitted on headline + excerpt  0.715         0.762            0.676      0.699         -0.008                     0.715
+  words: rarity from all articles       0.715         0.761            0.676      0.708          0.000                     0.729
+  words: unseen words kept              0.715         0.761            0.676      0.714          0.006                     0.729
+  words: new rule                       0.716         0.762            0.677      0.701         -0.007                     0.717
+  lead: menu text removed               0.729         0.789            0.674      0.719          0.011                     0.738
+  text: new rule, no menu text          0.728         0.789            0.674      0.711          0.003                     0.728
+
+R3 line: text = -0.040 + 1.12 * mean of the other three; R6: -0.042 + 1.11
+
+M4 repair trials (cut from the other four sets; range = 95% against EQUAL not rounded)
+  trial                             AP    old    mid  fresh  learn1  clean3  together  to saved  to not rounded             range  best cut  missed  wrong
+  EQUAL as saved                        0.716  0.747  0.654   0.698   0.704     0.700                                                 0.715     683   1102
+  EQUAL, not rounded             0.714  0.716  0.747  0.654   0.713   0.706     0.708     0.008           0.000  +0.000 to +0.000     0.726     635   1119
+  R1 menu text out               0.733  0.716  0.758  0.654   0.734   0.719     0.723     0.023           0.015  +0.005 to +0.030     0.745     585   1082
+  R2 common scale                0.694  0.695  0.662  0.564   0.697   0.713     0.688    -0.011          -0.020  -0.041 to +0.003     0.702     666   1231
+  R3 missing text guessed        0.714  0.720  0.747  0.658   0.702   0.705     0.703     0.003          -0.005  -0.018 to +0.004     0.726     672   1097
+  R4 R1 + empty excerpts filled  0.735  0.761  0.750  0.634   0.736   0.683     0.717     0.018           0.010  -0.031 to +0.047     0.729     723    882
+  R5 R1 + new word rule          0.737  0.724  0.773  0.670   0.722   0.738     0.724     0.024           0.016  -0.001 to +0.037     0.746     607   1038
+  R6 R1 + R3 + R4 + R5           0.738  0.734  0.791  0.653   0.733   0.637     0.708     0.008           0.000  -0.049 to +0.045     0.742     717    969
+  control 1: random texts out    0.712  0.716  0.750  0.654   0.708   0.706     0.705     0.006          -0.003  -0.010 to +0.002     0.724     655   1104
+  control 2: random texts out    0.712  0.716  0.747  0.654   0.713   0.706     0.708     0.008           0.000  -0.001 to +0.001     0.725     635   1119
+  control 3: random texts out    0.712  0.716  0.747  0.654   0.711   0.710     0.708     0.008          -0.000  -0.003 to +0.002     0.723     639   1112
+
+M4b who carries R1 (looked at afterwards, not a trial)
+  pages taken out                                       articles  together  to not rounded  missed  wrong
+  thehindu, france24: menu text or a video notice             28     0.726           0.018     652    943
+  livemint, independent: a notice before the real text        11     0.708          -0.000     635   1120
+  telanganatoday, skysports: false alarm, real text           10     0.705          -0.003     635   1142
+
+done in 141 s

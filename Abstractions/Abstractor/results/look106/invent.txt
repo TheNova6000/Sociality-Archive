@@ -1,0 +1,18 @@
+true inside | true levels | weights | check | rooms split | levels found | articles in invented groups | story F1 after first split | event F1 at the end
+NOTHING | 0 | new | tested | 9% | 0.1 | 6% | 0.00 | 0.00
+NOTHING | 0 | new | untested | 100% | 1.4 | 60% | 0.00 | 0.00
+NOTHING | 0 | old | tested | 12% | 0.1 | 5% | 0.00 | 0.00
+NOTHING | 0 | old | untested | 100% | 1.3 | 41% | 0.00 | 0.00
+ONE EVENT | 0 | new | tested | 0% | 0.0 | 0% | 1.00 | 1.00
+ONE EVENT | 0 | new | untested | 0% | 0.0 | 0% | 1.00 | 1.00
+ONE EVENT | 0 | old | tested | 0% | 0.0 | 0% | 1.00 | 1.00
+ONE EVENT | 0 | old | untested | 0% | 0.0 | 0% | 1.00 | 1.00
+STORIES | 1 | new | tested | 100% | 1.0 | 0% | 1.00 | 1.00
+STORIES | 1 | new | untested | 100% | 1.0 | 0% | 1.00 | 1.00
+STORIES | 1 | old | tested | 100% | 1.0 | 0% | 1.00 | 1.00
+STORIES | 1 | old | untested | 100% | 1.0 | 0% | 1.00 | 1.00
+BOTH | 2 | new | tested | 100% | 1.3 | 0% | 0.97 | 0.50
+BOTH | 2 | new | untested | 100% | 1.3 | 0% | 0.97 | 0.50
+BOTH | 2 | old | tested | 100% | 1.3 | 0% | 0.98 | 0.49
+BOTH | 2 | old | untested | 100% | 1.3 | 0% | 0.98 | 0.49
+42 rooms each, made-up news

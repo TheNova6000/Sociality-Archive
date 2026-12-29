@@ -1,0 +1,5 @@
+"""EX30, step 1, on the laptop: the clean set as numbers, by the frozen way of groups_prepare.py; no labels go in. LIVE = the app's method (letters, one by one, cut .38, events open 72 hours), run here by the app's own function.   ex30_prepare.py"""
+import base64, io, json, sys, numpy as np
+sys.argv = ['groups_prepare.py']; import groups_prepare as G
+import events
+s = 'clean3'; G.make(s); Z = dict(np.load(G.A / f'results/groups/{s}.npz')); Z.pop('y'); r, _ = G.rows(s); L = G.let.transform([f"{G.R[a]['title']} {G.R[a]['excerpt'] or ''}" for a in r]); o = sorted(range(len(r)), key=lambda k: G.R[r[k]]['published']); T = np.asarray((L[o] @ L[o].T).todense()); g = np.empty(len(r), int); g[o] = events.group_online(T, [G.R[r[k]]['published'] for k in o], .38); Z['live'] = g.astype(np.int16); b = io.BytesIO(); np.savez_compressed(b, **Z); t = base64.b85encode(b.getvalue()).decode(); (G.A / 'Abstractor/code/groups/ex30_numbers.py').write_text('DATA = ' + repr(t) + '\n', encoding='ascii'); (G.A / 'results/news-clean3/order.json').write_text(json.dumps([G.R[a]['url'] for a in r]), encoding='utf-8'); print(len(r), 'articles, size', len(t) // 1024, 'KB')

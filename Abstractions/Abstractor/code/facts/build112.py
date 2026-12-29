@@ -1,0 +1,22 @@
+"""Cuts the event into sentences -> units.json (stays here), numbers for Kaggle, and the blind sheet for the owner."""
+import base64, html, json, re, sqlite3, sys, zlib, numpy as np
+from collections import Counter
+sys.path.insert(0, '../pipeline/process'); from bundles import squash, words
+E = json.load(open('../data/events.json', encoding='utf8'))['events']; E.sort(key=lambda e: -len(e['articles'])); ev = E[1]; NUM = dict(zip('one two three four five six seven eight nine ten eleven twelve'.split(), map(str, range(1, 13))))
+W = lambda t: {NUM.get(w, w) for w in words(re.sub(r"['’]s\b", '', squash(t.replace('’', "'")))) if len(w) > 1 or w.isdigit()}; df = Counter(w for e in E for a in e['articles'] for w in W(a['title'] + ' ' + (a['excerpt'] or ''))); N = sum(len(e['articles']) for e in E); idf = lambda w: np.log((N + 1) / (df[w] + 1)); lead = {}
+for p in ('../data/features.db', 'results/news-server/text3.db'): lead.update({u: l for u, l in sqlite3.connect(f'file:{p}?mode=ro', uri=True).execute('select url, lead from pages') if l})
+
+def sentences(t):
+    """whole sentences only: openings are cut at 300 letters, so a last piece without an end mark is dropped; U.S., Dr. and the like do not end a sentence"""
+    t = re.sub(r'(?<=[a-z0-9])([.!?]["”’]?)(?=[A-Z])', r'\1 ', t); t = re.sub(r'\b(U\.S|U\.K|U\.N|Dr|Mr|Mrs|Ms|St|Gen|Lt|Sen|Rep|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec|[A-Z])\.(?=\s)', r'\1<dot>', t)
+    return [q.replace('<dot>', '.').strip() for q in re.split(r'(?<=[.!?])\s+|(?<=[.!?]["”’])\s+', t) if re.search(r'[.!?]["”’\']?$', q.strip()) and not q.strip().endswith(('…', '...'))]
+cover = lambda a, b: sum(idf(w) for w in a & b) / max(sum(idf(w) for w in a), 1e-9); U = []
+for k, a in enumerate(sorted(ev['articles'], key=lambda a: a['published'])):
+    own = []; text = html.unescape(max(a['excerpt'] or '', lead.get(a['url'], ''), key=len)); S = [a['title']] + sentences(text)
+    for j, s in enumerate(S):
+        if j and (len(W(s)) < 5 or any(cover(W(s), o) >= .5 for o in own) or s.endswith(('…', '...'))): continue
+        own.append(W(s)); U.append(dict(article=k, title=j == 0, time=a['published'], source=a['source'], text=s, words=sorted(W(s))))
+v = sorted({w for u in U for w in u['words']}); ix = {w: i for i, w in enumerate(v)}; d = dict(p=[max(df[w], 1) / N for w in v], digit=[w[0].isdigit() for w in v], rows=[[ix[w] for w in u['words']] for u in U], article=[u['article'] for u in U])
+json.dump(U, open('results/look112/units.json', 'w', encoding='utf8'), ensure_ascii=False); open('code/facts/event_numbers.py', 'w').write(f"DATA = r'''{base64.b85encode(zlib.compress(json.dumps(d).encode())).decode()}'''\n"); print(len(U), 'sentences,', sum(u['title'] for u in U), 'titles; the first 40 reach', U[39]['time'][:16])
+q = html.escape; rows = ''.join(f"<div class=r><small>{i + 1} · {u['time'][5:16].replace('T', ' ')} · {q(u['source'])}</small><p>{q(u['text'])}</p>" + ''.join(f"<label><input type=radio name=s{i} value={c}> {t}</label>" for c, t in (('k', 'known'), ('c', 'changed'), ('n', 'new'), ('x', 'unclear'))) + '</div>' for i, u in enumerate(U[:40]))
+open('results/look112/sheet.html', 'w', encoding='utf8').write('''<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>40 sentences</title><style>body{font:17px/1.5 system-ui,sans-serif;color:#111827;max-width:760px;margin:2rem auto;padding:0 1rem 9rem}.r{border-top:1px solid #cfe5f7;padding:.8rem 0}.r p{margin:.2rem 0 .4rem}small{color:#4b5563}label{margin-right:1.2rem;cursor:pointer}footer{position:fixed;bottom:0;left:0;right:0;background:#eef7fd;padding:.7rem 1rem;text-align:center}input[type=text]{width:min(90%,640px);font:15px monospace;padding:.4rem}</style><h1>Known, changed or new?</h1><p>Read from top to bottom, in order of time. Compare each sentence only with the sentences <b>above</b> it.</p><ul><li><b>known</b>: the sentences above already told you this</li><li><b>changed</b>: the same fact, but with a new number or a correction</li><li><b>new</b>: it tells you something the ones above did not</li><li><b>unclear</b>: you cannot decide</li></ul>''' + rows + '''<footer><span id=n>0 of 40</span><br><input type=text id=o readonly onclick="this.select()"></footer><script>document.addEventListener("change",()=>{let s="",n=0;for(let i=0;i<40;i++){let c=document.querySelector("input[name=s"+i+"]:checked");s+=c?c.value:"-";n+=!!c}document.getElementById("o").value=s;document.getElementById("n").textContent=n+" of 40. When done, copy this line into the chat:"})</script>''')

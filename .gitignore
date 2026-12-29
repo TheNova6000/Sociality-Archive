@@ -1,0 +1,25 @@
+# secrets and private addresses
+.env
+deploy/oracle/server.json
+deploy/oracle/alert-topic.txt
+
+# news data: private, and other people's article texts are not republished
+data/
+pipeline/labels/
+Abstractions/results/
+
+# college reports with names and roll numbers
+Abstractions/report/
+
+# screenshots of other websites
+documentation/4-website/shots/ref-*.png
+
+# made by programs
+node_modules/
+__pycache__/
+*.pyc
+website/dist/
+search/bin/
+.ipynb_checkpoints/
+.~lock*
+~$*

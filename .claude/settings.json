@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && python deploy/oracle/check.py --quiet 2>&1; exit 0",
+            "timeout": 60,
+            "statusMessage": "Checking the Oracle collector..."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+[Unit]
+Description=Sociality collector health check, phone alert if something serious is wrong
+
+[Service]
+Type=oneshot
+User=__USER__
+ExecStart=/usr/bin/python3 __HOME__/deploy/oracle/alert.py
+Nice=10
+MemoryMax=60M

@@ -1,0 +1,390 @@
+[
+ {
+  "name": "one message, many wordings",
+  "why": "reactions and additions belong to it",
+  "headlines": [
+   "India, Japan sign semiconductor pact for ten years",
+   "Japan and India agree on 10-year chip partnership",
+   "India signs semiconductor deal with Japan amid supply worries",
+   "India-Japan chip pact: what it means for industry",
+   "Semiconductor pact signed between India and Japan",
+   "Japan, India seal decade-long semiconductor agreement",
+   "Opposition questions India-Japan semiconductor pact"
+  ],
+  "bundles": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "rising numbers",
+  "why": "a new count updates the same message",
+  "headlines": [
+   "Bus falls into gorge in Himachal, 4 killed",
+   "Himachal bus accident: death toll rises to 9",
+   "Bus plunges into gorge in Himachal; 6 dead, 20 injured",
+   "9 killed, 23 injured as bus falls into Himachal gorge",
+   "Himachal bus tragedy: toll climbs to 11",
+   "PM condoles deaths in Himachal bus accident"
+  ],
+  "bundles": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "accident, then arrest",
+  "why": "an arrest is another happening",
+  "headlines": [
+   "Fire at Pune warehouse kills three workers",
+   "Three workers die in Pune warehouse fire",
+   "Massive blaze guts warehouse in Pune, 3 dead",
+   "Pune warehouse fire: families of victims seek compensation",
+   "Owner of Pune warehouse arrested for negligence",
+   "Police arrest Pune warehouse owner two days after blaze",
+   "Warehouse owner held, sent to custody in Pune"
+  ],
+  "bundles": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "accident, arrest, order",
+  "why": "three happenings",
+  "headlines": [
+   "Bridge collapses in Bihar, two missing",
+   "Under-construction bridge collapses in Bihar's Supaul",
+   "Bihar bridge collapse: two workers missing",
+   "Contractor arrested in Bihar bridge collapse case",
+   "Police arrest contractor of collapsed Bihar bridge",
+   "Bihar to audit every bridge after collapse",
+   "Bihar orders safety audit of all bridges",
+   "Nitish government orders inspection of 300 bridges"
+  ],
+  "bundles": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   2,
+   2,
+   2
+  ]
+ },
+ {
+  "name": "cricket series",
+  "why": "squad, match, retirement",
+  "headlines": [
+   "India name 15-member squad for Test series against England",
+   "BCCI announces India squad for England Tests",
+   "India squad for England series: Pant returns",
+   "India beat England by 5 wickets in first Test",
+   "Pant century powers India to win over England",
+   "Mark Wood retires from Test cricket",
+   "India win first Test against England, lead series 1-0",
+   "England pacer Wood announces retirement from Tests"
+  ],
+  "bundles": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   2,
+   1,
+   2
+  ]
+ },
+ {
+  "name": "film",
+  "why": "release, box office, streaming",
+  "headlines": [
+   "Trailer of Dhruva Nakshatram sequel released",
+   "Dhruva Nakshatram 2 trailer: Vikram returns as spy",
+   "Dhruva Nakshatram 2 box office day 1: film earns Rs 32 crore",
+   "Dhruva Nakshatram 2 collects Rs 58 crore in two days",
+   "Box office: Dhruva Nakshatram 2 crosses Rs 100 crore",
+   "Dhruva Nakshatram 2 to stream on Netflix from February",
+   "When and where to watch Dhruva Nakshatram 2 on OTT"
+  ],
+  "bundles": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   2,
+   2
+  ]
+ },
+ {
+  "name": "court case",
+  "why": "arrest, bail, verdict",
+  "headlines": [
+   "ED arrests former minister in liquor scam",
+   "Former minister arrested by ED in liquor policy case",
+   "High Court grants bail to former minister in liquor case",
+   "Liquor scam: ex-minister gets bail from High Court",
+   "Court convicts former minister in liquor scam, seven years jail",
+   "Former minister sentenced to 7 years in liquor case"
+  ],
+  "bundles": [
+   0,
+   0,
+   1,
+   1,
+   2,
+   2
+  ]
+ },
+ {
+  "name": "election",
+  "why": "polling, result, oath",
+  "headlines": [
+   "Voting begins for 70 seats in Uttarakhand",
+   "Uttarakhand polls: 62% turnout recorded",
+   "Uttarakhand votes in single phase, 62 per cent turnout",
+   "BJP wins Uttarakhand with 44 seats",
+   "Uttarakhand results: BJP retains power, Congress gets 23 seats",
+   "Uttarakhand chief minister takes oath with nine ministers",
+   "BJP sweeps Uttarakhand assembly election",
+   "New chief minister sworn in in Dehradun"
+  ],
+  "bundles": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   2,
+   1,
+   2
+  ]
+ },
+ {
+  "name": "earthquake",
+  "why": "quake with its toll, aid, second quake",
+  "headlines": [
+   "Magnitude 6.9 earthquake hits Nepal, 40 dead",
+   "Strong earthquake strikes Nepal; toll reaches 65",
+   "Nepal earthquake: dozens killed, hundreds hurt",
+   "India sends rescue team and medicines to Nepal",
+   "IAF aircraft carrying relief material leaves for Nepal",
+   "Another earthquake of magnitude 5.4 jolts Nepal",
+   "Fresh 5.4 quake shakes Nepal, panic in Kathmandu"
+  ],
+  "bundles": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   2,
+   2
+  ]
+ },
+ {
+  "name": "policy",
+  "why": "announcement, protest, rollback",
+  "headlines": [
+   "Government raises fuel tax by Rs 5 a litre",
+   "Fuel tax hiked by five rupees per litre",
+   "Petrol, diesel dearer as government raises tax",
+   "Truckers go on strike against fuel tax hike",
+   "Nationwide truckers' strike over fuel tax enters second day",
+   "Government rolls back fuel tax hike after protests",
+   "Fuel tax increase withdrawn"
+  ],
+  "bundles": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   2,
+   2
+  ]
+ },
+ {
+  "name": "same name, other matter",
+  "why": "one person, two matters",
+  "headlines": [
+   "Virat Kohli opens cricket academy in Delhi",
+   "Kohli launches academy for young cricketers",
+   "Virat Kohli fined for slow over rate in Mumbai match",
+   "Kohli fined Rs 12 lakh for slow over-rate"
+  ],
+  "bundles": [
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "two cities",
+  "why": "the same kind of thing in two places",
+  "headlines": [
+   "Heavy rain floods Chennai, schools shut",
+   "Chennai flooded after overnight rain, schools closed",
+   "Chennai rain: subways under water",
+   "Landslide after rain kills two in Munnar",
+   "Two killed in Munnar landslide",
+   "Munnar landslide: road to Kochi blocked"
+  ],
+  "bundles": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "company",
+  "why": "launch, price, recall",
+  "headlines": [
+   "Tata unveils electric Sierra with 500 km range",
+   "Tata Sierra EV launched, promises 500-km range",
+   "Electric Sierra: Tata's new SUV revealed",
+   "Tata recalls 2,000 Nexon cars over brake fault",
+   "Nexon recall: Tata to replace brake parts"
+  ],
+  "bundles": [
+   0,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "space mission",
+  "why": "launch, docking",
+  "headlines": [
+   "ISRO launches Gaganyaan crew module from Sriharikota",
+   "Gaganyaan lifts off with crew module",
+   "ISRO's Gaganyaan mission launched successfully",
+   "Gaganyaan crew module splashes down in Bay of Bengal",
+   "Navy recovers Gaganyaan module after splashdown"
+  ],
+  "bundles": [
+   0,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "name": "nothing repeats",
+  "why": "every report another matter",
+  "headlines": [
+   "Metro line extended to airport",
+   "School wins national chess title",
+   "Lake cleaned by volunteers",
+   "Hospital gets new scanner",
+   "Bus fares to rise in January"
+  ],
+  "bundles": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "name": "copies",
+  "why": "the same headline again and again",
+  "headlines": [
+   "Assembly passes land reform bill",
+   "Assembly passes land reform bill",
+   "Assembly passes land reform bill",
+   "Assembly passes land reform bill",
+   "Land reform bill passed by Assembly",
+   "Assembly clears land reform bill"
+  ],
+  "bundles": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "name": "stranger inside",
+  "why": "a report that does not belong",
+  "headlines": [
+   "Kerala reports 12 new Nipah cases",
+   "Nipah: Kerala tests 300 contacts",
+   "Nipah cases in Kerala rise to 12, two die",
+   "Kerala shuts schools in Kozhikode over Nipah",
+   "Goa carnival to begin on February 14"
+  ],
+  "bundles": [
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "name": "long story",
+  "why": "many articles, four happenings",
+  "headlines": [
+   "Student leader found dead in Kota hostel",
+   "Kota: student leader's body found in hostel room",
+   "Student leader dies in Kota, family alleges murder",
+   "Kota hostel death: police register case",
+   "Mystery over student leader's death in Kota",
+   "Students clash with police in Jaipur",
+   "Internet suspended in Jaipur after student violence",
+   "Thousands of students march in Jaipur over leader's death",
+   "Jaipur: student protest turns violent, 14 hurt",
+   "CBI takes over probe into student leader's death",
+   "Rajasthan hands student death case to CBI",
+   "CBI arrests hostel warden in Kota",
+   "CBI registers FIR in Kota student leader case",
+   "Warden held for murder of student leader",
+   "Hostel warden arrested in student leader case"
+  ],
+  "bundles": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   3,
+   2,
+   3,
+   3
+  ]
+ }
+]

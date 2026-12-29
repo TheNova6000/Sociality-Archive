@@ -1,0 +1,9 @@
+"""Does recount20.py accept a complete pair of files and refuse broken ones? Made-up picks from the saved tables, no result.   test20.py"""
+import json, os, subprocess, sys, tempfile, copy, numpy as np, ex18
+old = [r for h in (0, 1) for r in json.load(open(f'results/ex18/kaggle-ex18-{h}.json'))['records']]; away = ['+'.join(a) for a in ex18.PAIRS + tuple((f,) for f in (*ex18.TAB, 'drops'))]; fake = [dict(name=f) for f in (*ex18.SHAPES, *ex18.TAB, *ex18.worlds4.NEW, 'drops')]
+def half(p, H, src): return dict(part=p, base='C', scale=1., trees=100, finished=True, errors=0, moved=0, used={q: [0, sorted({r['name'] for r in ex18.practice(fake, 'C', q.split('+'))})] for q in away}, records=[dict(name=r['name'], i=r['i'], k=r['k'], best=r['best'], **{h + e: r[s + e] for h, s in zip(H, src) for e in ('', '_chosen', '_groups')}) for r in old])
+good = half(0, ('B', 'S', 'Ss'), ('C', 'D', 'Cs')), half(1, ('M', 'Ms', 'SM'), ('C', 'Cs', 'D')); d = tempfile.mkdtemp()
+def run(j): f = [os.path.join(d, f'{i}.json') for i in (0, 1)]; [json.dump(x, open(p, 'w')) for x, p in zip(j, f)]; r = subprocess.run([sys.executable, 'code/ex/recount20.py', *f], capture_output=True, text=True); return r.stdout + r.stderr[-300:]
+def broken(f): j = copy.deepcopy(good); f(j); return j
+o = run(good); assert 'NOT VALID' not in o and 'TO THE LONG RUN' in o, o; print('complete pair accepted')
+for n, f in dict(wrong_pick=lambda j: j[1]['records'][5].update(M=.123), missing_set=lambda j: j[1]['records'].pop(), other_base=lambda j: j[1].update(base='D2'), unfinished=lambda j: j[0].update(finished=False), small=lambda j: j[0].update(scale=.05), leak=lambda j: j[1]['used']['bent'][1].append('bent'), swapped=lambda j: j[0].update(part=1), moved=lambda j: j[1].update(moved=3)).items(): o = run(broken(f)); assert 'NOT VALID' in o and 'TO THE LONG RUN' not in o, (n, o); print('refused:', n)

@@ -1,0 +1,10 @@
+exploratory, after the verdict; 20 shuffled copies per set; groups of 2 / 3-4 / 5-8 / 9+
+old | true events: forms at ['0.41', '0.32', '0.31'] joins others at ['0.23', '0.13', '0.22'] life ['0.56', '0.59', '0.39'] | shuffled: forms at ['0.11', '0.07', '0.04'] joins others at ['0.06', '0.04', '0.02'] life ['0.66', '0.52', '0.32']
+   by life : groups above all but one per shuffled copy: 24 of them pure events 8
+   by height where it forms : groups above all but one per shuffled copy: 176 of them pure events 80
+mid | true events: forms at ['0.38', '0.27', '0.24'] joins others at ['0.17', '0.19', '0.10'] life ['0.76', '0.25', '0.61'] | shuffled: forms at ['0.11', '0.07', '0.04'] joins others at ['0.05', '0.04', '0.02'] life ['0.68', '0.50', '0.27']
+   by life : groups above all but one per shuffled copy: 19 of them pure events 6
+   by height where it forms : groups above all but one per shuffled copy: 140 of them pure events 68
+fresh | true events: forms at ['0.36', '0.30', '0.23'] joins others at ['0.21', '0.19', '0.11'] life ['0.58', '0.45', '0.68'] | shuffled: forms at ['0.11', '0.07', '0.04'] joins others at ['0.06', '0.04', '0.03'] life ['0.64', '0.49', '0.31']
+   by life : groups above all but one per shuffled copy: 26 of them pure events 11
+   by height where it forms : groups above all but one per shuffled copy: 132 of them pure events 75

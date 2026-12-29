@@ -1,0 +1,4 @@
+0 hours apart inside a bundle 22, by lot 33, p 0.002
+1 hours apart inside a bundle 14, by lot 28, p 0.002
+2 hours apart inside a bundle 7, by lot 9, p 0.002
+3 hours apart inside a bundle 86, by lot 89, p 0.188

@@ -1,0 +1,22 @@
+
+news: 1200 items | kept nodes 664, finest groups 333 | k-means 400, HDBSCAN 634 | level found without structure 1 of 20
+   event            211 groups, 116 found well (F .8) | tree F 0.799, chance 0.228, shuffled 0.220 | Rand: machine 0.316, k-means 0.363, HDBSCAN 0.393
+
+code: 1200 items | kept nodes 596, finest groups 299 | k-means 400, HDBSCAN 805 | level found without structure 2 of 20
+   lib                5 groups,   1 found well (F .8) | tree F 0.653, chance 0.336, shuffled 0.335 | Rand: machine 0.020, k-means 0.017, HDBSCAN 0.024
+   package           37 groups,   7 found well (F .8) | tree F 0.648, chance 0.185, shuffled 0.135 | Rand: machine 0.058, k-means 0.051, HDBSCAN 0.067
+   file              95 groups,  23 found well (F .8) | tree F 0.633, chance 0.171, shuffled 0.053 | Rand: machine 0.215, k-means 0.231, HDBSCAN 0.235
+
+pictures: 1200 items | kept nodes 24, finest groups 13 | k-means 12, HDBSCAN 476 | level found without structure 0 of 20
+   digit             10 groups,   7 found well (F .8) | tree F 0.845, chance 0.190, shuffled 0.182 | Rand: machine 0.728, k-means 0.704, HDBSCAN 0.522
+
+movement: 347 items | kept nodes 14, finest groups 8 | k-means 2, HDBSCAN 3 | level found without structure 2 of 20
+   moving or still    2 groups,   2 found well (F .8) | tree F 1.000, chance 0.672, shuffled 0.672 | Rand: machine 0.278, k-means 0.966, HDBSCAN 0.747
+   activity           6 groups,   3 found well (F .8) | tree F 0.825, chance 0.320, shuffled 0.318 | Rand: machine 0.635, k-means 0.335, HDBSCAN 0.522
+
+animals: 101 items | kept nodes 46, finest groups 24 | k-means 59, HDBSCAN 32 | level found without structure 0 of 20
+   class              7 groups,   6 found well (F .8) | tree F 0.947, chance 0.459, shuffled 0.413 | Rand: machine 0.253, k-means 0.129, HDBSCAN 0.397
+
+G1 carries over {'news': True, 'code': True, 'pictures': True, 'movement': True, 'animals': True} -> PASSED (5 of 5, needs 4)
+G2 can say none {'news': True, 'code': True, 'pictures': True, 'movement': True, 'animals': True} -> PASSED (5 of 5, needs 4)
+G3 as good as standard {'news': False, 'code': False, 'pictures': True, 'movement': False, 'animals': False} -> NOT PASSED (1 of 5, needs 3)

@@ -1,0 +1,19 @@
+{
+ "locked": "2026-12-21T13:20:52",
+ "sha256": {
+  "experiments/A09-zoom-only/PREREGISTRATION.md": "9befbb7d875c7b58ad80e3eaa93d958643346055855b6c0c8035351e72051061",
+  "code/a09/baselines.py": "6c7f5c6f990de17bb3bf133e587a9e114db3f1725e132a7cad4d4b89eae9d00a",
+  "code/a09/bdev.py": "bfbd80afa004be0f90861932946ee5ad594f2f1afc13ea32d3a0f99d3141c5a1",
+  "code/a09/check_data.py": "e19535b08f8f1bf1f716bb09e67ff8446d434e276a91486770eb781ffea0a6a5",
+  "code/a09/data.py": "5b7ee90b05cd417347a175b102083bdb1c42320bb2b9685b3cfe7798fe3ab212",
+  "code/a09/dev.py": "ebe54ed89f51c05e30ee88e5202dd823b8c5d7ea0919512524ee578b1313e0b4",
+  "code/a09/dev2.py": "3b8b3717e2efbdc142f8c8d94d818085710647c022a3189ca7e32c1ac21948b0",
+  "code/a09/dev3.py": "c9ed0c9ffcd1319fed7afeb0fe17850076142e536f8aebef50b36590ef2385d0",
+  "code/a09/dev3_anneal.py": "858bbfb13859038a079a78b0b46a14c6c7b58a80f697ecd3bcf05c8d1b7e1673",
+  "code/a09/dev4_cutoff.py": "0eaebedc1deb6fbf4b77a9264ce82ef17228339c5e20cec8adf54d8c1d9e68a3",
+  "code/a09/levels.py": "038575fb8ffe85a93d557ae3e0c666120696e0215df36386435055a17c7e361c",
+  "code/a09/smoke.py": "539458a70e6b6f13102899e113b445c8a3037ad3fc4221a9dff6f3d2a86694ae",
+  "code/a09/test.py": "d8381f586a8d4beed0a2e70187dcfa2d0c0b2391e63f55758ec189c167489299",
+  "code/a09/trees.py": "5d3b53a4c0c9b83fb9f97d35387453a4d3bf65f8ea638c4b1e24b77831af7caf"
+ }
+}

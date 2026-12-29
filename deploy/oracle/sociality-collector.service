@@ -1,0 +1,21 @@
+[Unit]
+Description=Sociality news collector (a polite round every 30 minutes)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=__USER__
+WorkingDirectory=__HOME__
+Environment=PYTHONIOENCODING=utf-8
+# SELinux (Oracle Linux) does not let systemd start a program kept in a home folder, so the system Python
+# runs and finds the packages installed in the venv through PYTHONPATH.
+Environment=PYTHONPATH=__SITE__
+ExecStart=/usr/bin/python3 __HOME__/pipeline/collect/collect.py --every 30
+Restart=always
+RestartSec=60
+# a small machine: keep the collector from taking all of it
+MemoryMax=200M
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

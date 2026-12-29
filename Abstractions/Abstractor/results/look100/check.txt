@@ -1,0 +1,20 @@
+recipe with the rarities of 17,000 articles 0.642, of 20,000 (look100) 0.625
+  LEAD               minus OLD RECIPE +0.047 (-0.006 to +0.099) better on 3
+  LEAD               minus OLD TEXT   +0.024 (-0.029 to +0.070) better on 3
+  SMALL              minus OLD RECIPE +0.057 (+0.006 to +0.109) better on 3
+  SMALL              minus OLD TEXT   +0.034 (-0.012 to +0.081) better on 3
+  SMALL+ladder       minus OLD RECIPE +0.077 (+0.027 to +0.130) better on 3
+  SMALL+ladder       minus OLD TEXT   +0.055 (+0.006 to +0.103) better on 3
+  SMALL+combination  minus OLD RECIPE +0.074 (+0.029 to +0.121) better on 3
+  SMALL+combination  minus OLD TEXT   +0.051 (+0.011 to +0.095) better on 3
+  RECIPE             minus OLD RECIPE -0.017 (-0.034 to -0.002) better on 0
+  RECIPE             minus OLD TEXT   -0.040 (-0.079 to -0.002) better on 0
+  SMALL+ladder       minus SMALL      +0.021 (-0.014 to +0.057)
+  SMALL+ladder       minus LEAD       +0.030 (-0.016 to +0.087)
+  SMALL+combination  minus SMALL      +0.017 (-0.014 to +0.052)
+  SMALL                                        error [376, 264, 519] sum 1159 | F1 0.699
+  SMALL + ladder                               error [337, 252, 441] sum 1029 | F1 0.720
+  SMALL + bends of the likeness                error [336, 243, 472] sum 1052 | F1 0.713
+  SMALL + bends + ladder                       error [322, 238, 426] sum 986 | F1 0.722
+  SMALL + bends + nearest ranks                error [345, 240, 471] sum 1055 | F1 0.707
+  SMALL + bends + nearest ranks + ladder       error [323, 236, 423] sum 982 | F1 0.719

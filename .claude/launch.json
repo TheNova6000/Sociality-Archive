@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "sociality-api", "runtimeExecutable": "node", "runtimeArgs": ["backend/src/server.js"], "port": 3000 },
+    { "name": "sociality-website", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "website", "run", "dev"], "port": 5173 }
+  ]
+}

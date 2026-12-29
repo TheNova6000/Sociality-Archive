@@ -1,0 +1,42 @@
+STORIES, fresh news, 563 articles, 340 stories. After the FIRST split
+  events only                        groups  426 | P 0.925 R 0.219 F1 0.355 | B3 0.844 | without the largest story 0.428
+  TREE normal, no time               groups  304 | P 0.690 R 0.423 F1 0.525 | B3 0.835 | without the largest story 0.572
+  rooms of look97, second round      groups  254 | P 0.535 R 0.594 F1 0.563 | B3 0.795 | without the largest story 0.493
+  UNSPLIT wide rooms                 groups  125 | P 0.221 R 0.696 F1 0.335 | B3 0.560 | without the largest story 0.239
+  NEW split in 33 rooms of 54        groups  212 | P 0.578 R 0.547 F1 0.562 | B3 0.756 | without the largest story 0.487
+  OLD split in 33 rooms of 54        groups  208 | P 0.560 R 0.526 F1 0.542 | B3 0.750 | without the largest story 0.478
+  SWAP split in 31 rooms of 54       groups  202 | P 0.573 R 0.633 F1 0.602 | B3 0.748 | without the largest story 0.485
+  NAMES split in 32 rooms of 54      groups  208 | P 0.599 R 0.615 F1 0.607 | B3 0.756 | without the largest story 0.486
+  EQUAL split in 32 rooms of 54      groups  200 | P 0.545 R 0.542 F1 0.543 | B3 0.736 | without the largest story 0.460
+  JOINS split in 26 rooms of 54      groups  250 | P 0.360 R 0.264 F1 0.305 | B3 0.732 | without the largest story 0.350
+  UNTESTED split in 50 rooms of 54   groups  237 | P 0.674 R 0.544 F1 0.602 | B3 0.784 | without the largest story 0.536
+  NEW in the narrow rooms            groups  267 | P 0.699 R 0.515 F1 0.593 | B3 0.817 | without the largest story 0.582
+  same splits, members drawn by lot: F1 0.353 (0.341 to 0.363)
+QUESTIONS (97.5% intervals)
+  Z1 NEW - OLD weights                 +0.020 (-0.007 to +0.037) not passed
+  Z2 NEW - UNSPLIT                     +0.227 (+0.073 to +0.381) PASSED
+  NEW - SWAP                           -0.039 (-0.091 to +0.053) described
+  NEW - NAMES                          -0.044 (-0.092 to +0.025) described
+  NEW - EQUAL                          +0.019 (-0.008 to +0.055) described
+  NEW - JOINS                          +0.258 (+0.080 to +0.416) described
+  NEW - UNTESTED                       -0.040 (-0.094 to -0.015) described
+  NEW - normal tree                    +0.038 (-0.157 to +0.192) described
+  NEW - second round                   -0.001 (-0.114 to +0.123) described
+WHERE IS IT LOST? best stopping place in every room, seen with labels
+  NEW: right place in its own trees  groups  309 | P 0.821 R 0.645 F1 0.723 | B3 0.877 | without the largest story 0.639
+  OLD: right place in its own trees  groups  315 | P 0.842 R 0.630 F1 0.721 | B3 0.878 | without the largest story 0.633
+  perfect splits (limit of the rooms) groups  326 | P 0.930 R 0.696 F1 0.796 | B3 0.919 | without the largest story 0.750
+LADDER, rung by rung: F1 for stories (fresh) and events (all sets)
+  WIDE  old    rung 0: 125 groups, events 0.124 | rung 1: 216 groups, events 0.323 | rung 2: 220 groups, events 0.333
+  WIDE  mid    rung 0: 157 groups, events 0.239 | rung 1: 174 groups, events 0.368
+  WIDE  fresh  rung 0: 125 groups, events 0.149, stories 0.335 | rung 1: 212 groups, events 0.400, stories 0.562
+  TOP   old    rung 0: 1 groups, events 0.003 | rung 1: 212 groups, events 0.238 | rung 2: 234 groups, events 0.331 | rung 3: 238 groups, events 0.343
+  TOP   mid    rung 0: 1 groups, events 0.004 | rung 1: 176 groups, events 0.304 | rung 2: 188 groups, events 0.459 | rung 3: 189 groups, events 0.465
+  TOP   fresh  rung 0: 1 groups, events 0.003, stories 0.013 | rung 1: 270 groups, events 0.479, stories 0.532 | rung 2: 276 groups, events 0.500, stories 0.545
+  public headlines, all in one room, NEW | rung 0: 1 groups, stories 0.202 | rung 1: 205 groups, stories 0.288 | rung 2: 234 groups, stories 0.205 | rung 3: 238 groups, stories 0.201
+  public headlines, all in one room, OLD | rung 0: 1 groups, stories 0.202 | rung 1: 205 groups, stories 0.288 | rung 2: 234 groups, stories 0.173
+MADE-UP ROOMS: story F1 after the first split, by how clear a story is (chance that an article has a word of its story)
+  1-1 articles per event, NEW: 0.70: 0.93 (split 100%) | 0.50: 0.68 (split 90%) | 0.35: 0.33 (split 30%) | 0.20: 0.25 (split 15%)
+  1-1 articles per event, OLD: 0.70: 0.95 (split 100%) | 0.50: 0.62 (split 85%) | 0.35: 0.37 (split 50%) | 0.20: 0.24 (split 10%)
+  1-3 articles per event, NEW: 0.70: 0.99 (split 100%) | 0.50: 0.96 (split 100%) | 0.35: 0.79 (split 100%) | 0.20: 0.52 (split 100%)
+  1-3 articles per event, OLD: 0.70: 0.99 (split 100%) | 0.50: 0.88 (split 100%) | 0.35: 0.74 (split 100%) | 0.20: 0.50 (split 100%)

@@ -1,0 +1,8 @@
+4 methods against LETTERS; interval 98.8%
+  MEMORY        P 0.640 R 0.659 F1 0.649 | +0.007 (-0.033 to +0.046) better on 2 | old 0.649 (cut 0.3, best 0.649) mid 0.648 (cut 0.3, best 0.648) fresh 0.650 (cut 0.3, best 0.650)
+  LETTERS       P 0.661 R 0.625 F1 0.642 | +0.000 (+0.000 to +0.000) better on 0 | old 0.683 (cut 0.24, best 0.683) mid 0.627 (cut 0.24, best 0.627) fresh 0.616 (cut 0.24, best 0.626)
+  SLOW          P 0.670 R 0.602 F1 0.634 | -0.008 (-0.040 to +0.024) better on 2 | old 0.684 (cut 0.24, best 0.693) mid 0.627 (cut 0.24, best 0.627) fresh 0.590 (cut 0.26, best 0.626)
+  SUPPORT       P 0.537 R 0.657 F1 0.591 | -0.051 (-0.107 to +0.002) better on 0 | old 0.586 (cut 0.32, best 0.588) mid 0.587 (cut 0.32, best 0.607) fresh 0.600 (cut 0.34, best 0.618)
+  CONCEPTS      P 0.560 R 0.612 F1 0.585 | -0.057 (-0.116 to -0.002) better on 0 | old 0.571 (cut 0.16, best 0.580) mid 0.605 (cut 0.16, best 0.605) fresh 0.587 (cut 0.16, best 0.594)
+
+PASSED, candidates for the next clean test: none

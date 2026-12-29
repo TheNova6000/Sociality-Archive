@@ -1,0 +1,9 @@
+[Unit]
+Description=Run the Sociality health check every 30 minutes (between collector rounds)
+
+[Timer]
+OnCalendar=*:20,50
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,20 @@
+FROZEN wrong pairs 83333 in 65 groups; the largest group holds 0.6 the three largest 0.84
+    stories joined, sizes [93, 52, 44, 37, 21, 19] days 1
+    stories joined, sizes [57, 34, 29, 20, 18, 11] days 0
+    stories joined, sizes [47, 32, 28, 9, 6, 6] days 2
+    without that one group: F1 0.605
+LIVE wrong pairs 103135 in 53 groups; the largest group holds 0.5 the three largest 0.92
+    stories joined, sizes [74, 73, 50, 43, 38, 25] days 2
+    stories joined, sizes [68, 47, 39, 27, 26, 20] days 3
+    stories joined, sizes [30, 26, 22, 21, 19, 13] days 1
+    without that one group: F1 0.625
+TUNED wrong pairs 341779 in 50 groups; the largest group holds 0.72 the three largest 0.95
+    stories joined, sizes [191, 92, 79, 79, 74, 73] days 2
+    stories joined, sizes [77, 67, 52, 47, 46, 45] days 3
+    stories joined, sizes [85, 33, 21] days 2
+    without that one group: F1 0.732
+LIVE TUNED wrong pairs 353599 in 42 groups; the largest group holds 0.67 the three largest 0.96
+    stories joined, sizes [186, 92, 79, 77, 73, 73] days 5
+    stories joined, sizes [78, 70, 52, 47, 47, 45] days 9
+    stories joined, sizes [82, 33, 21] days 2
+    without that one group: F1 0.675

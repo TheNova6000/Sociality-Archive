@@ -1,0 +1,10 @@
+"""look91, step 1, on the laptop: our 17,000 articles as numbers of learned pieces (no pieces, no order leave). Card C55.   navigate_prepare.py"""
+import base64, collections, io, json, lzma, sqlite3, sys, time, numpy as np
+import news_prepare as N, clean, pairs_prepare as PP
+sys.path[:0] = [str(N.CODE / 'navigate'), str(N.CODE / 'news_compare')]; import pieces, compared_numbers
+t0 = time.time(); db = sqlite3.connect(f"file:{(N.MAIN / 'data/archive.db').as_posix()}?mode=ro", uri=True); db.row_factory = sqlite3.Row; R = [r for r in clean.clean([dict(r) for r in db.execute('SELECT * FROM articles')]) if not r['reason'] and r['published']]; db.close(); at = {r['url']: i for i, r in enumerate(R)}; T = [f"{r['title']} {r['excerpt'] or ''}" for r in R]; D = pieces.learn(T, 8000); print(len(D), 'words,', len({p for s in D.values() for p in s}), 'pieces', f'{time.time() - t0:.0f} s'); print({w: D[w] for w in ('hyderabad', 'revanth', 'oocyte', 'electorate', 'mekedatu') if w in D})
+A = [sorted({p for w in pieces.WORD.findall(t.lower()) for p in D[w]}) for t in T]; df = collections.Counter(p for a in A for p in a); ids = {p: i for i, (p, c) in enumerate(df.most_common()) if c >= 3}; L = [np.array(sorted(ids[p] for p in a if p in ids), int) for a in A]; Z = np.load(io.BytesIO(lzma.decompress(base64.b85decode(compared_numbers.DATA)))); out = dict(n=np.array([len(l) for l in L], np.uint8), i=np.concatenate([np.diff(l, prepend=0) for l in L]).astype(np.uint16))
+for s, (f, key) in PP.SETS.items(): q = sorted((r for r in json.loads(f.read_text('utf-8')) if r['url'] in at), key=lambda r: R[at[r['url']]]['published']); out[s + '_row'] = np.array([at[r['url']] for r in q], np.int32); assert len(q) == len(Z[s + '_y'])
+for k in Z.files:
+    if k.endswith(('_h', '_y')) or 'LETTERS' in k: out[k] = Z[k]
+t = N.pack(**out); (N.CODE / 'navigate' / 'pieces_numbers.py').write_text(f"DATA = r'''{t}'''\n", encoding='ascii'); print(len(ids), 'pieces numbered, size', len(t) // 1024, 'KB', f'{time.time() - t0:.0f} s')

@@ -1,0 +1,100 @@
+Hasina: 60 judged, told before 43; same 75%, always the more frequent 72%; order 84%, plain words 83%, place alone 48%; 'told' right 30 of 32, found 30 of 43
+Ukraine: 58 judged, told before 40; same 64%, always the more frequent 69%; order 80%, plain words 78%, place alone 60%; 'told' right 24 of 29, found 24 of 40
+fog: 58 judged, told before 48; same 60%, always the more frequent 83%; order 79%, plain words 68%, place alone 57%; 'told' right 27 of 29, found 27 of 48
+
+ALL: same 117 of 176 = 66% (59% to 73%); always the more frequent 74%; half as line 52%
+M1 NOT PASSED | M2 NOT PASSED | M3 12 of 22 found, 12 of 21 right: passed
+
+changed:
+  Hasina 3 reader c, system c 0.57: 7 killed, over 80 injured in fresh clashes in Bangladesh amid Hasina's planned return || 1: Fresh clashes in Bangladesh leave 20 injured amid Hasina's planned ret
+  Hasina 6 reader k, system c 0.96: Dhaka: At least seven people were killed and more than 80 were injured on Saturday, December 20 || 4: Dhaka At least seven people were killed and more than 80 were injured 
+  Hasina 7 reader c, system n 0.26: Bangladesh clashes leave seven dead, 61 injured as Hasina supporters rally for her return from  || 1: Fresh clashes in Bangladesh leave 20 injured amid Hasina's planned ret
+  Hasina 8 reader k, system c 0.33: DHAKA: Security forces clashed with supporters of ousted Bangladeshi leader Sheikh Hasina on Sa || 4: Dhaka At least seven people were killed and more than 80 were injured 
+  Hasina 9 reader c, system c 0.35: 8 killed, scores injured in Bangladesh as protests intensify over Sheikh Hasina's return || 3: 7 killed, over 80 injured in fresh clashes in Bangladesh amid Hasina's
+  Hasina 10 reader c, system c 0.34: Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges 'massacre' || 7: Bangladesh clashes leave seven dead, 61 injured as Hasina supporters r
+  Hasina 11 reader k, system c 0.64: Dhaka/New Delhi Eight people were killed and more than 100 injured in Bangladesh in Saturday's  || 6: Dhaka: At least seven people were killed and more than 80 were injured
+  Hasina 16 reader c, system k 0.33: Sheikh Hasina announces possible return to Bangladesh between Dec 25 - 27 || 14: Sheikh Hasina announces fresh window for return to Bangladesh as suppo
+  Hasina 17 reader k, system c 0.39: Former Bangladesh Prime Minister Sheikh Hasina has announced that she could return to Banglades || 13: TuH5jMPY Deadly clashes rock Bangladesh amid Hasina return row A forme
+  Hasina 39 reader c, system c 0.33: 140 Awami League leaders book Dhaka flights from India amid Hasina's return suspense: Reports || 25: Sheikh Hasina's Awami League Leaders Plan Bangladesh Return, Nearly 10
+  Hasina 48 reader k, system c 0.30: Former Bangladesh PM Sheikh Hasina to return home on Saturday after two years in exile: Report || 31: Ousted Bangladesh PM Sheikh Hasina announces plans to return home betw
+  Ukraine 4 reader c, system n 0.30: Russian barrage kills at least 20 in Ukraine before Christmas ceasefire || 2: Russian drones, missiles hit Ukraine in hours before holiday ceasefire
+  Ukraine 6 reader c, system c 0.56: Russian attacks on Ukraine kill at least 19 people before Christmas truce || 5: Russia launched missiles and drones at Ukraine's capital, Kyiv, and ot
+  Ukraine 8 reader n, system c 0.34: Moscow struck Kyiv and other major cities, with Zelensky saying 76 missiles and 240 drones were || 5: Russia launched missiles and drones at Ukraine's capital, Kyiv, and ot
+  Ukraine 9 reader c, system c 0.36: Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches || 6: Russian attacks on Ukraine kill at least 19 people before Christmas tr
+  Ukraine 13 reader k, system c 0.62: Russian strikes kill at least 20 across Ukraine before Christmas ceasefire || 9: Russian strikes kill at least 14 in Ukraine as Christmas ceasefire app
+  Ukraine 16 reader c, system k 0.47: 20 killed as Russia launches over 80 missiles, 200 drones at Ukraine before Christmas ceasefire || 5: Russia launched missiles and drones at Ukraine's capital, Kyiv, and ot
+  Ukraine 23 reader c, system c 0.33: A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following  || 5: Russia launched missiles and drones at Ukraine's capital, Kyiv, and ot
+  Ukraine 26 reader c, system c 0.35: Russian strikes kill 17 in Ukraine on eve of 48-hour truce || 9: Russian strikes kill at least 14 in Ukraine as Christmas ceasefire app
+  Ukraine 59 reader c, system n 0.16: The truce is due to last until Friday, December 25, although both sides remain wary of each oth || 24: Both sides have threatened immediate retaliation if the truce is breac
+  fog 2 reader c, system c 0.41: Delhi fog: Air India, IndiGo issue advisories as over 150 flights face delays at IGI Airport || 1: Over 100 flights face delays as dense fog impacts operations at Delhi 
+  fog 10 reader c, system n 0.29: Dense Fog Disrupts Delhi Airport: Flights delayed by 32 mins, 12 IndiGo flights cancelled || 6: Dense fog disrupts Delhi airport operations; over 150 flights delayed,
+  fog 14 reader c, system n 0.28: 140 flights delayed, 11 cancelled in Delhi due to fog, airport warns of more disruptions || 3: Dense fog disrupted flight operations at Delhi airport on Wednesday, w
+  fog 15 reader c, system n 0.17: Of the cancelled flights at Delhi's IGI, six belonged to IndiGo, four to Air India and one to A || 2: Delhi fog: Air India, IndiGo issue advisories as over 150 flights face
+  fog 24 reader c, system c 0.70: 12 Flights Cancelled, 140 Delayed Due to Dense Fog at Delhi Airport || 14: 140 flights delayed, 11 cancelled in Delhi due to fog, airport warns o
+  fog 30 reader c, system n 0.10: Dense fog blanketed Delhi-NCR Thursday morning, prompting warnings as an IMD red alert remained || 27: 35 Flights Cancelled, Over 60 Trains Delayed As Dense Fog Blankets Del
+  fog 35 reader c, system n 0.28: Flight, rail and road traffic could face disruptions, while Delhi's AQI remains in the 'very po || 26: Delhi's AQI rose to 367 at 7 am, indicating 'very poor' air quality an
+  fog 36 reader c, system c 0.69: Over 100 trains delayed, 35 flights cancelled as dense fog shrouds Delhi-NCR || 27: 35 Flights Cancelled, Over 60 Trains Delayed As Dense Fog Blankets Del
+  fog 45 reader c, system c 0.41: Delhi fog: 70 flights cancelled, 16 delayed at IGI Airport as dense fog disrupts operations || 19: Dense fog disrupts flight operations at Delhi airport; over 150 flight
+  fog 51 reader k, system c 0.65: Airlines cancel 70 flights as dense fog disrupts Delhi airport operations || 18: Dense fog impacts operations at Delhi airport; airlines cancel 20 flig
+  fog 55 reader n, system c 0.31: Seven flights cancelled, several others delayed as dense fog disrupts services at Amritsar airp || 45: Delhi fog: 70 flights cancelled, 16 delayed at IGI Airport as dense fo
+
+other disagreements:
+  Hasina 4 reader k, system n 0.08: Dhaka At least seven people were killed and more than 80 were injured on Saturday (December 19,
+  Hasina 7 reader c, system n 0.26: Bangladesh clashes leave seven dead, 61 injured as Hasina supporters rally for her return from 
+  Hasina 12 reader k, system n 0.27: Deadly clashes rock Bangladesh amid Hasina return row
+  Hasina 26 reader k, system n 0.18: Nearly 100 Awami League leaders, including former ministers Asaduzzaman Khan Kamal and Md Saifu
+  Hasina 29 reader k, system n 0.20: 'Preserve democratic space': India urges Bangladesh to shun violence amid Hasina return row
+  Hasina 30 reader k, system n 0.28: Hasina likely to return to Bangla between Dec 25-27
+  Hasina 33 reader k, system n 0.16: India-Bangladesh tensions simmer as Hasina signals bid to return
+  Hasina 34 reader k, system n 0.18: The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests
+  Hasina 38 reader n, system k 0.43: 'Immediate arrest': Bangladesh warns Awami League leaders amid Hasina's return plans
+  Hasina 46 reader k, system n 0.18: Hasina has "expressed her determination and outlined plans" for a "homecoming" on Saturday thro
+  Hasina 51 reader k, system n 0.25: 'He drew a machete': Rising tensions in Bangladesh more than 2 years after revolution
+  Hasina 52 reader k, system n 0.24: Tensions are high in Bangladesh as former Prime Minister Sheikh Hasina, who fled the country fo
+  Hasina 55 reader n, system k 0.34: Awami League shares Hasina's audio message ahead of planned Bangladesh return: 'Gather at Tungi
+  Hasina 56 reader k, system n 0.19: An audio recording attributed to Sheikh Hasina urges Awami League supporters to gather at Tungi
+  Hasina 57 reader k, system n 0.27: Why Sheikh Hasina's vow to return is dividing Bangladesh
+  Ukraine 4 reader c, system n 0.30: Russian barrage kills at least 20 in Ukraine before Christmas ceasefire
+  Ukraine 5 reader k, system n 0.23: Russia launched missiles and drones at Ukraine's capital, Kyiv, and other major cities on Wedne
+  Ukraine 7 reader k, system n 0.23: 19 killed as Russia pounds Ukraine hours before Christmas truce; EU says 'brutality on full dis
+  Ukraine 8 reader n, system c 0.34: Moscow struck Kyiv and other major cities, with Zelensky saying 76 missiles and 240 drones were
+  Ukraine 15 reader n, system k 0.38: Russia refuses to compromise ahead of Ukraine Christmas ceasefire
+  Ukraine 22 reader n, system k 0.35: Fragile Christmas truce begins in Ukraine after deadly Russian strikes
+  Ukraine 25 reader k, system n 0.21: Christmas ceasefire start time passes after day of deadly Russian bombing
+  Ukraine 30 reader k, system n 0.18: Russia-Ukraine Christmas ceasefire begins hours after Moscow strike kills 20; Trump hails 'long
+  Ukraine 32 reader k, system n 0.25: Ukraine-Russia war latest: Christmas ceasefire begins after 'six waves of Russian missile attac
+  Ukraine 33 reader k, system n 0.20: Russia-Ukraine Christmas Ceasefire Takes Effect As Donald Trump Announces 48-Hour Truce Until D
+  Ukraine 37 reader k, system n 0.28: Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their c
+  Ukraine 40 reader n, system k 0.35: Christmas truce takes effect in Ukraine; US launches monitoring mechanism
+  Ukraine 42 reader n, system k 0.33: Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia
+  Ukraine 43 reader k, system n 0.20: US sets up Christmas ceasefire monitoring system for Russia, Ukraine; officials of both sides i
+  Ukraine 45 reader k, system n 0.11: Russia's defence ministry said it observed the holiday ceasefire, while alleging hundreds of Uk
+  Ukraine 47 reader k, system n 0.28: Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce - Europe live
+  Ukraine 48 reader k, system n 0.15: Zelenskyy says 48-hour cessation should be extended to two weeks and 'it would be even better n
+  Ukraine 52 reader k, system n 0.26: Russia and Ukraine begin rare holiday truce as peace remains elusive
+  Ukraine 53 reader k, system n 0.17: Russia and Ukraine began a two-day holiday ceasefire with a focus on whether even a short pause
+  Ukraine 59 reader c, system n 0.16: The truce is due to last until Friday, December 25, although both sides remain wary of each oth
+  Ukraine 60 reader k, system n 0.22: Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia
+  fog 4 reader k, system n 0.04: Air India and IndiGo issued advisories as passengers reported extended waits.
+  fog 9 reader k, system n 0.05: The airline also said its ground staff at Delhi airport remained available to assist affected p
+  fog 10 reader c, system n 0.29: Dense Fog Disrupts Delhi Airport: Flights delayed by 32 mins, 12 IndiGo flights cancelled
+  fog 11 reader k, system n 0.23: 12 IndiGo flights cancelled to Patna, Varanasi, Kolkata and more.
+  fog 14 reader c, system n 0.28: 140 flights delayed, 11 cancelled in Delhi due to fog, airport warns of more disruptions
+  fog 15 reader c, system n 0.17: Of the cancelled flights at Delhi's IGI, six belonged to IndiGo, four to Air India and one to A
+  fog 22 reader k, system n 0.22: IndiGo warned that dense fog forecast in Delhi may delay flights and alter schedules at Indira 
+  fog 23 reader k, system n 0.12: Passengers were asked to check flight status before travelling.
+  fog 28 reader k, system n 0.26: Airlines have advised flyers to check status of flights in advance.
+  fog 30 reader c, system n 0.10: Dense fog blanketed Delhi-NCR Thursday morning, prompting warnings as an IMD red alert remained
+  fog 31 reader k, system n 0.26: Delhi airport warned passengers of disruption and urged them to check flight information with a
+  fog 33 reader k, system n 0.26: Delhi weather: IMD issues orange alert as very dense fog blankets Delhi-NCR, flights and road t
+  fog 34 reader k, system n 0.28: Delhi-NCR is experiencing dense fog on Thursday morning as the IMD's orange alert warns of very
+  fog 35 reader c, system n 0.28: Flight, rail and road traffic could face disruptions, while Delhi's AQI remains in the 'very po
+  fog 39 reader k, system n 0.23: Dense fog and reduced visibility disrupted flights across North India on Thursday, prompting ca
+  fog 40 reader k, system n 0.27: Delhi Airport warned passengers that operations could be affected, while the meteorological dep
+  fog 41 reader k, system n 0.28: Dense fog blankets Delhi, orange alert issued; flight operations disrupted, office goers strugg
+  fog 42 reader n, system k 0.51: Dense fog in Delhi disrupts Pune flights; passengers face delays
+  fog 50 reader k, system n 0.26: Dense fog blanketed several parts of Delhi on Thursday morning, reducing visibility, disrupting
+  fog 52 reader k, system n 0.19: New Delhi At least 70 domestic flights were cancelled and scores of flights delayed at the Delh
+  fog 55 reader n, system c 0.31: Seven flights cancelled, several others delayed as dense fog disrupts services at Amritsar airp
+  fog 56 reader k, system n 0.30: Delhi dense fog: Flight cancellations mount as poor visibility affects air and road travel
+  fog 58 reader k, system n 0.29: About 70 flights, including 35 departures and 35 arrivals, were cancelled at the Delhi airport 

@@ -1,0 +1,216 @@
+
+NEW: splits 0 of 100 shuffled copies
+  event 0 (64): rungs [1, 8, 10] sizes [20, 17, 10, 8, 3, 2, 1, 1, 1, 1] | excerpts inside minus outside +0.013, p 0.071, pairs 116
+  event 1 (50): rungs [1, 11] sizes [15, 13, 5, 4, 3, 3, 2, 2, 1, 1, 1] | excerpts inside minus outside -0.002, p 0.522, pairs 79
+  event 2 (45): rungs [1, 6] sizes [20, 10, 10, 3, 1, 1] | excerpts inside minus outside +0.025, p 0.002, pairs 185
+  event 3 (40): rungs [1, 3] sizes [34, 4, 2] | excerpts inside minus outside +0.019, p 0.007, pairs 197
+  event 4 (36): rungs [1] sizes [36] | excerpts inside minus outside +nan, p nan, pairs 0
+  B1 passed | B2 2 of 5 NOT
+
+FREE: splits 0 of 100 shuffled copies
+  event 0 (64): rungs [1, 8, 10] sizes [20, 17, 10, 8, 3, 2, 1, 1, 1, 1] | excerpts inside minus outside +0.013, p 0.077, pairs 116
+  event 1 (50): rungs [1, 11] sizes [15, 13, 5, 4, 3, 3, 2, 2, 1, 1, 1] | excerpts inside minus outside -0.002, p 0.547, pairs 79
+  event 2 (45): rungs [1, 6] sizes [20, 10, 10, 3, 1, 1] | excerpts inside minus outside +0.025, p 0.007, pairs 185
+  event 3 (40): rungs [1, 3] sizes [34, 4, 2] | excerpts inside minus outside +0.019, p 0.011, pairs 197
+  event 4 (36): rungs [1] sizes [36] | excerpts inside minus outside +nan, p nan, pairs 0
+  B1 passed | B2 2 of 5 NOT
+
+OLD: splits 0 of 100 shuffled copies
+  event 0 (64): rungs [1] sizes [64] | excerpts inside minus outside +nan, p nan, pairs 0
+  event 1 (50): rungs [1, 8] sizes [18, 17, 5, 4, 3, 1, 1, 1] | excerpts inside minus outside +0.012, p 0.194, pairs 116
+  event 2 (45): rungs [1] sizes [45] | excerpts inside minus outside +nan, p nan, pairs 0
+  event 3 (40): rungs [1, 3] sizes [36, 3, 1] | excerpts inside minus outside +0.013, p 0.081, pairs 234
+  event 4 (36): rungs [1] sizes [36] | excerpts inside minus outside +nan, p nan, pairs 0
+  B1 passed | B2 0 of 5 NOT
+
+=== NEW, event 0
+--
+   12-19T11:33 Fresh clashes in Bangladesh leave 20 injured amid Hasina's planned return
+   12-19T13:36 7 killed, over 80 injured in fresh clashes in Bangladesh amid Hasina's planned return
+   12-20T03:01 7 killed in clashes in Bangladesh before Hasina's return
+   12-20T04:47 Bangladesh clashes leave seven dead, 61 injured as Hasina supporters rally for her return from India
+   12-20T10:06 8 killed, scores injured in Bangladesh as protests intensify over Sheikh Hasina's return
+   12-20T16:51 Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges 'massacre'
+   12-22T01:15 Sheikh Hasina announces fresh window for return to Bangladesh as supporters step up protests
+   12-22T11:46 India calls for peace in Bangladesh
+   12-23T02:10 India calls for peace in Bangladesh, reiterates position on Hasina
+--
+   12-21T05:42 Deadly clashes rock Bangladesh amid Hasina return row
+   12-22T07:51 Bangladesh bars ministers from making 'unapproved' foreign policy remarks amid strained India ties, Hasin
+   12-22T09:50 Sheikh Hasina's Awami League Leaders Plan Bangladesh Return, Nearly 100 Reportedly Book Flight Tickets
+   12-22T14:30 'Preserve democratic space': India urges Bangladesh to shun violence amid Hasina return row
+   12-23T01:18 India-Bangladesh tensions simmer as Hasina signals bid to return
+   12-23T08:47 'Immediate arrest': Bangladesh warns Awami League leaders amid Hasina's return plans
+   12-23T10:48 140 Awami League leaders book Dhaka flights from India amid Hasina's return suspense: Reports
+   12-23T12:14 'Immediate arrest': Bangladesh's warning to Awami League leaders planning to return home from India
+   12-23T22:27 Awami League shares Hasina's audio message ahead of planned Bangladesh return: 'Gather at Tungipara on De
+--
+   12-22T02:32 Bangladesh tightens security ahead of Sheikh Hasina's possible return
+   12-22T04:06 Sheikh Hasina announces possible return to Bangladesh between Dec 25 - 27
+   12-22T04:28 Sheikh Hasina may return to Bangladesh between Dec 25 and 27
+   12-22T04:58 Ex-PM Hasina announces possible return to Bangladesh between Dec 25 and 27
+   12-22T05:11 Sheikh Hasina announces possible return to Bangladesh between Dec. 25 and 27
+   12-22T23:27 Hasina likely to return to Bangla between Dec 25-27
+   12-23T17:34 Sheikh Hasina intends to return to Bangladesh between 25 and 27 December despite legal challenges
+   12-24T13:11 Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return
+--
+   12-23T01:53 Bangladesh ex-PM Hasina all set to go home after West secures safety guarantees
+   12-23T12:16 Sheikh Hasina's Bangladesh return: India says she must obtain travel documents from Dhaka
+   12-23T16:35 Sheikh Hasina's aide says she will return to Bangladesh on Dec 26, cross border via land: Report
+   12-23T16:57 Sheikh Hasina to return to Bangladesh by land on Saturday, Dhaka reacts
+   12-23T17:03 Former Bangladesh PM Sheikh Hasina to return home on Saturday after two years in exile: Report
+   12-23T17:16 Bangladesh ex-PM Sheikh Hasina plans to return home by land on Saturday, her aide says
+   12-23T19:34 Ex-PM Hasina to return to Bangladesh on Saturday, aide says
+   12-24T02:00 Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says
+   12-24T04:26 Bangladesh's ousted leader Sheikh Hasina plans to return home by Dec 26
+--
+   12-23T06:59 Why does Sheikh Hasina keep talking about returning to Bangladesh? BNP alleges bid to 'incite violence'
+   12-23T23:00 Why Sheikh Hasina's vow to return is dividing Bangladesh
+--
+   12-23T12:55 Sheikh Hasina's conviction, passport revocation makes her ineligible for travel document: B'desh Minister
+--
+   12-23T14:42 'She remains in New Delhi': Bangladesh envoy debunks reports of Sheikh Hasina's Kolkata arrival
+--
+   12-23T17:55 'He drew a machete': Rising tensions in Bangladesh more than 2 years after revolution
+--
+   12-24T03:04 Sheikh Hasina Has Finalised Date, Route Of Her Bangladesh Homecoming: Aide
+   12-24T03:47 Sheikh Hasina Bangladesh return LIVE: Aide hints at 'homecoming' via Benapole-Petrapole land crossing
+   12-24T08:35 'If Not Air Then Land': Inside Sheikh Hasina's Bangladesh Return Plan
+--
+   12-24T11:37 Bangladesh: Hasina plans return despite death sentence
+
+=== NEW, event 2
+--
+   12-23T08:08 Russian attacks kill 10 in Ukraine hours before Christmas truce
+   12-23T15:32 Russian drones, missiles hit Ukraine in hours before holiday ceasefire
+   12-23T16:34 Russian barrage kills at least 20 in Ukraine before Christmas ceasefire
+   12-23T17:21 Russian attacks on Ukraine kill at least 19 people before Christmas truce
+   12-23T17:48 19 killed as Russia pounds Ukraine hours before Christmas truce; EU says 'brutality on full display'
+   12-23T18:43 Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches
+   12-23T20:42 Russian strikes kill at least 20 across Ukraine before Christmas ceasefire
+   12-23T21:44 20 killed as Russia launches over 80 missiles, 200 drones at Ukraine before Christmas ceasefire
+   12-23T21:48 Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire
+--
+   12-23T18:59 Russia Attacks Ukraine Ahead of Christmas Truce
+   12-23T20:45 Russia refuses to compromise ahead of Ukraine Christmas ceasefire
+   12-23T23:38 Fragile Christmas truce begins in Ukraine after deadly Russian strikes
+   12-23T23:49 Christmas ceasefire start time passes after day of deadly Russian bombing
+   12-24T01:38 Ukraine truce starts after day of massive Russian attacks
+   12-24T02:48 Russia-Ukraine Christmas ceasefire begins hours after Moscow strike kills 20; Trump hails 'longest holida
+   12-24T03:13 Ukraine-Russia war latest: Christmas ceasefire begins after 'six waves of Russian missile attacks'
+   12-24T05:21 Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment
+   12-24T05:45 Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes
+--
+   12-24T00:26 Russian strikes kill 17 in Ukraine on eve of 48-hour truce
+   12-24T04:13 Russia-Ukraine Christmas Ceasefire Takes Effect As Donald Trump Announces 48-Hour Truce Until December 26
+   12-24T08:44 Christmas truce takes effect in war-weary Ukraine
+   12-24T09:09 Christmas truce takes effect in Ukraine; US launches monitoring mechanism
+   12-24T09:49 Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce - Europe live
+   12-24T09:53 Christmas truce takes effect in war-weary Ukraine
+   12-24T12:22 Ukrainians relieved as 48-hour Christmas ceasefire begins
+   12-24T12:51 Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20
+   12-24T13:22 Kremlin dismisses calls to extend 48-hour Ukraine truce
+--
+   12-24T00:46 Ukraine-Russia Christmas Truce Begins, Trump Expects Both Sides To "Fully Honour" It
+   12-24T09:26 US sets up Christmas ceasefire monitoring system for Russia, Ukraine; officials of both sides included
+   12-24T09:45 Russia says Ukraine violated US-brokered Christmas ceasefire 346 times
+--
+   12-24T10:34 Russia-Ukraine ceasefire begins. History suggests these deals rarely hold
+--
+   12-24T17:01 Ukraine: Is there any chance of an extension to the ceasefire?
+
+=== FREE, event 0
+--
+   12-19T11:33 Fresh clashes in Bangladesh leave 20 injured amid Hasina's planned return
+   12-19T13:36 7 killed, over 80 injured in fresh clashes in Bangladesh amid Hasina's planned return
+   12-20T03:01 7 killed in clashes in Bangladesh before Hasina's return
+   12-20T04:47 Bangladesh clashes leave seven dead, 61 injured as Hasina supporters rally for her return from India
+   12-20T10:06 8 killed, scores injured in Bangladesh as protests intensify over Sheikh Hasina's return
+   12-20T16:51 Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges 'massacre'
+   12-22T01:15 Sheikh Hasina announces fresh window for return to Bangladesh as supporters step up protests
+   12-22T11:46 India calls for peace in Bangladesh
+   12-23T02:10 India calls for peace in Bangladesh, reiterates position on Hasina
+--
+   12-21T05:42 Deadly clashes rock Bangladesh amid Hasina return row
+   12-22T07:51 Bangladesh bars ministers from making 'unapproved' foreign policy remarks amid strained India ties, Hasin
+   12-22T09:50 Sheikh Hasina's Awami League Leaders Plan Bangladesh Return, Nearly 100 Reportedly Book Flight Tickets
+   12-22T14:30 'Preserve democratic space': India urges Bangladesh to shun violence amid Hasina return row
+   12-23T01:18 India-Bangladesh tensions simmer as Hasina signals bid to return
+   12-23T08:47 'Immediate arrest': Bangladesh warns Awami League leaders amid Hasina's return plans
+   12-23T10:48 140 Awami League leaders book Dhaka flights from India amid Hasina's return suspense: Reports
+   12-23T12:14 'Immediate arrest': Bangladesh's warning to Awami League leaders planning to return home from India
+   12-23T22:27 Awami League shares Hasina's audio message ahead of planned Bangladesh return: 'Gather at Tungipara on De
+--
+   12-22T02:32 Bangladesh tightens security ahead of Sheikh Hasina's possible return
+   12-22T04:06 Sheikh Hasina announces possible return to Bangladesh between Dec 25 - 27
+   12-22T04:28 Sheikh Hasina may return to Bangladesh between Dec 25 and 27
+   12-22T04:58 Ex-PM Hasina announces possible return to Bangladesh between Dec 25 and 27
+   12-22T05:11 Sheikh Hasina announces possible return to Bangladesh between Dec. 25 and 27
+   12-22T23:27 Hasina likely to return to Bangla between Dec 25-27
+   12-23T17:34 Sheikh Hasina intends to return to Bangladesh between 25 and 27 December despite legal challenges
+   12-24T13:11 Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return
+--
+   12-23T01:53 Bangladesh ex-PM Hasina all set to go home after West secures safety guarantees
+   12-23T12:16 Sheikh Hasina's Bangladesh return: India says she must obtain travel documents from Dhaka
+   12-23T16:35 Sheikh Hasina's aide says she will return to Bangladesh on Dec 26, cross border via land: Report
+   12-23T16:57 Sheikh Hasina to return to Bangladesh by land on Saturday, Dhaka reacts
+   12-23T17:03 Former Bangladesh PM Sheikh Hasina to return home on Saturday after two years in exile: Report
+   12-23T17:16 Bangladesh ex-PM Sheikh Hasina plans to return home by land on Saturday, her aide says
+   12-23T19:34 Ex-PM Hasina to return to Bangladesh on Saturday, aide says
+   12-24T02:00 Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says
+   12-24T04:26 Bangladesh's ousted leader Sheikh Hasina plans to return home by Dec 26
+--
+   12-23T06:59 Why does Sheikh Hasina keep talking about returning to Bangladesh? BNP alleges bid to 'incite violence'
+   12-23T23:00 Why Sheikh Hasina's vow to return is dividing Bangladesh
+--
+   12-23T12:55 Sheikh Hasina's conviction, passport revocation makes her ineligible for travel document: B'desh Minister
+--
+   12-23T14:42 'She remains in New Delhi': Bangladesh envoy debunks reports of Sheikh Hasina's Kolkata arrival
+--
+   12-23T17:55 'He drew a machete': Rising tensions in Bangladesh more than 2 years after revolution
+--
+   12-24T03:04 Sheikh Hasina Has Finalised Date, Route Of Her Bangladesh Homecoming: Aide
+   12-24T03:47 Sheikh Hasina Bangladesh return LIVE: Aide hints at 'homecoming' via Benapole-Petrapole land crossing
+   12-24T08:35 'If Not Air Then Land': Inside Sheikh Hasina's Bangladesh Return Plan
+--
+   12-24T11:37 Bangladesh: Hasina plans return despite death sentence
+
+=== FREE, event 2
+--
+   12-23T08:08 Russian attacks kill 10 in Ukraine hours before Christmas truce
+   12-23T15:32 Russian drones, missiles hit Ukraine in hours before holiday ceasefire
+   12-23T16:34 Russian barrage kills at least 20 in Ukraine before Christmas ceasefire
+   12-23T17:21 Russian attacks on Ukraine kill at least 19 people before Christmas truce
+   12-23T17:48 19 killed as Russia pounds Ukraine hours before Christmas truce; EU says 'brutality on full display'
+   12-23T18:43 Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches
+   12-23T20:42 Russian strikes kill at least 20 across Ukraine before Christmas ceasefire
+   12-23T21:44 20 killed as Russia launches over 80 missiles, 200 drones at Ukraine before Christmas ceasefire
+   12-23T21:48 Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire
+--
+   12-23T18:59 Russia Attacks Ukraine Ahead of Christmas Truce
+   12-23T20:45 Russia refuses to compromise ahead of Ukraine Christmas ceasefire
+   12-23T23:38 Fragile Christmas truce begins in Ukraine after deadly Russian strikes
+   12-23T23:49 Christmas ceasefire start time passes after day of deadly Russian bombing
+   12-24T01:38 Ukraine truce starts after day of massive Russian attacks
+   12-24T02:48 Russia-Ukraine Christmas ceasefire begins hours after Moscow strike kills 20; Trump hails 'longest holida
+   12-24T03:13 Ukraine-Russia war latest: Christmas ceasefire begins after 'six waves of Russian missile attacks'
+   12-24T05:21 Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment
+   12-24T05:45 Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes
+--
+   12-24T00:26 Russian strikes kill 17 in Ukraine on eve of 48-hour truce
+   12-24T04:13 Russia-Ukraine Christmas Ceasefire Takes Effect As Donald Trump Announces 48-Hour Truce Until December 26
+   12-24T08:44 Christmas truce takes effect in war-weary Ukraine
+   12-24T09:09 Christmas truce takes effect in Ukraine; US launches monitoring mechanism
+   12-24T09:49 Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce - Europe live
+   12-24T09:53 Christmas truce takes effect in war-weary Ukraine
+   12-24T12:22 Ukrainians relieved as 48-hour Christmas ceasefire begins
+   12-24T12:51 Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20
+   12-24T13:22 Kremlin dismisses calls to extend 48-hour Ukraine truce
+--
+   12-24T00:46 Ukraine-Russia Christmas Truce Begins, Trump Expects Both Sides To "Fully Honour" It
+   12-24T09:26 US sets up Christmas ceasefire monitoring system for Russia, Ukraine; officials of both sides included
+   12-24T09:45 Russia says Ukraine violated US-brokered Christmas ceasefire 346 times
+--
+   12-24T10:34 Russia-Ukraine ceasefire begins. History suggests these deals rarely hold
+--
+   12-24T17:01 Ukraine: Is there any chance of an extension to the ceasefire?

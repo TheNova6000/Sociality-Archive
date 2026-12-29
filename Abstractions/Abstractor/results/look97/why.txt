@@ -1,0 +1,19 @@
+EXPLORATORY, after the verdict
+after each round, our news: ['P 0.535 R 0.594 F1 0.563', 'P 0.221 R 0.696 F1 0.335']
+after each round, public headlines: [(751, 'P 0.998 R 0.127 F1 0.226'), (276, 'P 0.991 R 0.370 F1 0.539'), (106, 'P 0.969 R 0.719 F1 0.825')]
+without the voter lists:  {'EVENTS': 'P 0.911 R 0.280 F1 0.428', 'PLAIN': 'P 0.640 R 0.517 F1 0.572', 'REC': 'P 0.426 R 0.585 F1 0.493', 'BAG': 'P 0.320 R 0.604 F1 0.418', 'RAW': 'P 0.331 R 0.628 F1 0.433'}
+EVENTS stories of several events (33): some events joined 17 , whole 5
+PLAIN stories of several events (33): some events joined 27 , whole 15
+REC stories of several events (33): some events joined 30 , whole 17
+wrong pairs 522 in 82 groups; the five worst hold 343
+178 | cash_for_vote / Telangana High Court directs government to make RTI por / Telangana HC denies interim relief to HYDRAA chief in L / Telangana high court directs HYDRAA chief to seek revie / Religious events can’t flout noise norms, says Telangan / Telangana high court seeks police response on Sadguru H / Telangana: Court acquits man in promise-to-marry case / Telangana HC seeks govt reply on hospital’s plea to unf / 
+69 | sports_debate / khelo_games / 1,000 families in Huzurnagar to get Indiramma houses so
+69 | delimitation / Anirudh Reddy’s witty take on phone calls, Chief Minist / delhi_visit_metro / Why link religion with Telangana’s political history, B / Watch: Telangana: Revanth Reddy government’s key achiev / BJP leader urges Congress to honour farmers’ promises / Kadiyam Srihari seeks Devadula water for farmers
+14 | Six held for drug peddling in Hyderabad; 200 grams ganj / Hyderabad police arrest six in ganja supply network, se / Six persons arrested for attack on Telugu TV channel’s  / Excise officials seize 21 bottles of non-duty paid liqu / Hyderabad Task Force arrests drug peddler, seizes amphe / Man found hanging in police station washroom in Hyderab
+13 | kcr_land / oocyte / Telangana can return to development track only under KC / Only KCR can put Telangana back on right track, says KT / KTR predicts KCR’s return as CM soon / KCR will return as CM next year: KTR
+4 | No arrests in haste, will not repeat mistakes of KCR re / kcr_land
+3 | Hyderabad: Man found dead suspiciously in house at Chin / Man found dead in unused bathroom at RC Puram police st / Gold ornaments worth Rs 80 lakh stolen from Himayatnaga
+3 | Opinion: Nepal’s new generation — an opportunity and a  / Kaka’s life an inspiration to present generation: MP Ka / Woven Through Generations
+3 | pv_anniversary / drought
+3 | Trump says no immediate Iran action / Trump says Israel no longer needs US military aid / Trump plans Red Cross complex donation
+3 | Funds sanctioned for devpt works in Wanaparthy villages / Telangana ranks fourth in use of AI tool to document gr / MLA Nagaraju seeks special powers for gram panchayats i

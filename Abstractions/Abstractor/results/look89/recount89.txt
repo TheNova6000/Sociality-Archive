@@ -1,0 +1,21 @@
+settings from our news: {'LETTERS': '0.24', 'SESSION': '0.24 0.5', 'THREE': '0.3 0.6', 'SLOW': '0.24', 'MEMORY': '0.3'}
+opening
+  LETTERS  P 0.967 R 0.336 F1 0.499 | late pairs found   0 of 148 | best setting there 0.574 (0.2)
+  SESSION  P 0.969 R 0.362 F1 0.527 | late pairs found   9 of 148 | best setting there 0.641 (0.2 0.3)
+  THREE    P 0.944 R 0.339 F1 0.499 | late pairs found   3 of 148 | best setting there 0.649 (0.2 0.35)
+  SLOW     P 0.968 R 0.431 F1 0.596 | late pairs found  18 of 148 | best setting there 0.655 (0.2)
+  MEMORY   P 0.950 R 0.385 F1 0.548 | late pairs found   4 of 148 | best setting there 0.710 (0.2)
+    SESSION - LETTERS +0.028 (+0.000 to +0.066)
+    THREE - LETTERS +0.000 (-0.046 to +0.044)
+    SESSION - SLOW -0.069 (-0.126 to -0.016)
+    THREE - SESSION -0.028 (-0.079 to +0.018)
+body
+  LETTERS  P 1.000 R 0.486 F1 0.654 | late pairs found   2 of 148 | best setting there 0.692 (0.2)
+  SESSION  P 1.000 R 0.491 F1 0.659 | late pairs found   4 of 148 | best setting there 0.734 (0.2 0.4)
+  THREE    P 1.000 R 0.411 F1 0.582 | late pairs found   0 of 148 | best setting there 0.726 (0.2 0.45)
+  SLOW     P 0.995 R 0.572 F1 0.726 | late pairs found  23 of 148 | best setting there 0.809 (0.2)
+  MEMORY   P 0.994 R 0.506 F1 0.670 | late pairs found  13 of 148 | best setting there 0.832 (0.2)
+    SESSION - LETTERS +0.005 (+0.000 to +0.022)
+    THREE - LETTERS -0.071 (-0.115 to -0.031)
+    SESSION - SLOW -0.067 (-0.112 to -0.029)
+    THREE - SESSION -0.076 (-0.121 to -0.035)

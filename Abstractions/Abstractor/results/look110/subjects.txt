@@ -1,0 +1,49 @@
+queries per subject {'sport': 250, 'film': 250, 'business': 250, 'tech': 250, 'stars': 75, 'life': 250, 'general': 250}
+
+WHOLE ARCHIVE (the bar)
+  ATT0   right subject 0.418 | of the 10 nearest right 0.389 | sport 0.60 film 0.53 business 0.46 tech 0.35 stars 0.00 life 0.03 general 0.96
+  ATT    right subject 0.434 | of the 10 nearest right 0.399 | sport 0.64 film 0.56 business 0.50 tech 0.35 stars 0.00 life 0.04 general 0.96
+  ALIKE  right subject 0.446 | of the 10 nearest right 0.405 | sport 0.68 film 0.56 business 0.49 tech 0.37 stars 0.00 life 0.06 general 0.96
+  ATT-X  right subject 0.423 | of the 10 nearest right 0.387 | sport 0.60 film 0.55 business 0.46 tech 0.36 stars 0.00 life 0.04 general 0.96
+  ATT.5  right subject 0.452 | of the 10 nearest right 0.413 | sport 0.67 film 0.56 business 0.54 tech 0.39 stars 0.00 life 0.06 general 0.95
+  TFIDF  right subject 0.393 | of the 10 nearest right 0.369 | sport 0.56 film 0.52 business 0.36 tech 0.33 stars 0.00 life 0.01 general 0.98
+    ATT minus ATT0: +0.0160 (+0.0069 to +0.0257), papers redrawn (+0.0072 to +0.0236) | share of the 10: +0.0102 (+0.0069 to +0.0135) | won 52 lost 24
+    ATT minus ATT-X: +0.0109 (+0.0006 to +0.0217), papers redrawn (-0.0055 to +0.0196) | share of the 10: +0.0114 (+0.0076 to +0.0151) | won 56 lost 37
+    ATT minus ALIKE: -0.0120 (-0.0200 to -0.0040), papers redrawn (-0.0283 to -0.0050) | share of the 10: -0.0059 (-0.0083 to -0.0034) | won 16 lost 37
+    ATT minus TFIDF: +0.0411 (+0.0269 to +0.0560), papers redrawn (+0.0306 to +0.0794) | share of the 10: +0.0303 (+0.0238 to +0.0365) | won 128 lost 56
+    ATT-X minus ATT0: +0.0051 (-0.0034 to +0.0143), papers redrawn (+0.0002 to +0.0166) | share of the 10: -0.0012 (-0.0043 to +0.0018) | won 37 lost 28
+
+at most 1,000 articles per subject
+  ATT0   right subject 0.546 | of the 10 nearest right 0.425 | sport 0.77 film 0.77 business 0.82 tech 0.66 stars 0.00 life 0.21 general 0.60
+  ATT    right subject 0.555 | of the 10 nearest right 0.436 | sport 0.79 film 0.76 business 0.85 tech 0.64 stars 0.00 life 0.25 general 0.60
+  ALIKE  right subject 0.558 | of the 10 nearest right 0.440 | sport 0.78 film 0.76 business 0.84 tech 0.64 stars 0.00 life 0.26 general 0.62
+  ATT-X  right subject 0.552 | of the 10 nearest right 0.425 | sport 0.80 film 0.78 business 0.83 tech 0.66 stars 0.00 life 0.19 general 0.60
+  ATT.5  right subject 0.566 | of the 10 nearest right 0.456 | sport 0.82 film 0.77 business 0.85 tech 0.64 stars 0.00 life 0.28 general 0.60
+  TFIDF  right subject 0.535 | of the 10 nearest right 0.407 | sport 0.84 film 0.77 business 0.78 tech 0.63 stars 0.00 life 0.15 general 0.57
+    ATT minus ATT0: +0.0091 (-0.0017 to +0.0206), papers redrawn (-0.0107 to +0.0215) | share of the 10: +0.0102 (+0.0065 to +0.0138) | won 59 lost 43
+    ATT minus ATT-X: +0.0029 (-0.0103 to +0.0160), papers redrawn (-0.0086 to +0.0161) | share of the 10: +0.0101 (+0.0057 to +0.0144) | won 72 lost 67
+    ATT minus ALIKE: -0.0034 (-0.0120 to +0.0051), papers redrawn (-0.0168 to +0.0014) | share of the 10: -0.0047 (-0.0075 to -0.0019) | won 25 lost 31
+    ATT minus TFIDF: +0.0194 (+0.0023 to +0.0360), papers redrawn (+0.0065 to +0.0357) | share of the 10: +0.0286 (+0.0217 to +0.0356) | won 127 lost 93
+    ATT-X minus ATT0: +0.0063 (-0.0051 to +0.0183), papers redrawn (-0.0070 to +0.0122) | share of the 10: +0.0001 (-0.0033 to +0.0034) | won 60 lost 49
+
+subjects dealt out at random: must be 1/7 = .143
+  ATT0   right subject 0.143 | of the 10 nearest right 0.142 | sport 0.00 film 0.00 business 0.01 tech 0.00 stars 0.00 life 0.00 general 0.99
+  ATT    right subject 0.143 | of the 10 nearest right 0.142 | sport 0.00 film 0.00 business 0.00 tech 0.00 stars 0.00 life 0.00 general 1.00
+
+LONGER STEP: on the choosing half step .3 0.4215, step .5 0.4439
+  on the other half: step .5 minus no attention +0.0313 (+0.0143 to +0.0491), step .5 minus step .3 +0.0142 (-0.0007 to +0.0304)
+
+HOW IT GROWS WITH THE MIX (mean over every draw of subjects; range: queries redrawn)
+  top    2 subjects, 21 draws: ATT0 0.694 ATT 0.703 ALIKE 0.708 ATT-X 0.690 ATT.5 0.713 TFIDF 0.674 | ATT minus ATT0 +0.0092 (+0.0055 to +0.0130), minus ATT-X +0.0138 (+0.0097 to +0.0179)
+  top    4 subjects, 35 draws: ATT0 0.541 ATT 0.551 ALIKE 0.561 ATT-X 0.541 ATT.5 0.567 TFIDF 0.519 | ATT minus ATT0 +0.0106 (+0.0051 to +0.0161), minus ATT-X +0.0108 (+0.0049 to +0.0165)
+  top    7 subjects,  1 draws: ATT0 0.418 ATT 0.434 ALIKE 0.446 ATT-X 0.423 ATT.5 0.452 TFIDF 0.393 | ATT minus ATT0 +0.0160 (+0.0069 to +0.0257), minus ATT-X +0.0109 (+0.0006 to +0.0217)
+    gain with all subjects minus gain with 2: +0.0068 (-0.0027 to +0.0164)
+  capped 2 subjects, 21 draws: ATT0 0.730 ATT 0.739 ALIKE 0.742 ATT-X 0.723 ATT.5 0.746 TFIDF 0.710 | ATT minus ATT0 +0.0091 (+0.0050 to +0.0134), minus ATT-X +0.0158 (+0.0111 to +0.0205)
+  capped 4 subjects, 35 draws: ATT0 0.620 ATT 0.630 ALIKE 0.635 ATT-X 0.617 ATT.5 0.641 TFIDF 0.600 | ATT minus ATT0 +0.0096 (+0.0035 to +0.0161), minus ATT-X +0.0121 (+0.0049 to +0.0193)
+  capped 7 subjects,  1 draws: ATT0 0.546 ATT 0.555 ALIKE 0.558 ATT-X 0.552 ATT.5 0.566 TFIDF 0.535 | ATT minus ATT0 +0.0091 (-0.0017 to +0.0206), minus ATT-X +0.0029 (-0.0103 to +0.0160)
+    gain with all subjects minus gain with 2: -0.0000 (-0.0106 to +0.0110)
+
+QUERIES THAT SHARE FEW WORDS WITH EVERYTHING (lowest quarter of every subject by TF-IDF to their 10 nearest)
+  few    ATT0 0.283 ATT 0.309 ALIKE 0.325 ATT-X 0.283 ATT.5 0.341 TFIDF 0.272 | ATT minus ATT0 +0.0253 (+0.0023 to +0.0484), minus ATT-X +0.0253 (+0.0023 to +0.0507)
+  others ATT0 0.462 ATT 0.475 ALIKE 0.486 ATT-X 0.469 ATT.5 0.489 TFIDF 0.432 | ATT minus ATT0 +0.0129 (+0.0023 to +0.0236), minus ATT-X +0.0061 (-0.0061 to +0.0175)
+10 s

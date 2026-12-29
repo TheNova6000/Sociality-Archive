@@ -1,0 +1,9 @@
+5 methods against LETTERS; interval 99.0%
+  MATCHP        P 0.641 R 0.645 F1 0.643 | +0.001 (-0.060 to +0.064) better on 2 | old 0.646 (cut 0.24, best 0.686) mid 0.664 (cut 0.26, best 0.674) fresh 0.628 (cut 0.26, best 0.640)
+  LETTERS       P 0.661 R 0.625 F1 0.642 | +0.000 (+0.000 to +0.000) better on 0 | old 0.683 (cut 0.24, best 0.683) mid 0.627 (cut 0.24, best 0.627) fresh 0.616 (cut 0.24, best 0.626)
+  PUSH-M        P 0.666 R 0.602 F1 0.632 | -0.010 (-0.077 to +0.052) better on 1 | old 0.671 (cut 0.28, best 0.672) mid 0.650 (cut 0.28, best 0.650) fresh 0.589 (cut 0.28, best 0.630)
+  PUSH-L        P 0.628 R 0.602 F1 0.614 | -0.028 (-0.063 to +0.001) better on 0 | old 0.668 (cut 0.24, best 0.687) mid 0.593 (cut 0.24, best 0.626) fresh 0.578 (cut 0.26, best 0.606)
+  PATH-M        P 0.294 R 0.305 F1 0.299 | -0.343 (-0.475 to -0.198) better on 0 | old 0.287 (cut 0.503, best 0.287) mid 0.216 (cut 0.503, best 0.236) fresh 0.368 (cut 0.503, best 0.368)
+  PATH-L        P 0.308 R 0.270 F1 0.288 | -0.355 (-0.493 to -0.229) better on 0 | old 0.358 (cut 0.593, best 0.358) mid 0.150 (cut 0.593, best 0.150) fresh 0.315 (cut 0.593, best 0.315)
+
+PASSED, candidates for the next clean test: none

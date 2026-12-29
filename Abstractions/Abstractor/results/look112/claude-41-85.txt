@@ -1,0 +1,21 @@
+judged 44: same 26 = 59% (43% to 73%); always the more frequent 61%; pairs (Claude, system): {('k', 'n'): 18, ('k', 'k'): 9, ('n', 'n'): 17}
+half alone 66% luck alone 68%
+ordering: a known sentence has the higher share than a new one in 93%
+41 Claude k, system n, 0.48: Washington: US President Donald Trump said that Washington had no immediate plan to t || 38: U.S. President Donald Trump said Tuesday that he and new Israeli leader Gad
+44 Claude k, system n, 0.28: Therefore, he said, the United States and Israel were "not looking for anything immed || 20: Washington: Israeli Prime Minister Gadi Eisenkot has left for the United St
+45 Claude k, system n, 1.00: Trump says no immediate Iran action || 35: Trump says 'no immediate plan' for Iran action after first meeting with Eis
+46 Claude k, system n, 0.49: US President Donald Trump said Washington has no immediate plan for further military  || 41: Washington: US President Donald Trump said that Washington had no immediate
+48 Claude k, system n, 0.23: Trump says Iran is in 'very bad shape' and 'has no money' during meeting with Israeli || 46: US President Donald Trump said Washington has no immediate plan for further
+51 Claude k, system n, 0.46: Trump Rules Out Immediate Military Action Against Iran After Meeting Israel PM Gadi E || 46: US President Donald Trump said Washington has no immediate plan for further
+52 Claude k, system n, 0.43: Gaza, Syria and Lebanon were also discussed. || 22: WASHINGTON: President Donald Trump is set to take the measure of new Israel
+57 Claude k, system n, 0.75: Trump and Eisenkot meet at Mar-a-Lago || 43: Addressing reporters alongside Eisenkot at his Mar-a-Lago estate, Trump des
+61 Claude k, system n, 0.30: Eisenkot meeting shows Trump ready to move on from Netanyahu || 29: On Iran, the West Bank and Gaza, the new Israeli Prime Minister Gadi Eisenk
+64 Claude k, system n, 0.52: US President: "No immediate plan" for more stikres on Iran || 41: Washington: US President Donald Trump said that Washington had no immediate
+65 Claude k, system n, 0.40: Israel's new Prime Minister Gadi Eisenkot met with Donald Trump on Tuesday for his fi || 58: New Israeli Prime Minister Gadi Eisenkot travelled to Florida on Tuesday fo
+66 Claude k, system n, 0.34: The two leaders discussed the US war on Iran, with Trump saying no immediate further  || 41: Washington: US President Donald Trump said that Washington had no immediate
+72 Claude k, system n, 0.42: Israeli Prime Minister Gadi Eisenkot gave US President Donald Trump a special olive t || 10: Jerusalem: New Israeli Prime Minister Gadi Eisenkot carries the weight of h
+73 Claude k, system n, 0.33: The meeting took place 12 days after Eisenkot was sworn in as prime minister on Decem || 29: On Iran, the West Bank and Gaza, the new Israeli Prime Minister Gadi Eisenk
+78 Claude k, system n, 0.47: Eisenkot warns Iran of 'unbearable price' over chemical weapons after meeting Trump || 68: Israeli Prime Minister Gadi Eisenkot has warned Iran that it would face a "
+81 Claude k, system n, 0.38: New Israel PM Gadi Eisenkot warned Trump that abruptly ending US military aid in 2027 || 74: Eisenkot warned Trump that end of US aid to Israel would create a 'serious 
+84 Claude k, system n, 0.43: Eisenkot Strikes a New Tone to Reset Israel's Relationship With the U.S. || 65: Israel's new Prime Minister Gadi Eisenkot met with Donald Trump on Tuesday 
+85 Claude k, system n, 0.37: Prime Minister Gadi Eisenkot's first face-to-face talks with President Trump showcase || 29: On Iran, the West Bank and Gaza, the new Israeli Prime Minister Gadi Eisenk

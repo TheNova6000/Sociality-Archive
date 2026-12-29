@@ -1,0 +1,5 @@
+"""EX30: the clean test on 1,324 articles of all subjects, ONCE. Cards C64, C66.   ex30.py <0> <scale> <processors>   (Kaggle)
+Frozen: EQUAL = mean of letters, words, first sentences and text (where both have it), 48 hours, average link, cut .22. RECIPE = letters, 48 hours, cut .24. LEAD (described) = letters, first sentences, text, cut .22. LIVE comes in as groups. No labels are here."""
+import base64, io, json, sys, numpy as np, look102 as K, look103 as A, ex30_numbers as E
+if __name__ == '__main__':
+    N = dict(np.load(io.BytesIO(base64.b85decode(E.DATA)))); live = N.pop('live'); N['y'] = np.zeros(len(N['h']), int); K.load({'clean3': N}); s = 'clean3'; C, t = K.S[s]['C'], K.S[s]['t']; g = lambda v, c: K.cut(K.tree(s, v), c).tolist(); json.dump(dict(scale=float(sys.argv[2]), n=int(K.S[s]['n']), pairs=len(t), groups=dict(LIVE=live.tolist(), RECIPE=g(C['letters'] * t, .24), EQUAL=g(A.like(s, A.EQUAL), .22), LEAD=g(A.like(s, (1, 0, 1, 1, 0, 0, 0, 48)), .22))), open('ex30.json', 'w')); print('done', K.S[s]['n'], 'articles', len(t), 'pairs')

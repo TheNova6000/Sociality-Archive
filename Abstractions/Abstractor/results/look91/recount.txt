@@ -1,0 +1,8 @@
+4 methods against LETTERS; interval 98.8%
+  LETTERS       P 0.661 R 0.625 F1 0.642 | +0.000 (+0.000 to +0.000) better on 0 | old 0.683 (cut 0.24, best 0.683) mid 0.627 (cut 0.24, best 0.627) fresh 0.616 (cut 0.24, best 0.626)
+  TREE-VECTORS  P 0.287 R 0.484 F1 0.360 | -0.282 (-0.392 to -0.169) better on 0 | old 0.308 (cut 0.32, best 0.337) mid 0.383 (cut 0.4, best 0.397) fresh 0.427 (cut 0.38, best 0.489)
+  NAV-LETTERS   P 0.912 R 0.144 F1 0.249 | -0.393 (-0.511 to -0.273) better on 0 | old 0.415 (cut 11.18, best 0.415) mid 0.215 (cut 11.18, best 0.215) fresh 0.115 (cut 11.18, best 0.115)
+  NAV-ROPE      P 0.135 R 0.225 F1 0.169 | -0.474 (-0.586 to -0.353) better on 0 | old 0.119 (cut 12.76, best 0.148) mid 0.281 (cut 14.55, best 0.290) fresh 0.249 (cut 14.55, best 0.313)
+  NAV-VECTORS   P 0.124 R 0.216 F1 0.157 | -0.485 (-0.601 to -0.349) better on 0 | old 0.124 (cut 12.76, best 0.140) mid 0.084 (cut 16.6, best 0.249) fresh 0.287 (cut 14.55, best 0.287)
+
+PASSED, candidates for the next clean test: none

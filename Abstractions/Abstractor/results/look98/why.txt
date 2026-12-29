@@ -1,0 +1,17 @@
+EXPLORATORY, after the verdict
+narrow rooms zoomed - narrow rooms     +0.030 (-0.075 to +0.204) | without voter lists +0.089 (-0.025 to +0.251)
+narrow rooms zoomed - normal tree      +0.069 (-0.028 to +0.147) | without voter lists +0.009 (-0.039 to +0.063)
+narrow zoomed - wide zoomed            +0.031 (-0.050 to +0.152) | without voter lists +0.095 (+0.042 to +0.166)
+narrow rooms of 4+: 37 split: 7
+rooms of 4-5: 24, more than one story in 24; split by NEW 8 UNTESTED 20 | pure rooms wrongly split NEW 0 of 0
+rooms of 6-9: 19, more than one story in 18; split by NEW 14 UNTESTED 18 | pure rooms wrongly split NEW 1 of 1
+rooms of 10-19: 8, more than one story in 8; split by NEW 7 UNTESTED 8 | pure rooms wrongly split NEW 0 of 0
+rooms of 20-99: 3, more than one story in 2; split by NEW 2 UNTESTED 2 | pure rooms wrongly split NEW 1 of 1
+the court room: 23 articles, 10 stories; parts after the first split:
+   1 articles 1 stories | Sandhya theatre stampede case: Allu Arjun makes virtual appe
+   1 articles 1 stories | Telangana RERA penalises builders in 23 cases, orders refund
+   3 articles 1 stories | Telangana High Court directs government to make RTI portal f / HC directs state to operationalise RTI portal / Telangana HC directs government to make RTI portal fully fun
+   4 articles 1 stories | Telangana HC denies interim relief to HYDRAA chief in Lothuk / Telangana high court directs HYDRAA chief to seek review on  / Telangana HC declines relief to HYDRAA chief in land dispute / HC refuses to suspend gag on HYDRAA in Lo
+   7 articles 1 stories | Enforcement Directorate challenges tribunal order in Revanth / ED challenges tribunal order setting aside Rs. 50 lakh attac / ED moves Telangana HC over cancellation of Rs 50L attachment / Revanth Reddy cash-for-vote case: ED move
+   5 articles 3 stories | Religious events can’t flout noise norms, says Telangana hig / Telangana high court seeks police response on Sadguru Health / Telangana HC seeks govt reply on hospital’s plea to unfreeze / Telangana high court directs full RTE Act
+   2 articles 2 stories | Telangana: Court acquits man in promise-to-marry case / ‘Too busy to come to court?’ HC questions CS

@@ -1,0 +1,174 @@
+look109: five USED sets, 4809 articles, 2761 true pairs; gains are leads, not proof
+arm                 F1  against E (95%)            better     old     mid   fresh  learn1  clean3  no big      P      R  order  clean  whole ceiling  strength pairs / groups / cut, by set
+E                0.723  +0.000 (+0.000 to +0.000)     0/5   0.716   0.747   0.654   0.733   0.721   0.698  0.668  0.787  0.735  0.541  0.816   0.739  0/0/0.20  0/0/0.22  0/0/0.22  0/0/0.20  0/0/0.22
+J                0.691  -0.032 (-0.065 to -0.004)     1/5   0.742   0.733   0.638   0.705   0.649   0.673  0.655  0.730  0.715  0.583  0.769   0.699  0/0/0.22  0/0/0.24  0/0/0.24  0/0/0.22  0/0/0.24
+P                0.703  -0.020 (-0.049 to +0.005)     1/5   0.744   0.723   0.632   0.720   0.671   0.684  0.660  0.752  0.722  0.568  0.786   0.710  0.5/0/0.22  1/0/0.22  1/0/0.24  0.5/0/0.22  0.25/0/0.22
+G                0.710  -0.013 (-0.044 to +0.013)     1/5   0.728   0.717   0.652   0.722   0.698   0.698  0.670  0.755  0.715  0.577  0.801   0.726  0/1/0.20  0/0.5/0.22  0/1/0.22  0/1/0.22  0/1/0.22
+PG               0.706  -0.017 (-0.048 to +0.009)     1/5   0.748   0.723   0.636   0.717   0.687   0.692  0.673  0.741  0.722  0.583  0.788   0.722  0.5/0.5/0.22  1/0/0.22  1/1/0.24  0.5/0.5/0.22  0.25/0.5/0.22
+PG without ATT   0.703  -0.020 (-0.051 to +0.005)     1/5   0.732   0.714   0.624   0.715   0.689   0.688  0.670  0.738  0.724  0.573  0.793   0.724  1/0.25/0.20  1/0/0.22  1/0.25/0.24  1/0.25/0.22  0.5/0.5/0.22
+E+G              0.722  -0.000 (-0.001 to +0.001)     1/5   0.716   0.736   0.659   0.733   0.721   0.698  0.667  0.787  0.735  0.540  0.812   0.733  0/0/0.20  0/0.5/0.22  0/0.5/0.22  0/0/0.20  0/0/0.22
+BACK             0.711  -0.011 (-0.038 to +0.009)     2/5   0.753   0.742   0.639   0.708   0.729   0.684  0.674  0.753  0.690  0.560  0.793   0.729  0.5/1/0.20  1/1/0.20  1/1/0.18  1/1/0.18  1/1/0.20
+TWIN             0.705  -0.017 (-0.051 to +0.011)     1/5   0.769   0.745   0.625   0.714   0.686   0.691  0.680  0.732  0.724  0.593  0.780   0.726  1/0.5/0.24  1/1/0.24  1/1/0.24  1/0.5/0.22  0.5/0.25/0.22
+BAR, PG - E: -0.017 (-0.048 to +0.009), better on 1 of 5 -> NOT PASSED
+PG against J: +0.015 (-0.002 to +0.038), better on 3 of 5
+P against J: +0.012 (-0.001 to +0.026), better on 3 of 5
+G against J: +0.019 (+0.002 to +0.042), better on 3 of 5
+PG against P: +0.003 (-0.010 to +0.021), better on 3 of 5
+PG against PG without ATT: +0.003 (-0.004 to +0.012), better on 4 of 5
+PG against BACK: -0.006 (-0.039 to +0.027), better on 1 of 5
+TWIN against BACK: -0.006 (-0.040 to +0.028), better on 3 of 5
+PG without ATT against TWIN: -0.003 (-0.012 to +0.003), better on 2 of 5
+
+JOINS MADE at the honest cut, by size of the groups: joins (mostly true) | right pairs, wrong pairs
+  E               1+1: 835 (560) | 560, 275   1+many: 400 (278) | 700, 408   many+many: 112 (80) | 914, 399
+  J               1+1: 779 (534) | 534, 245   1+many: 385 (280) | 743, 381   many+many: 107 (69) | 739, 435
+  P               1+1: 795 (543) | 543, 252   1+many: 403 (281) | 760, 421   many+many: 105 (71) | 772, 397
+  G               1+1: 772 (538) | 538, 234   1+many: 414 (295) | 803, 413   many+many: 101 (66) | 743, 378
+  PG              1+1: 771 (537) | 537, 234   1+many: 396 (285) | 760, 376   many+many: 102 (67) | 750, 384
+  PG without ATT  1+1: 793 (543) | 543, 250   1+many: 388 (284) | 744, 370   many+many: 104 (68) | 751, 382
+  E+G             1+1: 830 (556) | 556, 274   1+many: 404 (281) | 708, 410   many+many: 111 (79) | 910, 399
+  BACK            1+1: 816 (549) | 549, 267   1+many: 379 (274) | 739, 342   many+many: 112 (78) | 790, 395
+  TWIN            1+1: 776 (538) | 538, 238   1+many: 376 (280) | 738, 344   many+many: 101 (68) | 746, 368
+
+WHAT THE GROUP HINTS SAID at the joins of the judge, likeness .10 or more: raised (rightly), lowered (rightly); then joins that crossed the cut
+  G               letters               raised   541 (458)   lowered  1137 (1059)
+  G               words                 raised   671 (423)   lowered  1124 (1052)
+  G               ATT                   raised   912 (535)   lowered  1116 (1040)
+  G               CORE                  raised   847 (367)   lowered   190 (172)
+  G               over the cut 1+1      raised     5 (3)   lowered    44 (39)
+  G               over the cut 1+many   raised    14 (4)   lowered    34 (28)
+  G               over the cut many+manyraised     2 (0)   lowered    12 (11)
+  PG              letters               raised   691 (476)   lowered   977 (872)
+  PG              words                 raised   505 (319)   lowered   970 (861)
+  PG              ATT                   raised   492 (358)   lowered   953 (853)
+  PG              CORE                  raised   741 (354)   lowered   141 (121)
+  PG              over the cut 1+1      raised     4 (2)   lowered    26 (21)
+  PG              over the cut 1+many   raised    10 (4)   lowered    20 (14)
+  PG              over the cut many+manyraised     2 (0)   lowered     4 (3)
+  PG without ATT  letters               raised   351 (307)   lowered   928 (812)
+  PG without ATT  words                 raised   311 (247)   lowered   925 (813)
+  PG without ATT  CORE                  raised   778 (376)   lowered   126 (102)
+  PG without ATT  over the cut 1+1      raised     3 (1)   lowered    12 (10)
+  PG without ATT  over the cut 1+many   raised     6 (2)   lowered    12 (10)
+  PG without ATT  over the cut many+manyraised     1 (0)   lowered     3 (1)
+  E+G             letters               raised     0 (0)   lowered  1134 (1051)
+  E+G             words                 raised   168 (94)   lowered  1076 (1003)
+  E+G             ATT                   raised    29 (26)   lowered  1122 (1044)
+  E+G             CORE                  raised   770 (270)   lowered    19 (11)
+  E+G             over the cut 1+1      raised     1 (1)   lowered     4 (1)
+  E+G             over the cut 1+many   raised     1 (0)   lowered     0 (0)
+  E+G             over the cut many+manyraised     0 (0)   lowered     0 (0)
+  BACK            lead                  raised   664 (579)   lowered   940 (859)
+  BACK            text                  raised   516 (405)   lowered   460 (389)
+  BACK            over the cut 1+1      raised     3 (1)   lowered    88 (80)
+  BACK            over the cut 1+many   raised     0 (0)   lowered    34 (27)
+  BACK            over the cut many+manyraised     5 (3)   lowered    15 (12)
+  TWIN            letters               raised   351 (307)   lowered   928 (812)
+  TWIN            words                 raised   311 (247)   lowered   925 (813)
+  TWIN            over the cut 1+1      raised     5 (2)   lowered    21 (16)
+  TWIN            over the cut 1+many   raised     7 (3)   lowered    20 (16)
+  TWIN            over the cut many+manyraised     1 (0)   lowered     3 (1)
+
+WHAT THE PAIR HINTS SAID on likely pairs: raised (rightly), lowered (rightly)
+  P               letters               raised   4165 (2034)   lowered  70407 (70009)
+  P               words                 raised   4836 (2144)   lowered  69325 (69026)
+  P               ATT                   raised   8905 (2326)   lowered  69702 (69341)
+  BACK            lead                  raised   6548 (2311)   lowered  70507 (70286)
+  BACK            text                  raised   1546 (939)   lowered  39865 (39746)
+
+LIFTS by left-out set, classes from low to high values
+  P    pair_ letters old      -1.49  -0.55  -0.33   0.06   0.32   0.24   0.18   borders [0.104, 0.125, 0.162, 0.213, 0.294, 0.409], slope 20
+  P    pair_ letters mid      -1.53  -0.53  -0.31   0.05   0.29   0.26   0.13   borders [0.103, 0.124, 0.16, 0.209, 0.292, 0.409], slope 20
+  P    pair_ letters fresh    -1.50  -0.48  -0.24   0.06   0.26   0.21   0.16   borders [0.104, 0.125, 0.162, 0.213, 0.296, 0.414], slope 21
+  P    pair_ letters learn1   -1.40  -0.43  -0.19  -0.02   0.34   0.22   0.14   borders [0.099, 0.12, 0.156, 0.197, 0.261, 0.368], slope 22
+  P    pair_ letters clean3   -1.28  -0.48  -0.38   0.00   0.24   0.20   0.16   borders [0.101, 0.122, 0.158, 0.207, 0.288, 0.404], slope 21
+  P    pair_ words   old      -1.78  -1.10  -0.19   0.11   0.34   0.16   0.17   borders [0.054, 0.093, 0.139, 0.202, 0.29, 0.416], slope 20
+  P    pair_ words   mid      -1.82  -0.99  -0.13   0.05   0.35   0.17   0.12   borders [0.053, 0.091, 0.136, 0.197, 0.288, 0.414], slope 20
+  P    pair_ words   fresh    -1.84  -0.99  -0.06   0.11   0.27   0.17   0.13   borders [0.054, 0.092, 0.138, 0.201, 0.292, 0.42], slope 21
+  P    pair_ words   learn1   -1.72  -0.83  -0.30   0.03   0.34   0.21   0.12   borders [0.049, 0.083, 0.13, 0.182, 0.255, 0.376], slope 22
+  P    pair_ words   clean3   -1.82  -0.97  -0.24  -0.03   0.31   0.11   0.17   borders [0.049, 0.083, 0.13, 0.19, 0.28, 0.406], slope 21
+  P    pair_ ATT     old      -2.00  -0.89  -0.22   0.19   0.25   0.23   0.20   borders [0.095, 0.139, 0.198, 0.257, 0.338, 0.462], slope 20
+  P    pair_ ATT     mid      -2.00  -0.89  -0.17   0.21   0.26   0.21   0.15   borders [0.093, 0.136, 0.194, 0.252, 0.334, 0.458], slope 20
+  P    pair_ ATT     fresh    -1.90  -0.76  -0.19   0.19   0.20   0.21   0.17   borders [0.095, 0.139, 0.198, 0.257, 0.34, 0.468], slope 21
+  P    pair_ ATT     learn1   -1.81  -1.17  -0.19   0.15   0.19   0.26   0.17   borders [0.082, 0.123, 0.179, 0.231, 0.297, 0.399], slope 22
+  P    pair_ ATT     clean3   -1.70  -0.80  -0.19   0.17   0.17   0.17   0.18   borders [0.089, 0.133, 0.191, 0.25, 0.333, 0.453], slope 21
+  G    group letters old      -2.00  -1.12  -0.51   0.09   0.12   0.14   borders [0.056, 0.1, 0.173, 0.306, 0.456], slope 14
+  G    group letters mid      -1.99  -1.23  -0.41   0.08   0.13   0.11   borders [0.056, 0.102, 0.174, 0.31, 0.457], slope 14
+  G    group letters fresh    -1.78  -1.15  -0.49   0.08   0.13   0.09   borders [0.056, 0.099, 0.171, 0.311, 0.464], slope 14
+  G    group letters learn1   -1.18  -0.67  -0.40   0.09   0.09   0.10   borders [0.062, 0.105, 0.173, 0.29, 0.423], slope 15
+  G    group letters clean3   -1.55  -0.81  -0.33   0.08   0.10   0.12   borders [0.061, 0.109, 0.184, 0.324, 0.461], slope 14
+  G    group words   old      -1.90  -0.79  -0.55   0.10   0.12   0.12   borders [0.041, 0.095, 0.166, 0.309, 0.471], slope 14
+  G    group words   mid      -1.59  -0.76  -0.59   0.11   0.12   0.09   borders [0.044, 0.096, 0.167, 0.314, 0.471], slope 14
+  G    group words   fresh    -1.65  -0.78  -0.45   0.09   0.10   0.08   borders [0.04, 0.093, 0.165, 0.314, 0.477], slope 14
+  G    group words   learn1   -1.09  -0.65  -0.39   0.09   0.11   0.07   borders [0.046, 0.095, 0.163, 0.29, 0.428], slope 15
+  G    group words   clean3   -1.66  -0.64  -0.39   0.11   0.08   0.11   borders [0.047, 0.097, 0.174, 0.32, 0.474], slope 14
+  G    group ATT     old      -1.81  -1.11  -0.67   0.12   0.11   0.16   borders [0.069, 0.122, 0.203, 0.341, 0.492], slope 14
+  G    group ATT     mid      -1.53  -1.10  -0.64   0.13   0.09   0.14   borders [0.072, 0.123, 0.203, 0.345, 0.494], slope 14
+  G    group ATT     fresh    -1.74  -1.06  -0.53   0.11   0.09   0.11   borders [0.068, 0.119, 0.201, 0.346, 0.5], slope 14
+  G    group ATT     learn1   -0.99  -0.93  -0.45   0.10   0.08   0.12   borders [0.073, 0.12, 0.193, 0.314, 0.449], slope 15
+  G    group ATT     clean3   -1.47  -0.57  -0.43   0.09   0.08   0.13   borders [0.08, 0.129, 0.217, 0.359, 0.494], slope 14
+  G    group CORE    old      -0.71  -0.33   0.17   0.24   0.21   0.05   borders [0.0, 0.148, 0.376, 0.611, 1.0], slope 14
+  G    group CORE    mid      -0.85  -0.26   0.16   0.21   0.22   0.04   borders [0.0, 0.156, 0.376, 0.612, 1.0], slope 14
+  G    group CORE    fresh    -0.55  -0.26   0.16   0.22   0.21   0.04   borders [0.0, 0.145, 0.368, 0.609, 1.0], slope 14
+  G    group CORE    learn1   -0.39  -0.09   0.13   0.15   0.25   0.10   borders [0.0, 0.128, 0.353, 0.581, 0.881], slope 15
+  G    group CORE    clean3   -0.67  -0.18   0.08   0.17   0.21   0.06   borders [0.0, 0.168, 0.394, 0.634, 1.0], slope 14
+  PG   group letters old      -1.89  -0.74  -0.39   0.08   0.11   0.15   borders [0.079, 0.126, 0.2, 0.328, 0.473], slope 13
+  PG   group letters mid      -1.39  -0.49  -0.26   0.05   0.10   0.11   borders [0.091, 0.141, 0.22, 0.347, 0.482], slope 12
+  PG   group letters fresh    -1.31  -0.59  -0.23   0.05   0.09   0.10   borders [0.087, 0.14, 0.215, 0.349, 0.488], slope 13
+  PG   group letters learn1   -0.85  -0.65  -0.42   0.14   0.05   0.12   borders [0.08, 0.124, 0.194, 0.306, 0.439], slope 14
+  PG   group letters clean3   -1.67  -0.69  -0.34   0.08   0.11   0.13   borders [0.07, 0.121, 0.197, 0.335, 0.465], slope 13
+  PG   group words   old      -1.37  -0.71  -0.36   0.08   0.11   0.11   borders [0.073, 0.12, 0.197, 0.333, 0.488], slope 13
+  PG   group words   mid      -0.86  -0.63  -0.23   0.06   0.09   0.08   borders [0.087, 0.134, 0.219, 0.351, 0.495], slope 12
+  PG   group words   fresh    -0.84  -0.58  -0.19   0.05   0.08   0.07   borders [0.083, 0.131, 0.212, 0.355, 0.501], slope 13
+  PG   group words   learn1   -0.86  -0.42  -0.38   0.07   0.11   0.08   borders [0.071, 0.116, 0.187, 0.309, 0.444], slope 14
+  PG   group words   clean3   -1.46  -0.66  -0.35   0.10   0.08   0.12   borders [0.062, 0.107, 0.187, 0.33, 0.48], slope 13
+  PG   group ATT     old      -1.86  -0.67  -0.41   0.09   0.09   0.17   borders [0.104, 0.153, 0.235, 0.364, 0.505], slope 13
+  PG   group ATT     mid      -1.18  -0.81  -0.19   0.06   0.09   0.12   borders [0.12, 0.171, 0.249, 0.38, 0.515], slope 12
+  PG   group ATT     fresh    -1.19  -0.59  -0.20   0.05   0.08   0.10   borders [0.114, 0.165, 0.247, 0.382, 0.52], slope 13
+  PG   group ATT     learn1   -0.93  -0.59  -0.31   0.08   0.07   0.13   borders [0.096, 0.142, 0.218, 0.333, 0.461], slope 14
+  PG   group ATT     clean3   -1.35  -0.52  -0.40   0.10   0.08   0.14   borders [0.095, 0.144, 0.229, 0.366, 0.499], slope 13
+  PG   group CORE    old      -0.43  -0.15   0.21   0.21   0.17   0.05   borders [0.0, 0.215, 0.418, 0.639, 1.0], slope 13
+  PG   group CORE    mid      -0.24  -0.10   0.27   0.14   0.15   0.04   borders [0.047, 0.246, 0.445, 0.659, 1.0], slope 12
+  PG   group CORE    fresh    -0.02  -0.05   0.28   0.12   0.14   0.04   borders [0.0, 0.241, 0.443, 0.654, 1.0], slope 13
+  PG   group CORE    learn1   -0.18  -0.01   0.13   0.20   0.19   0.10   borders [0.0, 0.181, 0.385, 0.612, 0.966], slope 14
+  PG   group CORE    clean3   -0.51  -0.16   0.13   0.15   0.19   0.06   borders [0.0, 0.198, 0.42, 0.639, 1.0], slope 13
+  E+G  group letters old      -0.55  -0.57  -0.35   0.05   0.03   0.09   borders [0.1, 0.129, 0.19, 0.323, 0.468], slope 16
+  E+G  group letters mid      -0.59  -0.56  -0.26   0.08   0.01   0.06   borders [0.1, 0.13, 0.191, 0.325, 0.47], slope 16
+  E+G  group letters fresh    -0.35  -0.75  -0.25   0.06   0.01   0.06   borders [0.099, 0.129, 0.189, 0.326, 0.476], slope 16
+  E+G  group letters learn1   -0.21  -0.38  -0.34   0.10  -0.00   0.05   borders [0.103, 0.131, 0.188, 0.303, 0.436], slope 17
+  E+G  group letters clean3   -0.34  -0.65  -0.16   0.05   0.00   0.08   borders [0.102, 0.134, 0.201, 0.338, 0.473], slope 16
+  E+G  group words   old      -0.31  -0.71  -0.43   0.08   0.02   0.08   borders [0.081, 0.113, 0.178, 0.324, 0.479], slope 16
+  E+G  group words   mid      -0.23  -0.70  -0.41   0.11   0.00   0.04   borders [0.083, 0.113, 0.182, 0.33, 0.481], slope 16
+  E+G  group words   fresh    -0.28  -0.66  -0.38   0.10   0.00   0.04   borders [0.081, 0.113, 0.178, 0.331, 0.486], slope 16
+  E+G  group words   learn1   -0.01  -0.54  -0.32   0.09  -0.01   0.05   borders [0.082, 0.112, 0.177, 0.302, 0.441], slope 17
+  E+G  group words   clean3   -0.38  -0.47  -0.39   0.10   0.00   0.06   borders [0.08, 0.111, 0.187, 0.334, 0.48], slope 16
+  E+G  group ATT     old      -1.17  -0.54  -0.33   0.04   0.04   0.11   borders [0.102, 0.143, 0.217, 0.354, 0.501], slope 16
+  E+G  group ATT     mid      -1.00  -0.67  -0.27   0.07   0.04   0.06   borders [0.103, 0.144, 0.218, 0.356, 0.505], slope 16
+  E+G  group ATT     fresh    -0.82  -0.62  -0.31   0.07   0.03   0.06   borders [0.101, 0.143, 0.217, 0.358, 0.51], slope 16
+  E+G  group ATT     learn1   -0.45  -0.69  -0.27   0.05   0.04   0.08   borders [0.101, 0.139, 0.208, 0.322, 0.462], slope 17
+  E+G  group ATT     clean3   -0.68  -0.52  -0.20   0.05   0.03   0.08   borders [0.107, 0.15, 0.226, 0.368, 0.506], slope 16
+  E+G  group CORE    old      -0.11   0.11   0.27   0.17   0.02   0.08   borders [0.0, 0.215, 0.413, 0.607, 1.0], slope 16
+  E+G  group CORE    mid      -0.20   0.06   0.29   0.16   0.06   0.07   borders [0.044, 0.225, 0.42, 0.612, 1.0], slope 16
+  E+G  group CORE    fresh     0.14   0.13   0.28   0.15   0.02   0.07   borders [0.0, 0.218, 0.417, 0.619, 1.0], slope 16
+  E+G  group CORE    learn1    0.10   0.22   0.16   0.20   0.08   0.04   borders [0.0, 0.192, 0.386, 0.594, 1.0], slope 17
+  E+G  group CORE    clean3   -0.02   0.01   0.24   0.10   0.11  -0.09   borders [0.048, 0.232, 0.423, 0.613, 0.957], slope 16
+  BACK pair_ lead    old      -2.00  -1.61  -0.35   0.11   0.20   0.21   0.25   borders [0.047, 0.087, 0.14, 0.22, 0.336, 0.461], slope 23
+  BACK pair_ lead    mid      -2.00  -1.68  -0.37   0.14   0.23   0.17   0.22   borders [0.046, 0.085, 0.137, 0.215, 0.33, 0.458], slope 22
+  BACK pair_ lead    fresh    -2.00  -1.75  -0.34   0.03   0.21   0.23   0.24   borders [0.046, 0.086, 0.14, 0.22, 0.34, 0.466], slope 22
+  BACK pair_ lead    learn1   -2.00  -1.41  -0.45   0.13   0.21   0.25   0.18   borders [0.045, 0.082, 0.134, 0.199, 0.298, 0.422], slope 24
+  BACK pair_ lead    clean3   -2.00  -1.71  -0.45   0.07   0.17   0.21   0.27   borders [0.043, 0.08, 0.132, 0.205, 0.31, 0.444], slope 23
+  BACK pair_ text    old      -2.00  -1.96  -0.92  -0.15   0.19   0.31   0.40   borders [0.057, 0.108, 0.158, 0.234, 0.342, 0.481], slope 23
+  BACK pair_ text    mid      -2.00  -1.93  -0.92  -0.10   0.17   0.26   0.37   borders [0.054, 0.106, 0.153, 0.227, 0.339, 0.471], slope 22
+  BACK pair_ text    fresh    -2.00  -1.81  -0.93  -0.08   0.19   0.31   0.36   borders [0.055, 0.107, 0.155, 0.228, 0.339, 0.472], slope 22
+  BACK pair_ text    learn1   -2.00  -1.96  -1.36  -0.47   0.02   0.26   0.32   borders [0.039, 0.085, 0.132, 0.189, 0.275, 0.432], slope 24
+  BACK pair_ text    clean3   -2.00  -1.83  -1.03  -0.05   0.09   0.29   0.38   borders [0.048, 0.102, 0.149, 0.216, 0.326, 0.459], slope 23
+  BACK group lead    old      -1.46  -1.54  -0.66   0.02   0.16   0.18   borders [0.073, 0.109, 0.186, 0.35, 0.502], slope 14
+  BACK group lead    mid      -1.39  -1.67  -0.54   0.08   0.15   0.16   borders [0.088, 0.125, 0.207, 0.374, 0.517], slope 13
+  BACK group lead    fresh    -1.54  -1.65  -0.53   0.06   0.16   0.15   borders [0.087, 0.123, 0.208, 0.385, 0.533], slope 13
+  BACK group lead    learn1   -1.10  -1.21  -0.46   0.04   0.17   0.17   borders [0.087, 0.125, 0.202, 0.349, 0.482], slope 13
+  BACK group lead    clean3   -1.07  -1.36  -0.47   0.09   0.14   0.19   borders [0.086, 0.128, 0.218, 0.385, 0.527], slope 12
+  BACK group text    old      -1.03  -1.41  -0.51   0.11   0.27   0.21   borders [0.054, 0.108, 0.227, 0.405, 0.592], slope 14
+  BACK group text    mid      -0.75  -1.73  -0.16   0.14   0.22   0.21   borders [0.073, 0.152, 0.264, 0.43, 0.615], slope 13
+  BACK group text    fresh    -0.71  -1.50  -0.22   0.14   0.27   0.16   borders [0.071, 0.152, 0.265, 0.435, 0.626], slope 13
+  BACK group text    learn1   -1.11  -1.41  -0.28   0.07   0.25   0.18   borders [0.071, 0.138, 0.242, 0.412, 0.572], slope 13
+  BACK group text    clean3   -0.89  -1.29  -0.17   0.12   0.24   0.22   borders [0.081, 0.153, 0.263, 0.432, 0.618], slope 12

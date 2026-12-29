@@ -1,0 +1,207 @@
+Five USED sets, AI labels: gains are leads, not proof.
+self-checks passed: branch choice against brute force, pair table, average link from groups, event-only link, nodes, AUC
+EQUAL reproduced: old 0.716 mid 0.747 fresh 0.654 learn1 0.698 clean3 0.704 together 0.700 | cuts {'old': 0.2, 'mid': 0.22, 'fresh': 0.22, 'learn1': 0.2, 'clean3': 0.22}
+
+B1 WATERFALL. True pairs 2761: joined 2078 (of them 155 had a likeness under the cut and were rescued by the group), missed 683. Wrong pairs joined: 1102
+
+Missed true pairs, first place of loss, by set
+  place                            pairs  share  old  mid  fresh  learn1  clean3  chain of good pairs exists
+  likeness too low before time       450  0.659   16   26     55     200     153                         267
+  pushed under by time                71  0.104   17   15     26       9       4                          35
+  joined elsewhere first              80  0.117    5    2      9      50      14                          80
+  averaged away, groups had grown     23  0.034    1    3      1       9       9                          23
+  just under the cut (within .03)     59  0.086    4    2     11      23      19                          59
+  of the first row, within .03 of the cut: 99
+
+The same by size of the true event
+  place                             2   3  4-5  6-9  10+
+  likeness too low before time     21  27   47  134  221
+  pushed under by time              8  14   12   32    5
+  joined elsewhere first            3   8    5   25   39
+  averaged away, groups had grown   0   0    3    5   15
+  just under the cut (within .03)   2   5   16   18   18
+
+Wrong pairs, by set and by size of the card
+  place                     pairs  share  old  mid  fresh  learn1  clean3  card 2  card 3  card 4-5  card 6-9  card 10+
+  likeness itself too high    931  0.845   78   25     72     571     185     199     129       140       267       196
+  pulled in through others    171  0.155   17    2     11     118      23       0      21        24        63        63
+  all wrong pairs with likeness over the cut: 1423; the tree kept 492 of them apart
+
+How concentrated are the errors?
+                         pairs  places with an error  worst 5  worst 10  worst 20  worst 50
+  wrong pairs by card     1102                   329    0.207     0.305     0.446     0.625
+  missed pairs by event    683                   105    0.400     0.529     0.687     0.889
+[B1 done, 2 s]
+
+  perfect branches: precision 0.932, recall 0.802
+
+B2 PERFECT PARTS, F1
+  this part perfect, rest real                     old    mid  fresh  learn1  clean3  together    gain
+  EQUAL, all real                                0.716  0.747  0.654   0.698   0.704     0.700   0.000
+  perfect likeness (1 or 0), real time and cut   1.000  1.000  1.000   1.000   1.000     1.000   0.300
+    only true pairs lifted to the cut or more    0.824  0.926  0.852   0.786   0.852     0.818   0.119
+    only wrong pairs set to 0                    0.901  0.835  0.785   0.919   0.857     0.886   0.186
+    perfect, but only for listed (likely) pairs  1.000  1.000  1.000   0.997   1.000     0.998   0.299
+  perfect time: no loss for true pairs           0.791  0.818  0.724   0.699   0.664     0.707   0.008
+  no time at all (cut chosen again)              0.699  0.700  0.655   0.711   0.647     0.690  -0.010
+  perfect order: events first, then the rest     0.737  0.768  0.670   0.735   0.735     0.731   0.031
+  best single cut per set                        0.779  0.747  0.684   0.711   0.723     0.718   0.019
+  best single cut for all (0.230)                0.779  0.721  0.646   0.709   0.723     0.713   0.013
+  best cut per branch (dynamic programming)      0.892  0.896  0.859   0.849   0.875     0.862   0.163
+  perfect veto at every join, real cut           0.901  0.835  0.785   0.919   0.857     0.886   0.186
+  perfect decision at every join, no cut         1.000  1.000  1.000   1.000   1.000     1.000   0.300
+  best cuts per set {'old': 0.23, 'mid': 0.22, 'fresh': 0.195, 'learn1': 0.235, 'clean3': 0.23} | the first row of perfect likeness is near 1 by nature: it shows that time and cut alone lose nothing
+
+The reverse: everything perfect, only this part real
+  part                                                                             old    mid  fresh  learn1  clean3  together
+  only likeness real: right pairs may meet only if likeness >= cut (no average)  0.957  0.922  0.899   0.965   0.977     0.959
+  only likeness and averaging real                                               0.901  0.835  0.785   0.919   0.857     0.886
+  only time real                                                                 1.000  1.000  1.000   1.000   1.000     1.000
+  only the likely-pair list real                                                 1.000  1.000  1.000   0.997   1.000     0.998
+  only the tree real (perfect choice of branches)                                0.892  0.896  0.859   0.849   0.875     0.862
+  only the cut real (perfect likeness, no time)                                  1.000  1.000  1.000   1.000   1.000     1.000
+[B2 done, 16 s]
+
+B3 IS THE ANSWER INSIDE? events of two or more articles
+  set       events  exactly a branch  80% the same or more  shown exactly by EQUAL
+  old           76                58                    60                      44
+  mid           52                41                    43                      33
+  fresh         80                65                    66                      49
+  learn1       198               154                   168                     122
+  clean3       126               105                   110                      89
+  together     532               423                   447                     337
+
+By size of the event
+  size  events  exactly a branch  80%
+  2        318               281  281
+  3        105                78   78
+  4-5       67                49   61
+  6-9       33                14   23
+  10+        9                 1    4
+
+What the one cut does to them
+  set       shown exactly  cut too strict (event forms below it)  cut too loose (already swallowed)  no such branch
+  old                  44                                      4                                 10              18
+  mid                  33                                      6                                  2              11
+  fresh                49                                     10                                  6              15
+  learn1              122                                      5                                 27              44
+  clean3               89                                      5                                 11              21
+  together            337                                     30                                 56             109
+  likeness at which these branches form: 5% 0.20, 25% 0.30, half 0.38, 75% 0.48, 95% 0.63
+
+Signs of a good branch: AUC against wrong branches of like height (same set, same .04 step; 423 good, 2328 mixed, 477 incomplete). Under .5 = lower is better
+  sign                                 against all wrong  against mixed  against incomplete  lowest set  highest set
+  gap to the parent                                0.819          0.732               0.955       0.774        0.841
+  gap to the parent, share                         0.816          0.727               0.956       0.760        0.841
+  inside mean minus strongest outside              0.809          0.730               0.934       0.727        0.885
+  strongest pair to the outside                    0.203          0.300               0.051       0.168        0.302
+  papers per article                               0.642          0.701               0.548       0.631        0.695
+  pairs of one paper                               0.361          0.303               0.453       0.297        0.370
+  number of papers                                 0.573          0.649               0.453       0.547        0.626
+  rare words shared by all                         0.557          0.547               0.572       0.437        0.597
+  spread of time                                   0.555          0.597               0.488       0.505        0.642
+  gap to the children                              0.541          0.514               0.583       0.472        0.566
+  words shared by all                              0.538          0.550               0.520       0.418        0.565
+  likeness at its join                             0.530          0.543               0.510       0.511        0.631
+  size                                             0.472          0.504               0.422       0.453        0.524
+  weakest pair inside                              0.510          0.485               0.550       0.476        0.525
+[B3 done, 17 s]
+
+B4 SUSPECTS
+  rounding to 1/250: 8 times with random noise of that size, F1 0.699 to 0.701
+  fast copy of the live way gives the same groups as the live app code (set mid, 3 thresholds)
+  its thresholds {'old': 0.28, 'mid': 0.28, 'fresh': 0.3, 'learn1': 0.3, 'clean3': 0.3}
+  live way, articles of the same minute in another order, 6 times: F1 0.652 to 0.652
+  live way, all articles in random order, 6 times: F1 0.634 to 0.687
+
+Variants, cut chosen on the other four sets
+  variant                                                old    mid  fresh  learn1  clean3  together  against EQUAL
+  EQUAL                                                0.716  0.747  0.654   0.698   0.704     0.700          0.000
+  pairs under the list threshold count as 0.03, not 0  0.716  0.747  0.654   0.698   0.704     0.700          0.000
+  pairs under the list threshold count as 0.06, not 0  0.716  0.747  0.654   0.698   0.704     0.699         -0.000
+  pairs under the list threshold count as 0.10, not 0  0.716  0.747  0.654   0.696   0.704     0.698         -0.001
+  live app way on the same table, with time            0.700  0.669  0.561   0.671   0.658     0.660         -0.039
+  live app way on the table without time               0.638  0.663  0.585   0.661   0.668     0.652         -0.047
+  live way, newest first                               0.625  0.691  0.601   0.690   0.689     0.674         -0.025
+
+Large events
+  size  events  cards per event  share of pairs joined  share of pairs with likeness over the cut
+  2        318            1.107                  0.893                                      0.909
+  3        105            1.276                  0.829                                      0.851
+  4-5       67            1.328                  0.832                                      0.828
+  6-9       33            2.152                  0.681                                      0.711
+  10+        9            2.889                  0.691                                      0.667
+  events of 4+: share of members on the main card, first to last quarter in time: 0.84 0.88 0.88 0.79
+
+Articles of the same minute
+  pairs            all  true  joined  precision  recall
+  same minute    17325    25      37      0.622   0.920
+  other        3217813  2736    3143      0.654   0.751
+
+Edge of the window (first or last tenth of the time)
+  pairs                    true  joined  precision  recall     F1
+  one article at the edge   969    1084      0.640   0.716  0.676
+  both inside              1792    2096      0.660   0.772  0.712
+
+One cut for all sizes? share of right pairs in the joins of the tree (number of joins); a join pays from about .35
+  likeness at the join   to size 2   to size 3  to size 4-5  to size 6-9  to size 10+
+  0.12 to 0.17          0.02 (312)  0.04 (135)   0.06 (102)    0.10 (48)    0.11 (32)
+  0.17 to 0.22          0.09 (173)   0.11 (71)    0.27 (59)    0.31 (31)    0.20 (15)
+  0.22 to 0.27          0.25 (124)   0.41 (52)    0.52 (34)    0.34 (25)     0.81 (7)
+  0.27 to 0.32          0.48 (114)   0.51 (38)    0.66 (32)    0.58 (23)     0.86 (4)
+  0.32 to 0.37           0.59 (92)   0.72 (51)    0.69 (36)    0.68 (16)     1.00 (1)
+  over .37              0.86 (478)  0.89 (103)    0.83 (48)    1.00 (10)            -
+
+Text missing: single pairs, no groups
+  pairs           true    AUC  best F1 of single pairs  at cut  true share at likeness .20 to .28
+  both have text  1099  0.988                    0.726   0.240                              0.337
+  text missing    1625  0.953                    0.654   0.220                              0.371
+[B4 done, 34 s]
+  T5 with true chances instead of learned ones, and the perfect branches: old 0.892 0.892 mid 0.896 0.896 fresh 0.859 0.859 learn1 0.849 0.849 clean3 0.875 0.875
+  T5, weight of each sign (mean of five fits): likeness at its join +2.77, weakest pair inside -0.53, gap to the parent +0.13, gap to the children -0.17, size +0.45, papers per article +0.81, strongest pair to the outside +0.20, inside mean minus strongest outside +0.21
+  chosen for EQUAL {'old': 0.2, 'mid': 0.22, 'fresh': 0.22, 'learn1': 0.2, 'clean3': 0.22}
+  chosen for T1 GAP {'old': (0.04, 0.2), 'mid': (0.0, 0.22), 'fresh': (0.0, 0.22), 'learn1': (0.04, 0.2), 'clean3': (0.0, 0.22)}
+  chosen for T2 SIZE CUT {'old': (-0.01, 0.22), 'mid': (-0.01, 0.24), 'fresh': (-0.01, 0.24), 'learn1': (-0.02, 0.24), 'clean3': (0.0, 0.22)}
+  chosen for T3 SECOND PASS {'old': (0.24, 0.22), 'mid': (0.28, 0.22), 'fresh': (0.28, 0.22), 'learn1': (0.24, 0.22), 'clean3': (0.24, 0.24)}
+  chosen for T4 BITS SPLIT {'old': (0, 0.2), 'mid': (0, 0.22), 'fresh': (0, 0.22), 'learn1': (0, 0.2), 'clean3': (0, 0.22)}
+  chosen for T5 LEARNED JOIN {'old': 0.5, 'mid': 0.6, 'fresh': 0.5, 'learn1': 0.5, 'clean3': 0.5}
+  chosen for T6 SIZE + GAP {'old': ((-0.03, 0.06), 0.24), 'mid': ((-0.02, 0.02), 0.24), 'fresh': ((-0.01, 0.02), 0.24), 'learn1': ((-0.03, 0.06), 0.24), 'clean3': ((0.0, 0.0), 0.22)}
+
+B5 REPAIR TRIALS, F1, chosen on four sets and read on the fifth
+  trial              old    mid  fresh  learn1  clean3  together  against EQUAL               95%  better on  precision  recall  verdict
+  EQUAL            0.716  0.747  0.654   0.698   0.704     0.700          0.000  +0.000 to +0.000     0 of 5      0.653   0.753        -
+  T1 GAP           0.723  0.747  0.654   0.693   0.704     0.697         -0.002  -0.018 to +0.011     1 of 5      0.665   0.732        -
+  T2 SIZE CUT      0.735  0.731  0.646   0.675   0.704     0.686         -0.013  -0.038 to +0.004     1 of 5      0.642   0.737        -
+  T3 SECOND PASS   0.724  0.747  0.654   0.712   0.640     0.693         -0.006  -0.047 to +0.030     2 of 5      0.675   0.713        -
+  T4 BITS SPLIT    0.714  0.747  0.654   0.658   0.713     0.680         -0.019  -0.073 to +0.017     1 of 5      0.662   0.700        -
+  T5 LEARNED JOIN  0.722  0.727  0.635   0.646   0.746     0.677         -0.022  -0.060 to +0.008     2 of 5      0.615   0.753        -
+  T6 SIZE + GAP    0.725  0.752  0.646   0.693   0.704     0.697         -0.002  -0.025 to +0.019     2 of 5      0.684   0.711        -
+
+What a reader sees, by set: share of cards with one event only / share of events whole on one card
+  trial                    old          mid        fresh       learn1       clean3
+  EQUAL            0.57 / 0.78  0.73 / 0.67  0.65 / 0.74  0.49 / 0.84  0.52 / 0.85
+  T1 GAP           0.58 / 0.78  0.73 / 0.67  0.65 / 0.74  0.49 / 0.84  0.52 / 0.85
+  T2 SIZE CUT      0.64 / 0.78  0.78 / 0.62  0.71 / 0.69  0.54 / 0.81  0.52 / 0.85
+  T3 SECOND PASS   0.63 / 0.78  0.73 / 0.67  0.65 / 0.74  0.53 / 0.82  0.58 / 0.82
+  T4 BITS SPLIT    0.57 / 0.76  0.73 / 0.67  0.65 / 0.74  0.49 / 0.83  0.52 / 0.85
+  T5 LEARNED JOIN  0.70 / 0.68  0.84 / 0.58  0.78 / 0.60  0.55 / 0.83  0.55 / 0.86
+  T6 SIZE + GAP    0.65 / 0.75  0.78 / 0.63  0.71 / 0.69  0.55 / 0.80  0.52 / 0.85
+
+What a reader sees (all five sets)
+  trial            cards of 2+  one event only  events shown whole  whole and alone
+  EQUAL                    723           0.545               0.803            0.633
+  T1 GAP                   725           0.549               0.803            0.635
+  T2 SIZE CUT              675           0.584               0.778            0.628
+  T3 SECOND PASS           688           0.586               0.786            0.637
+  T4 BITS SPLIT            729           0.547               0.795            0.635
+  T5 LEARNED JOIN          565           0.616               0.758            0.583
+  T6 SIZE + GAP            676           0.589               0.771            0.630
+
+For comparison, not a trial: EQUAL at fixed cuts
+  trial            cards of 2+  one event only  events shown whole  whole and alone     F1
+  EQUAL, cut 0.18          810           0.440               0.848            0.602  0.675
+  EQUAL, cut 0.22          709           0.571               0.793            0.645  0.707
+  EQUAL, cut 0.26          627           0.679               0.709            0.633  0.669
+  EQUAL, cut 0.30          568           0.741               0.615            0.570  0.584
+  EQUAL, cut 0.34          504           0.800               0.530            0.506  0.528
+[B5 done, 99 s]

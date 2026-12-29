@@ -1,0 +1,17 @@
+story field: timeline_id | headlines 1647 events 777 stories 10
+NAV glove 48h      levels found (groups) [41, 732, 933]     | stories: found 0.145, best zoom 0.145 | events: found 0.429, best zoom 0.429
+TREE glove 48h     levels found (groups) [146, 227, 177]    | stories: found 0.310, best zoom 0.345 | events: found 0.251, best zoom 0.503
+NAV glove none     levels found (groups) [2, 2, 3]          | stories: found 0.161, best zoom 0.418 | events: found 0.005, best zoom 0.225
+TREE glove none    levels found (groups) [13, 23, 46]       | stories: found 0.380, best zoom 0.394 | events: found 0.064, best zoom 0.288
+NAV letters 48h    levels found (groups) [8, 1144, 1326]    | stories: found 0.055, best zoom 0.055 | events: found 0.354, best zoom 0.354
+TREE letters 48h   levels found (groups) [241, 178, 330]    | stories: found 0.288, best zoom 0.323 | events: found 0.307, best zoom 0.545
+NAV letters none   levels found (groups) [1552, 42, 918]    | stories: found 0.515, best zoom 0.515 | events: found 0.170, best zoom 0.256
+TREE letters none  levels found (groups) [28, 58, 93]       | stories: found 0.840, best zoom 0.857 | events: found 0.071, best zoom 0.364
+  NAV - TREE letters none  stories  -0.325 (-0.475 to -0.064)
+  NAV - TREE letters none  events   +0.100 (+0.044 to +0.299)
+  NAV - TREE glove none    stories  -0.219 (-0.345 to +0.043)
+  NAV - TREE glove none    events   -0.058 (-0.127 to -0.048)
+  NAV - TREE letters 48h   stories  -0.234 (-0.339 to -0.116)
+  NAV - TREE letters 48h   events   +0.046 (-0.029 to +0.238)
+  NAV - TREE glove 48h     stories  -0.165 (-0.268 to -0.089)
+  NAV - TREE glove 48h     events   +0.178 (+0.092 to +0.312)

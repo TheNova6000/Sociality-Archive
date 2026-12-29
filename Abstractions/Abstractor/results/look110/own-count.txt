@@ -1,0 +1,9 @@
+top {'ATT0': np.float64(0.418), 'ATT': np.float64(0.434), 'ALIKE': np.float64(0.446), 'ATT-X': np.float64(0.423), 'ATT.5': np.float64(0.452), 'TFIDF': np.float64(0.393)}
+capped {'ATT0': np.float64(0.546), 'ATT': np.float64(0.555), 'ALIKE': np.float64(0.558), 'ATT-X': np.float64(0.552), 'ATT.5': np.float64(0.566), 'TFIDF': np.float64(0.535)}
+top ATT minus ATT0: +0.0160 (+0.0063 to +0.0251)
+top ATT minus ATT-X: +0.0109 (+0.0000 to +0.0217)
+top ATT minus ALIKE: -0.0120 (-0.0200 to -0.0040)
+top ATT minus TFIDF: +0.0411 (+0.0263 to +0.0560)
+top ALIKE minus ATT-X: +0.0229 (+0.0126 to +0.0331)
+capped ATT minus ATT0: +0.0091 (-0.0029 to +0.0206)
+capped ATT minus ATT-X: +0.0029 (-0.0103 to +0.0160)

@@ -1,0 +1,76 @@
+learned matrix: 8688 words of 795 articles; likeness to the own body on articles left out 0.465 (the same answer for every word 0.327, the word itself 0.244), strength 0.1
+learned matrix, choose b: {2: np.float64(0.843), 5: np.float64(0.835), 10: np.float64(0.803), 20: np.float64(0.756)}
+heads                            words: choose  words: test (95%)      first          names: test (95%)      likeness of unlike words, same / other article
+no attention                     .500           .500                   0.375          .500                   0.271 / 0.181
+ALL                              0.848          0.847 (0.832 to 0.863) 0.791          0.858 (0.842 to 0.877) 0.349 / 0.161
+NEAR                             0.837          0.833 (0.816 to 0.849) 0.777          0.854 (0.837 to 0.873) 0.343 / 0.159
+WHAT                             0.817          0.809 (0.792 to 0.827) 0.750          0.528 (0.521 to 0.535) 0.328 / 0.171
+NAME                             0.511          0.507 (0.503 to 0.510) 0.386          0.712 (0.695 to 0.731) 0.292 / 0.178
+ACTION                           0.675          0.676 (0.659 to 0.692) 0.620          0.518 (0.513 to 0.524) 0.337 / 0.155
+ALL+NEAR                         0.841          0.838 (0.822 to 0.855) 0.784          0.857 (0.840 to 0.875) 0.346 / 0.160
+WHAT+ACTION+NAME                 0.816          0.801 (0.783 to 0.820) 0.751          0.736 (0.717 to 0.757) 0.360 / 0.163
+ALL+NEAR+ACTION+NAME             0.833          0.820 (0.804 to 0.837) 0.768          0.851 (0.834 to 0.871) 0.353 / 0.159
+ALL, two steps                   0.845          0.846 (0.829 to 0.862) 0.761          0.862 (0.845 to 0.880) 0.425 / 0.119
+ALL, two steps of half length    0.848          0.845 (0.829 to 0.861) 0.791          0.860 (0.843 to 0.879) 0.337 / 0.161
+ALL, five steps                  0.826          0.824 (0.807 to 0.841) 0.319          0.845 (0.827 to 0.863) 0.590 / -0.005
+WHAT+ACTION+NAME, two steps      0.818          0.803 (0.787 to 0.822) 0.728          0.771 (0.752 to 0.790) 0.461 / 0.122
+LEARNED queries                  0.843          0.846 (0.830 to 0.863) 0.791          0.858 (0.842 to 0.876) 0.351 / 0.160
+CONTROL: another article         0.501          0.512 (0.496 to 0.527) 0.472          0.496 (0.482 to 0.510) 0.349 / 0.161
+
+EXAMPLES: nearest words before and after
+  court: before: judge, supreme, trial, case, appeal, verdict
+     sport: looks at tennis 0.25, private 0.20, guesthouse 0.10, florida 0.08 | after: judge, trial, supreme, case, appeal, lawyer
+     sport: looks at convicted 0.25, argentine 0.20, trial 0.19, member 0.10 | after: supreme, case, verdict, lawyer, criminal, tribunal
+     film: looks at district 0.36, central 0.15, district 0.13, u.s 0.11 | after: judge, supreme, federal, upheld, ruled, judicial
+     film: looks at issue 0.29, legal 0.21, warrant 0.18, trouble 0.15 | after: judge, supreme, trial, appeal, hearing, decision
+     business: looks at order 0.42, repayment 0.12, co-operative 0.11, facing 0.08 | after: judge, supreme, appeal, case, trial, decision
+     business: looks at dutch 0.30, bans 0.30, sale 0.23, glasse 0.09 | after: judge, supreme, ruled, appeal, upheld, trial
+     general: looks at madra 0.18, high 0.18, grant 0.17, bail 0.17 | after: judge, trial, supreme, appeal, upheld, filed
+     general: looks at order 0.33, korea 0.16, south 0.14, tycoon 0.11 | after: judge, supreme, appeal, ruled, case, trial
+  stalin: before: war, ii, moscow, traitor, gandhi, era
+     general: looks at udhayanidhi 0.26, apologise 0.26, cong 0.13, misinterpreted 0.12 | after: traitor, criticise, apology, gandhi, condemn, naseeruddin
+     general: looks at cancel 0.25, event 0.17, row 0.17, mekedatu 0.14 | after: moscow, war, ii, gandhi, traitor, russia
+  star: before: superstar, movie, legend, actor, player, best
+     sport: looks at phoenix 0.20, suns 0.18, booker 0.12, devin 0.10 | after: superstar, jame, jason, nba, player, kevin
+     sport: looks at new 0.38, catch 0.26, eye 0.14, romano 0.10 | after: best, superstar, movie, hollywood, player, big
+     film: looks at film 0.48, politician 0.17, involved 0.15, case 0.08 | after: movie, actor, actress, hollywood, filmmaker, drama
+     film: looks at baby 0.29, dollar 0.19, million 0.13, wore 0.10 | after: superstar, movie, legend, actor, hollywood, actress
+     general: looks at christma 0.44, wonder 0.21, celestial 0.19, look 0.09 | after: movie, superstar, hollywood, legend, golden, like
+     general: looks at tiktok 0.40, market 0.18, 17-year-old 0.18, built 0.09 | after: superstar, actor, player, fan, actress, hollywood
+  strike: before: protest, action, struck, break, halt, attack
+     sport: looks at ronaldo 0.24, al 0.22, nassr 0.13, cristiano 0.13 | after: minute, break, struck, goal, saturday, sunday
+     sport: looks at tharun 0.32, gold 0.24, abhyun 0.15, high 0.10 | after: break, struck, khelo, action, lift, protest
+     business: looks at threaten 0.54, bank 0.18, psu 0.14, limit 0.04 | after: threatened, halt, disrupt, threatening, threat, disruption
+     business: looks at plan 0.28, iran 0.21, immediate 0.19, crude 0.07 | after: halt, deal, threat, protest, deadline, planned
+     general: looks at hunger 0.26, beed 0.18, fresh 0.14, launche 0.10 | after: protest, halt, threatened, action, closure, fear
+     general: looks at air 0.29, killed 0.24, russian 0.14, day 0.11 | after: attack, struck, force, protest, days, bomb
+  match: before: final, tournament, draw, play, matche, round
+     sport: looks at international 0.40, sri 0.19, lanka 0.16, game 0.10 | after: matche, tournament, final, cup, draw, cricket
+     sport: looks at play 0.44, india 0.23, male 0.08, youngest 0.07 | after: tournament, matche, final, game, playing, draw
+     general: looks at act 0.32, threaten 0.17, china 0.12, sale 0.09 | after: play, draw, final, matche, tournament, round
+     general: looks at cuttack 0.40, imposed 0.21, city 0.17, curb 0.11 | after: draw, matche, final, t20i, play, tournament
+  crash: before: accident, collision, crashe, flight, pilot, explosion
+     sport: looks at delhi 0.30, bronze 0.19, medal 0.15, track 0.12 | after: accident, collision, crashe, flight, train, dtc
+     sport: looks at plane 0.49, died 0.15, brazilian 0.07, 19 0.06 | after: accident, collision, flight, pilot, crashe, crew
+     film: looks at car 0.35, forensic 0.13, result 0.13, case 0.09 | after: accident, collision, crashe, fatal, explosion, dtc
+     film: looks at plane 0.46, survived 0.13, terrifying 0.13, clint 0.12 | after: accident, collision, pilot, flight, fatal, missing
+     business: looks at price 0.32, 2026 0.20, silver 0.19, 37.6 0.14 | after: accident, crashe, collision, car, dtc, flight
+     business: looks at share 0.22, 92 0.22, 1 0.12, year 0.10 | after: accident, crashe, collision, flight, 11, dtc
+     general: looks at bus 0.32, dtc 0.28, fresh 0.12, footage 0.08 | after: accident, collision, crashe, vihar, car, train
+     general: looks at probe 0.33, pawar 0.12, ajit 0.10, admit 0.10 | after: accident, collision, flight, crashe, explosion, fatal
+  chip: before: maker, computer, tech, software, technology, market
+     sport: looks at jet 0.34, wasp 0.18, word 0.16, guide 0.15 | after: maker, computer, software, tech, apple, pc
+     business: looks at weigh 0.27, trump 0.17, veto 0.16, market 0.14 | after: maker, pc, price, tech, computer, consumer
+     business: looks at domestic 0.25, ecosystem 0.19, expanding 0.16, step 0.11 | after: manufacturing, technology, computer, market, software, tech
+     general: looks at ai 0.24, curb 0.24, agreement 0.14, tension 0.11 | after: maker, computer, software, tech, market, apple
+     general: looks at curb 0.30, export 0.17, restriction 0.14, bodie 0.12 | after: market, consumer, manufacturing, price, maker, tech
+  house: before: office, senate, room, building, home, congress
+     sport: looks at palmer 0.26, robbed 0.21, cole 0.18, chelsea 0.14 | after: hall, home, hill, room, apartment, hotel
+     sport: looks at democrat 0.30, 12 0.23, group 0.13, expressed 0.11 | after: senate, office, senator, democratic, partie, white
+     film: looks at offer 0.36, guy 0.24, film 0.16, kick 0.09 | after: room, office, home, door, little, senate
+     film: looks at companie 0.34, u.k 0.13, paperwork 0.11, business 0.10 | after: office, senate, congress, building, federal, administration
+     business: looks at repair 0.26, stop 0.18, 50,000 0.15, paying 0.10 | after: office, room, building, home, apartment, door
+     business: looks at buy 0.29, delhi-ncr 0.29, planning 0.17, home 0.10 | after: office, room, apartment, building, hotel, private
+     general: looks at open 0.26, school 0.15, resolve 0.14, monthly 0.13 | after: office, room, senate, door, building, floor
+     general: looks at randhawa 0.35, manage 0.13, guru 0.13, firing 0.09 | after: room, office, apartment, floor, door, home
+79 s

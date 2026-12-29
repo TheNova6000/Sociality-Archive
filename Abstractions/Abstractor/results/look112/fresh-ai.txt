@@ -1,0 +1,6 @@
+fresh and Claude, 41 to 85: same 42 of 44, different at [76, 83]
+all: 84 judged, known 55; system same 58%, always the more frequent 65%; 'known' right 20 of 20, found 20 of 55; order right 91% (84% to 96%); half alone 63%
+1-40: 40 judged, known 26; system same 62%, always the more frequent 65%; 'known' right 11 of 11, found 11 of 26; order right 88% (76% to 97%); half alone 65%
+41-85: 44 judged, known 29; system same 55%, always the more frequent 66%; 'known' right 9 of 9, found 9 of 29; order right 93% (85% to 99%); half alone 61%
+line from 1-40, tried on 41-85: line 0.33, there 86% (always the same 66%)
+line from 41-85, tried on 1-40: line 0.29, there 80% (always the same 65%)

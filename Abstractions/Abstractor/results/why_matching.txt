@@ -1,0 +1,15 @@
+true pairs 645 strangers 382924
+AVERAGE  true pairs: median 0.42 | strangers: top 1 in 1,000 0.57 | an article is nearest to its own event: 50% | true pairs above the same number of strangers: 30%
+EXACT    true pairs: median 0.27 | strangers: top 1 in 1,000 0.22 | an article is nearest to its own event: 82% | true pairs above the same number of strangers: 75%
+MATCH    true pairs: median 0.30 | strangers: top 1 in 1,000 0.25 | an article is nearest to its own event: 83% | true pairs above the same number of strangers: 75%
+MATCHP   true pairs: median 0.31 | strangers: top 1 in 1,000 0.26 | an article is nearest to its own event: 83% | true pairs above the same number of strangers: 75%
+LETTERS  true pairs: median 0.28 | strangers: top 1 in 1,000 0.23 | an article is nearest to its own event: 83% | true pairs above the same number of strangers: 74%
+true pairs seen by MATCHP and AVERAGE: both 188, only MATCHP 293, only AVERAGE 7, neither 157
+true pairs seen by MATCHP and LETTERS: both 432, only MATCHP 49, only LETTERS 46, neither 118
+true pairs seen by MATCHP and EXACT: both 462, only MATCHP 19, only EXACT 22, neither 142
+made-up articles of n words, 4 of them shared; words are random directions with a common part, as in real vectors
+   5 words: averaging same event 0.86 stranger 0.31 | matching same event 0.80 stranger 0.00 | how far apart, in spreads: averaging 10.5, matching 800.0
+  10 words: averaging same event 0.68 stranger 0.47 | matching same event 0.40 stranger 0.00 | how far apart, in spreads: averaging 3.4, matching 400.0
+  20 words: averaging same event 0.71 stranger 0.64 | matching same event 0.20 stranger 0.00 | how far apart, in spreads: averaging 1.5, matching 200.0
+  40 words: averaging same event 0.80 stranger 0.78 | matching same event 0.10 stranger 0.00 | how far apart, in spreads: averaging 0.7, matching 100.0
+  80 words: averaging same event 0.88 stranger 0.88 | matching same event 0.05 stranger 0.00 | how far apart, in spreads: averaging 0.4, matching 49.5

@@ -1,0 +1,31 @@
+EVENTS, three sets; 95% intervals against JUDGE
+  LADDER  P 0.709 R 0.730 F1 0.720 | +0.021 (-0.015 to +0.055) better on 2 | error 1029 (337 252 441) | old 0.731 (best 0.750) mid 0.787 (best 0.809) fresh 0.668 (best 0.701)
+  SUM     P 0.699 R 0.741 F1 0.719 | +0.020 (-0.008 to +0.050) better on 3 | error 1101 (375 247 480) | old 0.720 (best 0.756, strength 0.5) mid 0.821 (best 0.821, strength 0.25) fresh 0.661 (best 0.686, strength 0.25)
+  KIND    P 0.721 R 0.690 F1 0.705 | +0.006 (-0.022 to +0.034) better on 2 | error 1115 (364 260 491) | old 0.714 (best 0.758, strength 1) mid 0.777 (best 0.813, strength 1.5) fresh 0.656 (best 0.699, strength 0.75)
+  UP      P 0.708 R 0.701 F1 0.705 | +0.006 (-0.006 to +0.031) better on 2 | error 1153 (379 255 519) | old 0.710 (best 0.766, strength 0.5) mid 0.809 (best 0.809, strength 0.75) fresh 0.634 (best 0.677, strength 0)
+  JUDGE   P 0.691 R 0.707 F1 0.699 | +0.000 (+0.000 to +0.000) better on 0 | error 1159 (376 264 519) | old 0.703 (best 0.766, strength 0) mid 0.794 (best 0.796, strength 0) fresh 0.634 (best 0.677, strength 0)
+  BOTH    P 0.711 R 0.685 F1 0.698 | -0.001 (-0.030 to +0.026) better on 2 | error 1110 (365 255 490) | old 0.710 (best 0.759, strength 1) mid 0.771 (best 0.821, strength 1) fresh 0.642 (best 0.692, strength 0.75)
+  DROP    P 0.687 R 0.701 F1 0.694 | -0.005 (-0.064 to +0.028) better on 2 | error 1102 (369 248 484) | old 0.704 (best 0.763, strength 1.5) mid 0.749 (best 0.814, strength 1.5) fresh 0.646 (best 0.668, strength 1)
+  CURVE   P 0.681 R 0.705 F1 0.693 | -0.006 (-0.035 to +0.025) better on 2 | error 1121 (374 249 497) | old 0.673 (best 0.762, strength 1.5) mid 0.794 (best 0.797, strength 1) fresh 0.648 (best 0.663, strength 0.75)
+  FORCED  P 0.666 R 0.691 F1 0.678 | -0.021 (-0.069 to +0.024) better on 0 | error 981 (318 238 425) | old 0.697 (best 0.739) mid 0.738 (best 0.800) fresh 0.632 (best 0.700)
+DECIDING: BOTH minus JUDGE NOT PASSED
+  BOTH minus FORCED +0.019 (-0.018 to +0.061), described
+  BOTH minus CURVE +0.005 (-0.026 to +0.036), described
+  BOTH minus LADDER -0.022 (-0.060 to +0.018), described
+  KIND minus BOTH +0.008 (-0.003 to +0.023), described
+  DROP minus LADDER -0.026 (-0.086 to +0.018), described
+SHUFFLED hints (the curve stays), 20 copies: F1 0.703, error 1136; copies as good as BOTH: F1 60%, error 0%
+kept by DROP: {'old': ['phrase', 'window', 'descent', 'slow', 'curve'], 'mid': ['ladder', 'phrase', 'descent', 'curve'], 'fresh': ['phrase', 'window', 'descent', 'slow']}
+log-lifts, lowest to highest class, learned for the test on fresh:
+  ladder       [-1.97, -1.54, -0.46, 0.19, 0.1, 0.11, 0.13]
+  magnets      [-0.05, 0.03, 0.0]
+  phrase       [0.07, -0.38, -0.01, 0.01, 0.05]
+  combination  [-1.06, -0.51, 0.0, 0.08, 0.0]
+  match        [-0.39, -0.31, -0.09, -0.13, 0.26, 0.07, -0.02]
+  window       [-0.29, -0.26, 0.21, 0.29, 0.02, -0.01, -0.01]
+  sentence     [-0.03, 0.0, 0.03, 0.17, -0.07, 0.01]
+  zoom         [-0.51, 0.04, 0.09, 0.0]
+  walker       [-1.63, -1.48, -0.51, -0.04, 0.21, 0.11, 0.04]
+  descent      [-1.16, 0.03, 0.63, 0.24, 0.02]
+  slow         [-1.56, -0.01, -0.4, -0.07, 0.4, 0.21, -0.02]
+  curve        [-1.56, -0.01, -0.52, -0.09, 0.29, 0.23, -0.01]

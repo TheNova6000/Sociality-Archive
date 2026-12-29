@@ -1,0 +1,29 @@
+labels strict: 420 events, 276 true pairs
+  LIVE    P 0.680 R 0.301 F1 0.417 (0.31 to 0.53) B-Cubed 0.889 groups 476
+  FROZEN  P 0.652 R 0.583 F1 0.616 (0.48 to 0.75) B-Cubed 0.904 groups 416
+  TEXT    P 0.712 R 0.565 F1 0.630 (0.51 to 0.75) B-Cubed 0.915 groups 430
+  012     P 0.825 R 0.428 F1 0.563 (0.42 to 0.71) B-Cubed 0.914 groups 466
+    FROZEN - LIVE: +0.199 (+0.110 to +0.280)
+    TEXT - LIVE: +0.213 (+0.139 to +0.285)
+    012 - LIVE: +0.146 (+0.065 to +0.231)
+    TEXT - FROZEN: +0.015 (-0.049 to +0.080)
+labels wide: 416 events, 350 true pairs
+  LIVE    P 0.680 R 0.237 F1 0.352 (0.25 to 0.52) B-Cubed 0.883 groups 476
+  FROZEN  P 0.672 R 0.474 F1 0.556 (0.44 to 0.71) B-Cubed 0.899 groups 416
+  TEXT    P 0.735 R 0.460 F1 0.566 (0.46 to 0.72) B-Cubed 0.910 groups 430
+  012     P 0.853 R 0.349 F1 0.495 (0.36 to 0.68) B-Cubed 0.909 groups 466
+    FROZEN - LIVE: +0.204 (+0.117 to +0.269)
+    TEXT - LIVE: +0.214 (+0.142 to +0.275)
+    012 - LIVE: +0.143 (+0.071 to +0.223)
+    TEXT - FROZEN: +0.010 (-0.049 to +0.074)
+labels first: 423 events, 267 true pairs
+  LIVE    P 0.664 R 0.303 F1 0.416 (0.31 to 0.53) B-Cubed 0.889 groups 476
+  FROZEN  P 0.640 R 0.592 F1 0.615 (0.46 to 0.75) B-Cubed 0.903 groups 416
+  TEXT    P 0.703 R 0.577 F1 0.634 (0.51 to 0.76) B-Cubed 0.915 groups 430
+  012     P 0.818 R 0.438 F1 0.571 (0.43 to 0.72) B-Cubed 0.916 groups 466
+    FROZEN - LIVE: +0.198 (+0.111 to +0.279)
+    TEXT - LIVE: +0.217 (+0.143 to +0.286)
+    012 - LIVE: +0.154 (+0.069 to +0.233)
+    TEXT - FROZEN: +0.019 (-0.045 to +0.085)
+
+articles with text 563 | FROZEN AGAINST THE LIVE APP: BETTER | same sign with the wide labels: True | precision of .80 for readers: NOT met (0.65)

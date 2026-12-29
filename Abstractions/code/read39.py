@@ -1,0 +1,10 @@
+"""Reader of EX39, marks R1 to R3 of card C90. Written before the result."""
+import json, numpy as np
+R = json.load(open('results/ex39/kaggle-ex39.json')); S = lambda w, n=None: [r for r in R if r['what'] == w and (n is None or r['name'] == n)]; g = np.random.default_rng(1); f = lambda x: ', '.join(f'{v:.2f}' for v in x)
+print('| Step | climbed once | anew | fit once | fit anew | pieces once | anew |\n|---|---|---|---|---|---|---|'); D = {}
+for w in ('numbers', 'words'):
+    for s in range(1, 5): q = S(w, s); m = lambda v, k: np.mean([r[v][k] for r in q], 0); c = lambda v: sum(min(r[v]['fit']) >= .9 for r in q); print(f"| {w} {s} | {c('once')} | {c('anew')} of {len(q)} | {f(m('once', 'fit'))} | {f(m('anew', 'fit'))} | {m('once', 'pieces'):.0%} | {m('anew', 'pieces'):.0%} |"); d = np.array([r['anew']['fit'][-1] - r['once']['fit'][-1] for r in q]); D[w, s] = (d.mean(), *np.quantile(d[g.integers(0, len(d), (4000, len(d)))].mean(1), [.025, .975]))
+print('\nsmallest groups, anew minus once:', {f'{a} {b}': '%+.3f (%+.3f to %+.3f)' % v for (a, b), v in D.items() if b > 1}); e = {w: tuple(sum(r[v]['groups'] > 0 for r in S(w, 0)) for v in ('once', 'anew')) for w in ('numbers', 'words')}; k = {n: tuple(sum(r[v]['groups'] > 0 for r in S('nothing', n)) for v in ('once', 'anew')) for n in dict.fromkeys(r['name'] for r in S('nothing'))}; print('invented, once and anew: empty', e, '| five kinds of 20', k)
+print('\n| Kind | fit once | anew | pieces once | anew | finest once | anew | Rand once | anew |\n|---|---|---|---|---|---|---|---|---|'); ok = []
+for r in S('kind'): a, b = r['once'], r['anew']; ok.append(b['fit'][-1] >= a['fit'][-1] - .02 and b['pieces'] <= a['pieces'] + .10); print(f"| {r['name']} | {f(a['fit'])} | {f(b['fit'])} | {a['pieces']:.0%} | {b['pieces']:.0%} | {a['finest']} | {b['finest']} | {a['rand']:.2f} | {b['rand']:.2f} | {'ok' if ok[-1] else 'WORSE'}")
+M = dict(R1=D['words', 3][1] > 0 and D['numbers', 3][1] > 0, R2=max(v[1] for v in e.values()) <= 4 and sum(v[1] for v in k.values()) <= 10, R3=sum(ok) >= 4); print('\n', {a: 'passed' if b else 'NOT PASSED' for a, b in M.items()})

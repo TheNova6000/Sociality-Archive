@@ -1,0 +1,9 @@
+EX30, clean: 1323 articles, 1088 events, 683 true pairs; AI labels
+  LIVE    P 0.851 R 0.369 F1 0.515 (0.39 to 0.70) | without the largest event P 0.823 R 0.501 F1 0.623 (0.50 to 0.72) | B-cubed 0.940 | groups 1172
+  RECIPE  P 0.654 R 0.501 F1 0.567 (0.47 to 0.70) | without the largest event P 0.604 R 0.678 F1 0.639 (0.55 to 0.72) | B-cubed 0.924 | groups 1026
+  EQUAL   P 0.699 R 0.709 F1 0.704 (0.61 to 0.76) | without the largest event P 0.601 R 0.767 F1 0.674 (0.58 to 0.76) | B-cubed 0.934 | groups 1001
+  LEAD    P 0.689 R 0.663 F1 0.676 (0.61 to 0.77) | without the largest event P 0.622 R 0.808 F1 0.703 (0.62 to 0.78) | B-cubed 0.938 | groups 1008
+CLAIM 1   EQUAL minus RECIPE: all +0.137 (-0.028 to +0.266); without the largest event +0.035 (-0.049 to +0.118) -> NOT PASSED
+CLAIM 2   EQUAL minus LIVE: all +0.189 (-0.029 to +0.351); without the largest event +0.051 (-0.059 to +0.174) -> NOT PASSED
+described RECIPE minus LIVE: all +0.052 (-0.045 to +0.103); without the largest event +0.016 (-0.056 to +0.090) 
+described EQUAL minus LEAD: all +0.028 (-0.070 to +0.092); without the largest event -0.029 (-0.083 to +0.009) 

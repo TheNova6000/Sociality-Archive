@@ -1,0 +1,8 @@
+4 methods against ONE; interval 98.8%
+  PROFILE       P 0.650 R 0.645 F1 0.647 | +0.003 (-0.062 to +0.064) better on 2 | old 0.664 (cut 0.26, best 0.705) mid 0.657 (cut 0.24, best 0.673) fresh 0.629 (cut 0.22, best 0.647)
+  ONE           P 0.646 R 0.643 F1 0.645 | +0.000 (+0.000 to +0.000) better on 0 | old 0.651 (cut 0.24, best 0.687) mid 0.664 (cut 0.26, best 0.671) fresh 0.628 (cut 0.26, best 0.641)
+  LETTERS       P 0.661 R 0.625 F1 0.642 | -0.003 (-0.062 to +0.055) better on 1 | old 0.683 (cut 0.24, best 0.683) mid 0.627 (cut 0.24, best 0.627) fresh 0.616 (cut 0.24, best 0.626)
+  RULE1         P 0.704 R 0.588 F1 0.641 | -0.004 (-0.053 to +0.048) better on 1 | old 0.688 (cut 0.28, best 0.710) mid 0.639 (cut 0.3, best 0.667) fresh 0.599 (cut 0.3, best 0.610)
+  SPREAD        P 0.623 R 0.603 F1 0.613 | -0.032 (-0.082 to +0.014) better on 0 | old 0.631 (cut 0.16, best 0.680) mid 0.602 (cut 0.2, best 0.622) fresh 0.601 (cut 0.2, best 0.639)
+
+PASSED, candidates for the next clean test: none

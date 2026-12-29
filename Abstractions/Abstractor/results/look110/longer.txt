@@ -1,0 +1,4 @@
+headline and excerpt       right 0.834 (0.805 to 0.862), 1716 examples; no fading with distance
+and 30 words of the body   right 0.848 (0.821 to 0.875), 1716 examples; no fading with distance
+difference +0.014 (-0.006 to +0.036)
+2 s

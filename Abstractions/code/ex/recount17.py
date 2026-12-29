@@ -1,0 +1,25 @@
+"""EX17 against its threshold, written before any result.   recount17.py <ex15-table.npz> <ex16-table.npz> <ex17.json> [the other blocks of the small test]
+old = the judge as it was, new = with repeatability and weighted silhouette, blank = with the same columns shuffled (small test only). Every choice is looked up again in the tables.
+A verdict only for one finished run at scale 1 with all 15 kinds, 150 sets each. A small test can stop the full run (new wholly below blank), never pass."""
+import json, sys, numpy as np
+T = {}; Js = [json.load(open(f)) for f in sys.argv[3:]]; R = [r for J in Js for r in J['records']]; full = len(Js) == 1 and Js[0]['scale'] >= 1; H = ['old', 'new'] + ([] if full else ['blank'])
+for f in sys.argv[1:3]:
+    Z = np.load(f); Z = {k: Z[k] for k in ('rows', 'sets', 'names', 'ar')}; at = np.r_[0, np.cumsum(Z['rows'])]
+    for i, s in enumerate(Z['sets']): p, n, no = s.split('|')[:3]; T[p, n, int(no)] = dict(zip(Z['names'][at[i]:at[i + 1]].tolist(), Z['ar'][at[i]:at[i + 1]].tolist()))
+bad = sum(any(abs(T[r['part'], r['name'], r['i']][r[h + '_chosen']] - r[h]) > 1e-4 for h in H) or abs(max(T[r['part'], r['name'], r['i']].values()) - r['best']) > 1e-4 for r in R)
+m = lambda v, h: float(np.mean([r[h] for r in v]))
+def ci(v, a='new', b='old'): d = np.array([r[a] - r[b] for r in v]); q = d[np.random.default_rng(0).integers(0, len(d), (4000, len(d)))].mean(1); return d.mean(), *np.quantile(q, [.025, .975])
+say = lambda c: '%+.3f (%+.3f to %+.3f)' % c
+def line(t, v): print(f"{t:12s} {len(v):4d}", *(f'{h} {m(v, h):.3f}' for h in H), 'new-old', say(ci(v)), *([] if full else ['new-blank', say(ci(v, 'new', 'blank'))]), f"HDBSCAN {m(v, 'hdb'):.3f} best {m(v, 'best'):.3f} | solved {sum(r['old'] >= .95 for r in v)} -> {sum(r['new'] >= .95 for r in v)}")
+L = [r for r in R if r['how'] == 'left out']; fam = list(dict.fromkeys(r['name'] for r in L)); [line(f, [r for r in L if r['name'] == f]) for f in fam]
+for t, v in (('P2 thin', [r for r in L if r['name'] in ('rings', 'curves')]), ('P3 round', [r for r in L if r['name'] in ('gauss', 'many', 'dense', 'tails')]), ('SHAPES', [r for r in L if r['kind'] == 'shape']), ('TABLES', [r for r in L if r['kind'] == 'table']), ('ALL', L), ('32 sets', [r for r in R if r['part'] == 'B']), ('9 real sets', [r for r in R if r['part'] == 'R']), ('empty', [r for r in R if r['part'] == 'E']), ('new shapes', [r for r in R if r['how'] == 'other' and r['part'] == 'T'])):
+    if v: line(t, v)
+print('P5, sets of the 32 solved now and not before:', [r['name'] for r in R if r['part'] == 'B' and r['new'] >= .95 > r['old']], 'lost:', [r['name'] for r in R if r['part'] == 'B' and r['old'] >= .95 > r['new']])
+KINDS = sorted({k[1] for k in T if k[0] == 'T'} - {'frames', 'solid'}); m0 = 150 if full else 30; want = lambda J: sorted((f, i) for f in KINDS for i in range(J['block'] * m0 if not full else 0, (J['block'] + 1) * m0 if not full else 150)); have = lambda J: sorted((r['name'], r['i']) for r in J['records'] if r['how'] == 'left out'); u, z = np.sum([J['changed'] for J in Js], 0); w = sum(J['wobble'] for J in Js); lost = [e for J in Js for e in J['errors']]
+why = [t for t, q in (('not finished', not all(J['finished'] for J in Js)), ('not exactly the planned sets of the 15 kinds', len(KINDS) != 15 or any(have(J) != want(J) for J in Js)), ('settings are not the planned ones', any(J['practise'] or J['two'] or not full and J['scale'] != .2 for J in Js)), ('blocks 0 and 1 are both needed, once each', not full and sorted(J['block'] for J in Js) != [0, 1]), ('choices differ from the tables', bad), ('answers changed', u > .02 * z), ('too many spectral answers changed', w > .02 * z)) if q]
+print(f'choices {len(R)} different {bad} | answers changed when made again {u} of {z}, spectral {w} (known to differ between computers) | errors inside the 15 kinds {sum(e["part"] == "T" and e["name"] in KINDS for e in lost)}, of {len(lost)} | tables practised on', *(J['practise'] for J in Js), '| base', *('two steps' if J['two'] else 'one forest' for J in Js))
+print('most used', *([(n, round(v, 3)) for v, n in J['important'][:12]] for J in Js))
+d = np.array([ci([r for r in L if r['name'] == f])[0] for f in fam]); print('ALL, drawing whole kinds instead of sets:', say((d.mean(), *np.quantile(d[np.random.default_rng(0).integers(0, len(d), (4000, len(d)))].mean(1), [.025, .975]))), '(shown beside the threshold, not part of it)')
+if why: print('\nNOT VALID, no verdict:', '; '.join(why))
+elif not full: c = ci(L, 'new', 'blank'); print('\nSMALL TEST, new against blank', say(c), '->', 'STOP: the measures mislead, look for the cause' if c[2] < 0 else 'go on to the full run', '(never a pass)')
+else: c = ci(L); q = min(fam, key=lambda f: ci([r for r in L if r['name'] == f])[0]); v = ci([r for r in L if r['name'] == q])[0]; ok = [c[0] >= .02, c[1] > 0, v >= -.03]; print('\nTHRESHOLD: left out +.02', ok[0], '| interval above 0', ok[1], f'| no kind more than .03 lower ({q} {v:+.3f})', ok[2], '->', 'PASSED' if all(ok) else 'NOT PASSED')

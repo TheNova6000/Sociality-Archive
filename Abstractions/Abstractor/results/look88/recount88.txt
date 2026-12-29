@@ -1,0 +1,13 @@
+Gun Violence Corpus, 348 true pairs, 148 two or more days apart; best cut seen with the labels
+  title and 32 words  e48    cut 0.08 P 0.730 R 0.638 F1 0.681 late found  37 | at .24 F1 0.499
+  title and 32 words  power  cut 0.12 P 0.873 R 0.690 F1 0.770 late found  64 | at .24 F1 0.596
+  title and 32 words  none   cut 0.28 P 0.662 R 0.569 F1 0.612 late found  72 | at .24 F1 0.565
+  whole body          e48    cut 0.18 P 0.916 R 0.566 F1 0.700 late found  10 | at .24 F1 0.654
+  whole body          power  cut 0.18 P 0.967 R 0.756 F1 0.848 late found  67 | at .24 F1 0.726
+  whole body          none   cut 0.28 P 0.900 R 0.876 F1 0.888 late found 120 | at .24 F1 0.802
+our three sets: 15 true pairs over 24 hours apart
+  LETTERS   found   4 of them, joined  16 such pairs; wrong joins in all 207
+  SLOW      found   7 of them, joined  27 such pairs; wrong joins in all 191
+  CONCEPTS  found  10 of them, joined  31 such pairs; wrong joins in all 310
+  SUPPORT   found   4 of them, joined  12 such pairs; wrong joins in all 365
+  MEMORY    found  10 of them, joined  28 such pairs; wrong joins in all 239

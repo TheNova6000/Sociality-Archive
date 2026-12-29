@@ -1,0 +1,14 @@
+== old: 555 articles, 427 events, 211 true pairs
+  rung 1: 555 items, 1 real groups, articles in them 2, sizes [2], wrong alarms on shuffled news 0.05 | pairs that are one event 0/1
+  rung 2: 554 items, 0 real groups, articles in them 0, sizes [], wrong alarms on shuffled news 0.05 | pairs that are one event 0/0
+  inside rung 1: 0 real groups | lowest groups 1: precision 0.000 recall 0.000
+== mid: 379 articles, 290 events, 158 true pairs
+  rung 1: 379 items, 0 real groups, articles in them 0, sizes [], wrong alarms on shuffled news 0.05 | pairs that are one event 0/0
+  inside rung 1: 0 real groups | lowest groups 0: precision 0.000 recall 0.000
+== fresh: 563 articles, 420 events, 276 true pairs
+  rung 1: 563 items, 8 real groups, articles in them 51, sizes [25, 10, 5, 3, 2, 2, 2, 2], wrong alarms on shuffled news 0.06 | pairs that are one event 53/362
+  rung 2: 520 items, 0 real groups, articles in them 0, sizes [], wrong alarms on shuffled news 0.09 | pairs that are one event 0/0
+  inside rung 1: 0 real groups | lowest groups 8: precision 0.146 recall 0.192
+all three: lowest groups precision 0.146 recall 0.082
+CHECK shuffled news shows a rung in 6.0% of copies: fine
+L1 NOT PASSED | L2 NOT PASSED | L3 needs the blind reading

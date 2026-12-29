@@ -1,0 +1,8 @@
+4 methods against LETTERS; interval 98.8%
+  MIXI          P 0.646 R 0.642 F1 0.644 | +0.002 (-0.040 to +0.041) better on 2 | old 0.649 (cut 0.2, best 0.656) mid 0.648 (cut 0.2, best 0.648) fresh 0.637 (cut 0.2, best 0.637)
+  LETTERS       P 0.661 R 0.625 F1 0.642 | +0.000 (+0.000 to +0.000) better on 0 | old 0.683 (cut 0.24, best 0.683) mid 0.627 (cut 0.24, best 0.627) fresh 0.616 (cut 0.24, best 0.626)
+  MIXC          P 0.646 R 0.634 F1 0.640 | -0.002 (-0.045 to +0.038) better on 2 | old 0.649 (cut 0.2, best 0.656) mid 0.639 (cut 0.2, best 0.639) fresh 0.633 (cut 0.2, best 0.635)
+  INFO          P 0.552 R 0.647 F1 0.595 | -0.047 (-0.109 to +0.010) better on 0 | old 0.578 (cut 0.16, best 0.607) mid 0.612 (cut 0.16, best 0.612) fresh 0.601 (cut 0.16, best 0.603)
+  CONCEPTS      P 0.560 R 0.612 F1 0.585 | -0.057 (-0.116 to -0.002) better on 0 | old 0.571 (cut 0.16, best 0.580) mid 0.605 (cut 0.16, best 0.605) fresh 0.587 (cut 0.16, best 0.594)
+
+PASSED, candidates for the next clean test: none

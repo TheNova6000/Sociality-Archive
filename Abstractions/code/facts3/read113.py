@@ -1,0 +1,12 @@
+"""Reader of look113: marks M1 to M3 of card C83. Written before the reader's answers.   read113.py <letters 1> <letters 2> <letters 3>"""
+import json, sys, numpy as np
+U = json.load(open('results/look113/units.json', encoding='utf8')); R = json.load(open('results/look113/kaggle-look113.json')); g = np.random.default_rng(1); NAME = ('Hasina', 'Ukraine', 'fog'); rows = []; order = []
+auc = lambda v, k: np.mean((v[k][:, None] > v[~k]) + .5 * (v[k][:, None] == v[~k])); told = lambda x: x in 'kc'
+for e, a in enumerate(sys.argv[1:4]):
+    n = min(60, len(U[e])); assert len(a) == n and set(a) <= set('kcnx'), (e, len(a), n); I = np.array([i for i in range(n) if a[i] != 'x']); r = R[e]; k = np.array([told(a[i]) for i in I]); s = np.array([told(r['answer'][i]) for i in I]); v = np.array(r['said'])[I]; q = auc(v, k); order.append(q); rows += [(e, i, a[i], r['answer'][i], r['said'][i], r['plain'][i]) for i in I]
+    print(f"{NAME[e]}: {len(I)} judged, told before {k.sum()}; same {np.mean(k == s):.0%}, always the more frequent {max(k.mean(), 1 - k.mean()):.0%}; order {q:.0%}, plain words {auc(np.array(r['plain'])[I], k):.0%}, place alone {auc(I.astype(float), k):.0%}; 'told' right {(k & s).sum()} of {s.sum()}, found {(k & s).sum()} of {k.sum()}")
+k = np.array([told(x[2]) for x in rows]); s = np.array([told(x[3]) for x in rows]); same = k == s; B = same[g.integers(0, len(k), (4000, len(k)))].mean(1); base = max(k.mean(), 1 - k.mean()); C = [x for x in rows if x[2] == 'c']; D = [x for x in rows if x[3] == 'c']; hit = sum(x[3] == 'c' for x in C)
+print(f"\nALL: same {same.sum()} of {len(k)} = {same.mean():.0%} ({np.quantile(B, .025):.0%} to {np.quantile(B, .975):.0%}); always the more frequent {base:.0%}; half as line {np.mean((np.array([x[4] for x in rows]) >= .5) == k):.0%}")
+print('M1', 'passed' if same.mean() >= .75 and same.mean() >= base + .10 else 'NOT PASSED', '| M2', 'passed' if min(order) >= .80 else 'NOT PASSED', f"| M3 {hit} of {len(C)} found, {hit} of {len(D)} right:", 'not judged' if len(C) < 8 else 'passed' if hit >= len(C) / 2 and hit >= len(D) / 2 else 'NOT PASSED')
+print('\nchanged:'); [print(f"  {NAME[x[0]]} {x[1] + 1} reader {x[2]}, system {x[3]} {x[4]:.2f}: {U[x[0]][x[1]]['text'][:95]} || {R[x[0]]['match'][x[1]] + 1}: {U[x[0]][R[x[0]]['match'][x[1]]]['text'][:70]}") for x in rows if 'c' in x[2:4]]
+print('\nother disagreements:'); [print(f"  {NAME[x[0]]} {x[1] + 1} reader {x[2]}, system {x[3]} {x[4]:.2f}: {U[x[0]][x[1]]['text'][:95]}") for x in rows if told(x[2]) != told(x[3])]

@@ -1,0 +1,13 @@
+"""Reads EX30 once, by the bar of docs/experiment-log-ex.md.   recount30.py [folder]"""
+import json, sys, numpy as np
+from pathlib import Path
+D = Path(sys.argv[1]) if len(sys.argv) > 1 else Path('results/ex30'); J = json.load(open(D / 'kaggle-ex30.json')); lab = D / 'labels.json'; lab = lab if lab.exists() else Path('results/news-clean3/labels.json'); od = D / 'order.json'; od = od if od.exists() else Path('results/news-clean3/order.json'); by = {r['url']: r['event'] for r in json.load(open(lab))}; y = np.unique([by[u] for u in json.load(open(od))], return_inverse=True)[1]; c2 = lambda n: n * (n - 1) / 2; true = int(c2(np.bincount(y)).sum())
+if len(sys.argv) < 2 and (J['scale'] < 1 or J['n'] != len(y) or not 675 <= true <= 683): raise SystemExit('NOT VALID, no score shown')
+def table(p): p = np.unique(p, return_inverse=True)[1]; m = np.zeros((y.max() + 1, p.max() + 1)); np.add.at(m, (y, p), 1); return c2(m).sum(1), np.triu(m @ m.T, 1), c2(np.bincount(y)), m
+def score(t, w): r = w @ t[0]; return np.array([r, r + w @ t[1] @ w, w @ t[2]])
+f = lambda c: 2 * c[0] / max(c[1] + c[2], 1e-9); G = {a: table(np.array(g)) for a, g in J['groups'].items()}; one = np.ones(y.max() + 1); big = one.copy(); big[np.bincount(y).argmax()] = 0; g = np.random.default_rng(30); W = [np.bincount(g.integers(0, len(one), len(one)), minlength=len(one)).astype(float) for _ in range(2000)]; V = {k: {a: np.array([f(score(t, w * m)) for w in W]) for a, t in G.items()} for k, m in (('all', one), ('without the largest event', big))}
+def b3(m): n = m.sum(); a, b = (m ** 2 / m.sum(0)).sum() / n, (m ** 2 / m.sum(1, keepdims=True)).sum() / n; return 2 * a * b / (a + b)
+print(f'EX30, clean: {len(y)} articles, {y.max() + 1} events, {true} true pairs; AI labels')
+for a, t in G.items(): c, d = score(t, one), score(t, big); print('  %-7s P %.3f R %.3f F1 %.3f (%.2f to %.2f) | without the largest event P %.3f R %.3f F1 %.3f (%.2f to %.2f) | B-cubed %.3f | groups %d' % (a, c[0] / c[1], c[0] / c[2], f(c), *np.quantile(V['all'][a], [.025, .975]), d[0] / d[1], d[0] / d[2], f(d), *np.quantile(V['without the largest event'][a], [.025, .975]), b3(t[3]), len(set(J['groups'][a]))))
+for n, a, b in (('CLAIM 1', 'EQUAL', 'RECIPE'), ('CLAIM 2', 'EQUAL', 'LIVE'), ('described', 'RECIPE', 'LIVE'), ('described', 'EQUAL', 'LEAD')):
+    r = [(f(score(G[a], m)) - f(score(G[b], m)), *np.quantile(V[k][a] - V[k][b], [.0125, .9875])) for k, m in (('all', one), ('without the largest event', big))]; print('%-9s %s minus %s: all %+.3f (%+.3f to %+.3f); without the largest event %+.3f (%+.3f to %+.3f)' % (n, a, b, *r[0], *r[1]), ('-> PASSED' if min(r[0][1], r[1][1]) > 0 else '-> NOT PASSED') if n != 'described' else '')

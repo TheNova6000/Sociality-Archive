@@ -1,0 +1,49 @@
+LIVE recall {'2': '0.49 of 87 pairs', '3-5': '0.40 of 169 pairs', '6+': '0.62 of 151 pairs', 'match': '0.17 of 276 pairs'} | pieces of the match [10, 2, 2, 2, 1, 1, 1, 1]
+RECIPE recall {'2': '0.80 of 87 pairs', '3-5': '0.62 of 169 pairs', '6+': '0.68 of 151 pairs', 'match': '0.24 of 276 pairs'} | pieces of the match [9, 8, 2, 2, 1, 1, 1]
+EQUAL recall {'2': '0.91 of 87 pairs', '3-5': '0.83 of 169 pairs', '6+': '0.62 of 151 pairs', 'match': '0.62 of 276 pairs'} | pieces of the match [19, 2, 1, 1, 1]
+LEAD recall {'2': '0.90 of 87 pairs', '3-5': '0.86 of 169 pairs', '6+': '0.70 of 151 pairs', 'match': '0.45 of 276 pairs'} | pieces of the match [16, 3, 2, 1, 1, 1]
+EQUAL: wrong pairs 208 in 95 groups
+  15 | [4] Akhilesh Yadav's cryptic reply to Rahul Gandhi's traitor remar / [1] Rahul Gandhi vs Akhilesh Yadav On 'Gaddar': Why Congress-Samaj / [1] Gaddar Remark: Priyanka's Diplomacy vs. Rahul's Defiance: Two  / [1] 'Gaddar' row: Rahul digs in, Akhilesh voices unease, Modi take
+  14 | [4] BJP MLA mocks Raj Thackeray's poll defeats, MNS workers attack / [2] BJP-MNS row escalates: Mumbai Mayor sends 'joker' mask to Raj  / [1] 'Just As Balasaheb Is Revered, So Is Bhagwat': Mumbai Mayor Ri
+  14 | [2] Ukraine: The Christmas truce takes effect after days of intens / [1] France's presidential election: Shorter campaigns "favour bett / [1] How to navigate hot-button debates during the Christmas holida / [1] Ukraine: Is there any chance of an extension to the ceasefire? / [1] Christmas: What do Ukrainians and Russians think about the tru
+  12 | [3] Hasina may reach Kolkata on Dec 26, attempt return to Banglade / [1] Tensions rise as Sheikh Hasina plans return to Dhaka on Dec 26 / [1] Bangladesh Halts Cargo Trains From India Ahead Of Sheikh Hasin / [1] Will she, won't she? Sheikh Hasina's spokesperson counters Awa
+  11 | [3] Anupam Kher targets Rahul Gandhi after Youth Congress defaces  / [2] Mumbai: 3-4 Congress Workers Arrested For Spray-Painting 'Gadd / [1] 4 Congress Workers Get Bail After Anupam Kher's Office Defaced
+  10 | [1] Quiz | Easy like Sunday morning - Don't look back in anger / [1] Udhayanidhi will destroy the DMK: Aadhav Arjuna / [1] TN will turn into a desert if Mekedatu dam is built: Premallat / [1] TVK, other parties will move privilege motion against Udhayani / [1] Akhilesh Yadav says BJP is 'biggest crisis', needs to be defea
+  9 | [4] Lok Sabha Approves 3 GST Amendment Bills To Scrap Arrest Power / [1] FM says Centre told GST officers in October not to arrest taxp / [1] Panel to suggest ways to protect buyers' tax credit: Nirmala S
+  6 | [1] Cuba on the edge as rumors of US military action rattles islan / [1] Why talk of US military action against Cuba is growing / [1] Ex-CIA Director warns Trump administration against a potential / [1] Experts weigh in on whether US military training off Cuba may 
+  5 | [2] MC Stan to get rid of Bigg Boss trophy, supports Qazi Touqeer / [1] After Scout, Qazi breaks Instagram record with 1.48M views / [1] Did MC Stan give away his Bigg Boss 16 trophy? Picture of youn
+  5 | [5] Centre Floats Draft Paper Outlining New Online Harms, Seeks Pu / [1] Ashwini Vaishnaw calls for immediate removal of non-consensual
+  3 | [1] 'Green mamba' awaits South Africa: Temba Bavuma braces for tou / [1] South Africa seeks Test rebound against England at Centurion / [1] Ollie Pope retained in England squad for remainder of South Af
+  3 | [1] Ranchi climbs to 2nd in state Swachh Survekshan rankings / [1] Madhya Pradesh dominates Swachh Survekshan top 100, accounts f / [1] Keralam's urban local bodies make considerable improvement in 
+small wrong groups, sample:
+   Shardul Amarchand Mangaldas, Khaitan & Co, S&R Associates act  / Cyril Amarchand Mangaldas, DSK Legal act on SKF Engineering's 
+   Churches, streets of Hyderabad lit up for Christmas / Security up at Ranchi churches on Christmas eve / Christmas Eve brings families together at Madurai churches
+   Dhruv Negi wins senior national Badminton title / Anmol Kharb beats Ashmita Chaliha to clinch second Senior Nati
+   Anganwadi workers nurture Karnataka's children, but struggle t / Karnataka anganwadi workers threaten statewide protests from F
+   2 held for gang-raping minor in Muzaffarpur / Jaipur police bust highway robbery gang; 3 held, minor detaine
+   Anta Panchayat Samiti polls: Congress candidate elected Pradha / Raj panchayat polls: Women bag 26 of 38 pradhan posts in 4 dis
+   Who really owns Tamil Nadu's temple money? | Focus Tamil Nadu / Tamil Nadu CM Vijay holds cabinet meet on Mekedatu, other issu
+   India's trade policy needs to move from facilitation to active / India's $6.6 trn trade gateway: Turning deals into domestic re
+   'I Emailed Them, Nobody Answered': Bigg Boss 20's Qazi Touqeer / Don't want red carpet: Bigg Boss 20 runner-up Qazi Touqeer's w
+   BJP opens exhibition on Atal Bihari Vajpayee in Jaipur / Delhi CM unveils 15-ft statue of former PM Vajpayee, renames A
+   Ryan Reynolds' 'Animal Friends' pulled from release calendar a / Celebrate nature's wild and wacky creatures with Animal Oddbal
+   Mumbai airport's T1 to be redeveloped in phases, says CM Deven / Foreign carriers retain Mumbai airport slots after Maharashtra
+   Cops seizes 31.3g MDMA, arrests Palluruthy native / ANTF seizes 1 kg MDMA worth ₹1.2 crore in Bengaluru, arrests 2 / Hoskote man stocks MDMA worth Rs 1.2 crore to sell it to New Y
+   Security beefed up for CM's Prayagraj visit / From 12th to 22nd: Prayagraj loses ground on cleanliness
+events with most missed pairs:
+  104 of 276 | IND Vs SL 2nd T20I: India's Top Order Collapses As LSG Pacer D / Tilak Varma's six over Barabati roof sparks India's revival af / Ishan Kishan Shatters Pakistan Star Mohammad Rizwan's World Re / 2nd T20I: Unchanged India put to ba
+  23 of 45 | Russia and Ukraine accuse each other of violating Christmas ce / Ukraine: The Christmas truce takes effect after days of intens / Besieged Ukraine city enters Christmas truce with relief, scep
+  18 of 21 | MeitY Proposes Rules For AI Agents Making Payments, Sharing Da / Government begins consultation to frame AI regulations in Indi / Centre proposes risk-based approach to AI regulation / India moots guardrails for AI, puts human saf
+  17 of 28 | Centre Floats Draft Paper Outlining New Online Harms, Seeks Pu / IT Ministry publishes 'online safety' consultation paper mooti / Corporate policies not above Constitution: Govt says Big Tech 
+  8 of 10 | BoI, CSB latest to report cyber incidents / Bank of India suspends digital services over cyberattack threa / Bank of India halts online fund transfers after suspected cybe
+  6 of 10 | Amit Shah attacks Congress over 2G scam, targets Rahul Gandhi  / Accept women's quota, delimit or risk isolation within Cong: S
+  4 of 10 | Union cabinet clears ₹21,500 crore rail, highway projects / PM Modi hails Cabinet's approval of railway projects in Odisha
+  4 of 10 | Lok Sabha Approves 3 GST Amendment Bills To Scrap Arrest Power / GST amendments: What changes for businesses? No arrest powers 
+  3 of 6 | Thousands gather to mark Christmas Eve in Bethlehem / Jerusalem Cardinal delivers peace message on Christmas Eve
+  2 of 3 | Suicide bomber kills 27, wounds over 50 at funeral in Pakistan / Suicide Bombing Kills at Least 21 at Funeral in Pakistan
+  2 of 3 | Italian authorities say U.S. farm bill allows food identity th / USA-made 'Brie'?: European producers slam US law targeting fla
+  1 of 1 | Ghaziabad hit-and-run video: Speeding Nexon rams bike from beh / In Ghaziabad Highway Horror, Biker Stuck In Car Windshield, An
+text known for 754 articles of 1323
+RECIPE by cut {0.18: 0.634, 0.2: 0.667, 0.22: 0.603, 0.24: 0.567, 0.26: 0.544, 0.28: 0.53, 0.3: 0.482, 0.34: 0.434, 0.38: 0.387}
+EQUAL by cut {0.18: 0.699, 0.2: 0.717, 0.22: 0.704, 0.24: 0.631, 0.26: 0.584, 0.28: 0.582, 0.3: 0.553, 0.34: 0.469, 0.38: 0.405}
+LEAD by cut {0.18: 0.674, 0.2: 0.672, 0.22: 0.676, 0.24: 0.698, 0.26: 0.607, 0.28: 0.597, 0.3: 0.537, 0.34: 0.483, 0.38: 0.406}

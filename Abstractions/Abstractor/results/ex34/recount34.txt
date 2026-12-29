@@ -1,0 +1,17 @@
+{'scale': 1.0, 'learning': 8066, 'test': 8065, 'left_out': 5, 'fading': 48, 'cut': 0.06, 'live_open': 72, 'live_cut': 0.22}
+8065 articles, 360 stories, 187930 true pairs, largest 194
+arm            F1      P      R   no largest  B-cubed  clean cards  stories whole  cards
+FROZEN      0.512  0.528  0.497  0.566       0.687    0.90         0.20          671
+LIVE        0.534  0.507  0.565  0.582       0.695    0.90         0.15          543
+TUNED       0.505  0.344  0.953  0.570       0.856    0.87         0.54          382
+LIVE TUNED  0.480  0.326  0.909  0.536       0.830    0.89         0.37          375
+RECIPE      0.497  0.530  0.468  0.550       0.658    0.90         0.17          708
+SAME DAY    0.309  0.210  0.587  0.322       0.389    0.03         0.19          145
+ALONE       0.000  0.000  0.000  0.000       0.085    0.00         0.00          0
+best cut seen with the labels: 0.14, F1 0.572
+A: FROZEN minus LIVE, all: -0.022 (-0.085 to +0.036)
+A: FROZEN minus LIVE, without the largest: -0.017 (-0.087 to +0.043)
+BAR A NOT PASSED
+B: TUNED minus LIVE TUNED, all: +0.026 (+0.003 to +0.082)
+B: TUNED minus LIVE TUNED, without the largest: +0.034 (+0.003 to +0.092)
+BAR B PASSED

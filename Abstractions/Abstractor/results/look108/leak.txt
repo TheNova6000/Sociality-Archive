@@ -1,0 +1,2 @@
+right with own vectors: words 0.847, names 0.858, names GloVe knows 0.848 | GloVe only: words 0.832 (0.815 to 0.850), names GloVe knows 0.820 (0.796 to 0.844), 2520 examples
+4 s
